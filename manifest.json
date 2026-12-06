@@ -1,0 +1,11 @@
+{
+  "name": "初中英语(人教版)同步学习",
+  "short_name": "英语同步学",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
