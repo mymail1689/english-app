@@ -1,0 +1,751 @@
+// ============================================================
+// app.js - 主逻辑(原生 JS,无依赖,可直接部署到 GitHub Pages / Cloudflare Pages)
+// 多册书按需加载:首页只用 BOOKS_META(很小),
+// 进入某一册的某个单元时才动态加载 data/<bookId>.js(懒加载并缓存)。
+// ============================================================
+
+const BOOKS_META = [
+  {
+    id: "g7a",
+    grade: "七年级上册",
+    desc: "人教版（新课标版）同步学习 · 词汇 · 课文 · 语法 · 测评",
+    dataFile: "data/g7a.js",
+    units: [
+      { id: "s1", title: "Starter Unit 1 Hello!", status: "ready" },
+      { id: "s2", title: "Starter Unit 2 Keep Tidy!", status: "ready" },
+      { id: "s3", title: "Starter Unit 3 Welcome!", status: "ready" },
+      { id: 1, title: "Unit 1 You and Me", status: "ready" },
+      { id: 2, title: "Unit 2 We're Family!", status: "ready" },
+      { id: 3, title: "Unit 3 My School", status: "ready" },
+      { id: 4, title: "Unit 4 My Favourite Subject", status: "ready" },
+      { id: 5, title: "Unit 5 Fun Clubs", status: "ready" },
+      { id: 6, title: "Unit 6 A Day in the Life", status: "ready" },
+      { id: 7, title: "Unit 7 Happy Birthday!", status: "ready" },
+    ]
+  },
+  {
+    id: "g7b",
+    grade: "七年级下册",
+    desc: "人教版（新课标版）同步学习 · 词汇 · 课文 · 语法 · 测评",
+    dataFile: "data/g7b.js",
+    units: [
+      { id: 1, title: "Unit 1 Animal Friends", status: "ready" },
+      { id: 2, title: "Unit 2 No Rules, No Order", status: "ready" },
+      { id: 3, title: "Unit 3 Keep Fit", status: "ready" },
+      { id: 4, title: "Unit 4 Eat Well", status: "ready" },
+      { id: 5, title: "Unit 5 Here and Now", status: "ready" },
+      { id: 6, title: "Unit 6 Rain or Shine", status: "ready" },
+      { id: 7, title: "Unit 7 A Day to Remember", status: "ready" },
+      { id: 8, title: "Unit 8 Once upon a Time", status: "ready" },
+    ]
+  },
+  {
+    id: "g8a",
+    grade: "八年级上册",
+    desc: "人教版（新课标版）同步学习 · 词汇 · 课文 · 语法 · 测评",
+    dataFile: "data/g8a.js",
+    units: [
+      { id: 1, title: "Unit 1 Happy Holiday", status: "ready" },
+      { id: 2, title: "Unit 2 Home Sweet Home", status: "ready" },
+      { id: 3, title: "Unit 3 Same or Different?", status: "ready" },
+      { id: 4, title: "Unit 4 Amazing Plants and Animals", status: "ready" },
+      { id: 5, title: "Unit 5 What a Delicious Meal!", status: "ready" },
+      { id: 6, title: "Unit 6 Plan for Yourself", status: "ready" },
+      { id: 7, title: "Unit 7 When Tomorrow Comes", status: "ready" },
+      { id: 8, title: "Unit 8 Let's Communicate!", status: "ready" },
+    ]
+  },
+  {
+    id: "g8b",
+    grade: "八年级下册",
+    desc: "人教版（新课标版）同步学习 · 词汇 · 课文 · 语法 · 测评",
+    dataFile: "data/g8b.js",
+    units: [
+      { id: 1, title: "Unit 1 Time to Relax", status: "ready" },
+      { id: 2, title: "Unit 2 Stay Healthy", status: "ready" },
+      { id: 3, title: "Unit 3 Growing Up", status: "ready" },
+      { id: 4, title: "Unit 4 The Wonders of Nature", status: "ready" },
+      { id: 5, title: "Unit 5 Nature's Temper", status: "ready" },
+      { id: 6, title: "Unit 6 Crossing Cultures", status: "ready" },
+      { id: 7, title: "Unit 7 A Good Read", status: "ready" },
+      { id: 8, title: "Unit 8 Making a Difference", status: "ready" },
+    ]
+  },
+  {
+    id: "g9",
+    grade: "九年级上册",
+    desc: "人教版（新课标版）同步学习 · 词汇 · 课文 · 语法 · 测评",
+    dataFile: "data/g9.js",
+    units: [
+      { id: 1, title: "Unit 1 The Changing World", status: "ready" },
+      { id: 2, title: "Unit 2 Inspiring People", status: "ready" },
+      { id: 3, title: "Unit 3 Smart Learning", status: "ready" },
+      { id: 4, title: "Unit 4 Our Memory", status: "ready" },
+      { id: 5, title: "Unit 5 Power of Ideas", status: "ready" },
+      { id: 6, title: "Unit 6 Beyond Earth", status: "ready" },
+      { id: 7, title: "Unit 7 Feel the Rhythm", status: "ready" },
+      { id: 8, title: "Unit 8 More than a Game", status: "ready" },
+    ]
+  },
+];
+
+const app = document.getElementById('app');
+
+// ---------- 工具函数 ----------
+function escapeHtml(str) {
+  return String(str).replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function getBookMeta(bookId) {
+  return BOOKS_META.find(b => b.id === bookId) || BOOKS_META[0];
+}
+
+function firstReadyUnitId(bookId) {
+  const meta = getBookMeta(bookId);
+  const u = meta.units.find(u => u.status === 'ready');
+  return u ? u.id : meta.units[0].id;
+}
+
+// ---------- 懒加载:按需加载某一册的完整数据(词汇/课文/语法/测评) ----------
+window.__bookDataCache = window.__bookDataCache || {};
+window.__registerBook = function (bookId, units) {
+  window.__bookDataCache[bookId] = units;
+};
+const __bookLoadPromises = {};
+
+function loadBookData(bookId) {
+  if (window.__bookDataCache[bookId]) {
+    return Promise.resolve(window.__bookDataCache[bookId]);
+  }
+  if (__bookLoadPromises[bookId]) {
+    return __bookLoadPromises[bookId];
+  }
+  const meta = getBookMeta(bookId);
+  const p = new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = meta.dataFile;
+    script.onload = () => {
+      if (window.__bookDataCache[bookId]) {
+        resolve(window.__bookDataCache[bookId]);
+      } else {
+        reject(new Error('数据文件加载完成但未注册: ' + bookId));
+      }
+    };
+    script.onerror = () => reject(new Error('加载失败: ' + meta.dataFile));
+    document.body.appendChild(script);
+  });
+  __bookLoadPromises[bookId] = p;
+  return p;
+}
+
+// 从某一册已加载的完整数据中取出指定单元(完整内容:词汇/课文/语法/测评)
+async function getUnit(bookId, unitId) {
+  const units = await loadBookData(bookId);
+  return units.find(u => String(u.id) === String(unitId));
+}
+
+// ---------- localStorage 辅助(按 书+单元 区分) ----------
+const LS_PREFIX = 'zh_en_sync_';
+
+function lastBookKey() { return LS_PREFIX + 'last_book'; }
+function getLastBookId() {
+  try { return localStorage.getItem(lastBookKey()) || null; }
+  catch (e) { return null; }
+}
+function setLastBookId(bookId) {
+  try { localStorage.setItem(lastBookKey(), bookId); } catch (e) {}
+}
+
+function getMastered(bookId, unitId) {
+  try { return JSON.parse(localStorage.getItem(LS_PREFIX + 'mastered_' + bookId + '_' + unitId)) || []; }
+  catch (e) { return []; }
+}
+function setMastered(bookId, unitId, list) {
+  localStorage.setItem(LS_PREFIX + 'mastered_' + bookId + '_' + unitId, JSON.stringify(list));
+}
+function toggleMastered(bookId, unitId, word) {
+  const list = getMastered(bookId, unitId);
+  const idx = list.indexOf(word);
+  if (idx >= 0) list.splice(idx, 1); else list.push(word);
+  setMastered(bookId, unitId, list);
+}
+
+function getBestScore(bookId, unitId) {
+  try { return JSON.parse(localStorage.getItem(LS_PREFIX + 'best_' + bookId + '_' + unitId)) || null; }
+  catch (e) { return null; }
+}
+function saveBestScore(bookId, unitId, score, total) {
+  const prev = getBestScore(bookId, unitId);
+  if (!prev || score > prev.score) {
+    localStorage.setItem(LS_PREFIX + 'best_' + bookId + '_' + unitId, JSON.stringify({ score, total, date: new Date().toISOString() }));
+  }
+}
+
+// ---------- 发音:单词真人发音(词典接口) + 整句语音合成 ----------
+const wordAudioCache = {};
+
+async function fetchWordAudio(word) {
+  const key = word.toLowerCase().trim();
+  if (wordAudioCache[key] !== undefined) return wordAudioCache[key];
+  try {
+    const res = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(key));
+    if (!res.ok) throw new Error('not found');
+    const data = await res.json();
+    let audioUrl = null;
+    for (const entry of data) {
+      if (!entry.phonetics) continue;
+      for (const p of entry.phonetics) {
+        if (p.audio) {
+          // 优先选美音
+          if (p.audio.includes('-us.') || !audioUrl) audioUrl = p.audio.startsWith('http') ? p.audio : 'https:' + p.audio;
+          if (p.audio.includes('-us.')) break;
+        }
+      }
+      if (audioUrl) break;
+    }
+    wordAudioCache[key] = audioUrl;
+    return audioUrl;
+  } catch (e) {
+    wordAudioCache[key] = null;
+    return null;
+  }
+}
+
+let cachedVoices = [];
+function loadVoices() {
+  cachedVoices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+}
+if (window.speechSynthesis) {
+  loadVoices();
+  window.speechSynthesis.onvoiceschanged = loadVoices;
+}
+function pickEnglishVoice() {
+  if (!cachedVoices.length) loadVoices();
+  const preferred = cachedVoices.find(v => /en-US/i.test(v.lang) && /Google|Microsoft|Samantha|Natural/i.test(v.name));
+  if (preferred) return preferred;
+  const anyUS = cachedVoices.find(v => /en-US/i.test(v.lang));
+  if (anyUS) return anyUS;
+  return cachedVoices.find(v => /^en/i.test(v.lang)) || null;
+}
+function speak(text, rate) {
+  if (!window.speechSynthesis) { alert('当前浏览器不支持语音合成朗读'); return; }
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = rate || 1;
+  const v = pickEnglishVoice();
+  if (v) utter.voice = v;
+  window.speechSynthesis.speak(utter);
+  return utter;
+}
+
+// 单词发音按钮点击:优先真人录音,失败则用语音合成兜底
+async function playWord(word, btn) {
+  if (btn) btn.classList.add('loading');
+  const url = await fetchWordAudio(word);
+  if (btn) btn.classList.remove('loading');
+  if (url) {
+    const audio = new Audio(url);
+    audio.play().catch(() => speak(word));
+  } else {
+    speak(word);
+  }
+}
+
+// ---------- 路由 ----------
+let currentBookId = null;
+let currentUnitId = null;
+let currentSection = 'vocab';
+let listenRate = 1;
+let renderToken = 0; // 防止异步加载完成时页面已经跳转到别处
+
+function parseHash() {
+  const h = location.hash.replace(/^#\/?/, '');
+  const parts = h.split('/').filter(Boolean);
+  if (parts[0] === 'book' && parts[1]) {
+    return { view: 'home', bookId: parts[1] };
+  }
+  if (parts[0] === 'unit' && parts[1] && parts[2]) {
+    return { view: 'unit', bookId: parts[1], unitId: parts[2], section: parts[3] || 'vocab' };
+  }
+  return { view: 'home', bookId: null };
+}
+
+function navigate(hash) {
+  location.hash = hash;
+}
+
+window.addEventListener('hashchange', render);
+window.addEventListener('DOMContentLoaded', render);
+
+// ---------- 渲染:整体 ----------
+async function render() {
+  const myToken = ++renderToken;
+  const route = parseHash();
+  if (route.bookId) {
+    currentBookId = route.bookId;
+    setLastBookId(currentBookId);
+  } else if (!currentBookId) {
+    currentBookId = getLastBookId() || BOOKS_META[0].id;
+  }
+
+  if (route.view === 'home') {
+    renderHomeView();
+    return;
+  }
+
+  // 单元视图:先展示加载中的骨架,再异步加载该册完整数据
+  renderUnitLoadingSkeleton(route.bookId, route.unitId, route.section);
+  let unit;
+  try {
+    unit = await getUnit(route.bookId, route.unitId);
+  } catch (e) {
+    if (myToken !== renderToken) return;
+    app.innerHTML = `<div class="section"><div class="empty-tip">内容加载失败,请检查网络后重试。</div></div>${bottomNavHtml('')}`;
+    return;
+  }
+  if (myToken !== renderToken) return; // 期间用户已经跳转到别处,放弃这次渲染结果
+  if (!unit) { navigate('#/home'); return; }
+  currentUnitId = route.unitId;
+  renderUnitView(getBookMeta(route.bookId), unit, route.section);
+}
+
+function bottomNavHtml(activeSection) {
+  const items = [
+    { key: 'home', icon: '🏠', label: '首页' },
+    { key: 'vocab', icon: '📇', label: '词汇' },
+    { key: 'reading', icon: '📖', label: '课文' },
+    { key: 'grammar', icon: '📘', label: '语法' },
+    { key: 'listening', icon: '🎧', label: '听力' },
+    { key: 'quiz', icon: '📝', label: '测评' }
+  ];
+  const targetUnit = currentUnitId || firstReadyUnitId(currentBookId);
+  return `<nav class="bottom-nav">
+    ${items.map(it => {
+      const active = activeSection === it.key;
+      const href = it.key === 'home' ? '#/home' : `#/unit/${currentBookId}/${targetUnit}/${it.key}`;
+      return `<button class="nav-item ${active ? 'active' : ''}" onclick="navigate('${href}')">
+        <span class="icon">${it.icon}</span><span>${it.label}</span>
+      </button>`;
+    }).join('')}
+  </nav>`;
+}
+
+// ---------- 首页(只需要 BOOKS_META,不触发任何懒加载) ----------
+function renderHomeView() {
+  currentUnitId = null;
+  const meta = getBookMeta(currentBookId);
+
+  const bookTabs = BOOKS_META.map(b => `
+    <button class="book-tab ${b.id === currentBookId ? 'active' : ''}" onclick="navigate('#/book/${b.id}')">${escapeHtml(b.grade)}</button>
+  `).join('');
+
+  const cards = meta.units.map(u => {
+    const disabled = u.status !== 'ready';
+    const best = !disabled ? getBestScore(meta.id, u.id) : null;
+    const label = typeof u.id === 'string' && u.id.startsWith('s') ? 'S' + u.id.slice(1) : 'U' + u.id;
+    return `<button class="unit-card ${disabled ? 'disabled' : ''}" ${disabled ? '' : `onclick="navigate('#/unit/${meta.id}/${u.id}/vocab')"`}>
+      <div class="num">${label}</div>
+      <div class="info">
+        <div class="title">${escapeHtml(u.title)}</div>
+        ${disabled
+          ? `<span class="badge-soon">内容建设中</span>`
+          : `<div class="status">${best ? `最佳成绩 ${best.score}/${best.total}` : '点击开始学习'}</div>`}
+      </div>
+      ${disabled ? '' : '<div class="chev">›</div>'}
+    </button>`;
+  }).join('');
+
+  app.innerHTML = `
+    <div class="topbar"><h1>初中英语同步学习<span class="sub">人教版 · ${escapeHtml(meta.desc)}</span></h1></div>
+    <div class="book-tabs">${bookTabs}</div>
+    <div class="home-hero">
+      <div class="grade">${escapeHtml(meta.grade)}</div>
+      <div class="desc">选择一个单元,开始词汇 · 课文 · 语法 · 测评的同步学习</div>
+    </div>
+    <div class="unit-list">${cards}</div>
+    ${bottomNavHtml('home')}
+  `;
+}
+
+// ---------- 单元加载中骨架屏 ----------
+function renderUnitLoadingSkeleton(bookId, unitId, section) {
+  const meta = getBookMeta(bookId);
+  const unitMeta = meta.units.find(u => String(u.id) === String(unitId));
+  const title = unitMeta ? unitMeta.title : '';
+  app.innerHTML = `
+    <div class="topbar">
+      <button class="back-btn" onclick="navigate('#/home')">‹</button>
+      <h1>${escapeHtml(title)}<span class="sub">${escapeHtml(meta.grade)} · ${sectionLabel(section)}</span></h1>
+    </div>
+    <div class="section"><div class="empty-tip">正在加载本单元内容…</div></div>
+    ${bottomNavHtml(section)}
+  `;
+}
+
+// ---------- 单元视图容器 ----------
+function renderUnitView(book, unit, section) {
+  currentUnitId = unit.id;
+  currentSection = section;
+  let body = '';
+  if (section === 'vocab') body = vocabHtml(book, unit);
+  else if (section === 'reading') body = readingHtml(book, unit);
+  else if (section === 'grammar') body = grammarHtml(unit);
+  else if (section === 'listening') body = listeningHtml(unit);
+  else if (section === 'quiz') body = quizHtml(book, unit);
+  else body = vocabHtml(book, unit);
+
+  app.innerHTML = `
+    <div class="topbar">
+      <button class="back-btn" onclick="navigate('#/home')">‹</button>
+      <h1>${escapeHtml(unit.title)}<span class="sub">${escapeHtml(book.grade)} · ${sectionLabel(section)}</span></h1>
+    </div>
+    <div class="section">${body}</div>
+    ${bottomNavHtml(section)}
+  `;
+  afterRenderHook(unit, section);
+}
+
+function sectionLabel(section) {
+  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评' }[section] || '';
+}
+
+// ---------- 词汇 ----------
+let vocabFilterMastered = false;
+
+function vocabHtml(book, unit) {
+  const mastered = getMastered(book.id, unit.id);
+  const list = unit.vocab.filter(v => !vocabFilterMastered || !mastered.includes(v.word));
+  const cards = list.map(v => {
+    const isMastered = mastered.includes(v.word);
+    return `<div class="flashcard ${isMastered ? 'mastered' : ''}">
+      <div class="flash-top">
+        <span class="flash-word">${escapeHtml(v.word)}</span>
+        <span class="flash-phonetic">${v.phonetic ? escapeHtml(v.phonetic) : ''}</span>
+        <span class="flash-pos">${escapeHtml(v.pos)}</span>
+        <button class="flash-audio-btn" data-word="${escapeHtml(v.word)}" onclick="onPlayWordClick(this)">🔊</button>
+      </div>
+      <div class="flash-meaning">${escapeHtml(v.meaning)}</div>
+      <div class="flash-example">${escapeHtml(v.example)}<div class="cn">${escapeHtml(v.exampleCn)}</div></div>
+      <div class="flash-bottom">
+        <button class="mark-btn ${isMastered ? 'active' : ''}" onclick="onToggleMastered('${book.id}','${unit.id}','${escapeHtml(v.word)}')">
+          ${isMastered ? '✓ 已掌握' : '标记已掌握'}
+        </button>
+      </div>
+    </div>`;
+  }).join('') || `<div class="empty-tip">太棒了,这个单元的单词你都标记为已掌握啦!</div>`;
+
+  return `
+    <div class="vocab-toolbar">
+      <span class="progress-pill">已掌握 ${mastered.length} / ${unit.vocab.length}</span>
+      <button class="toggle-chip ${vocabFilterMastered ? 'active' : ''}" onclick="onToggleVocabFilter()">只看未掌握</button>
+    </div>
+    <div class="flash-grid">${cards}</div>
+  `;
+}
+
+function onPlayWordClick(btn) {
+  playWord(btn.getAttribute('data-word'), btn);
+}
+function onToggleMastered(bookId, unitId, word) {
+  toggleMastered(bookId, unitId, word);
+  render();
+}
+function onToggleVocabFilter() {
+  vocabFilterMastered = !vocabFilterMastered;
+  render();
+}
+
+// ---------- 课文朗读 ----------
+let readingShowCn = true;
+
+function readingHtml(book, unit) {
+  if (!unit.reading) return `<div class="empty-tip">本单元课文内容建设中。</div>`;
+  const r = unit.reading;
+  const toggleLabel = readingShowCn ? '隐藏翻译' : '显示翻译';
+
+  // 兼容两种数据结构:passages(多篇课文,逐句对照) 或旧版 paragraphs(整段朗读)
+  let bodyHtml = '';
+  if (r.passages) {
+    bodyHtml = r.passages.map((p, pi) => `
+      <div class="reading-card">
+        <div class="reading-card-head">
+          <span class="title">${escapeHtml(p.heading)}</span>
+          ${pi === 0 ? `<button class="reading-toggle-btn" onclick="onToggleReadingCn()">${toggleLabel}</button>` : ''}
+        </div>
+        ${p.sentences.map((s, si) => `
+          <div class="reading-para-block">
+            <div class="reading-en" onclick="onReadSentence(${pi}, ${si})">${escapeHtml(s.en)}<span class="audio-icon">🔊</span></div>
+            ${readingShowCn ? `<div class="reading-cn">${escapeHtml(s.cn)}</div>` : ''}
+          </div>
+        `).join('')}
+      </div>
+    `).join('');
+  } else {
+    const paras = r.paragraphs.map((p, i) => `
+      <div class="reading-para-block">
+        <div class="reading-en" onclick="onReadParagraph(${i})">${escapeHtml(p.en)}<span class="audio-icon">🔊</span></div>
+        ${readingShowCn ? `<div class="reading-cn">${escapeHtml(p.cn)}</div>` : ''}
+      </div>
+    `).join('');
+    bodyHtml = `
+      <div class="reading-card">
+        <div class="reading-card-head">
+          <span class="title">${escapeHtml(r.title)}</span>
+          <button class="reading-toggle-btn" onclick="onToggleReadingCn()">${toggleLabel}</button>
+        </div>
+        ${paras}
+      </div>
+    `;
+  }
+
+  return `${bodyHtml}<div class="reading-hint">👆 点击任意英文句子/段落即可朗读</div>`;
+}
+
+function onToggleReadingCn() {
+  readingShowCn = !readingShowCn;
+  render();
+}
+
+function onReadParagraph(idx) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    speak(unit.reading.paragraphs[idx].en, 1);
+  });
+}
+
+function onReadSentence(pi, si) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    speak(unit.reading.passages[pi].sentences[si].en, 1);
+  });
+}
+
+// ---------- 语法 ----------
+function grammarHtml(unit) {
+  if (!unit.grammar) return `<div class="empty-tip">本单元语法内容建设中。</div>`;
+  return unit.grammar.html;
+}
+
+// ---------- 听力 ----------
+function listeningHtml(unit) {
+  const items = (unit.sentences || []).map((s, i) => `
+    <div class="listen-item">
+      <button class="listen-play" data-idx="${i}" onclick="onPlaySentence(this, ${i})">▶</button>
+      <div class="listen-text">
+        <div class="listen-en">${escapeHtml(s.en)}</div>
+        <div class="listen-cn hidden" id="cn-${i}">${escapeHtml(s.cn)}</div>
+      </div>
+      <button class="toggle-chip" style="flex-shrink:0" onclick="onToggleCn(${i})">译文</button>
+    </div>
+  `).join('') || `<div class="empty-tip">本单元听力内容建设中。</div>`;
+
+  return `
+    <div class="listen-toolbar">
+      <button class="rate-btn ${listenRate === 0.7 ? 'active' : ''}" onclick="onSetRate(0.7)">慢速</button>
+      <button class="rate-btn ${listenRate === 1 ? 'active' : ''}" onclick="onSetRate(1)">正常速</button>
+    </div>
+    ${items}
+  `;
+}
+function onSetRate(r) { listenRate = r; render(); }
+function onPlaySentence(btn, idx) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const s = unit.sentences[idx];
+    document.querySelectorAll('.listen-play.playing').forEach(b => b.classList.remove('playing'));
+    btn.classList.add('playing');
+    const utter = speak(s.en, listenRate);
+    if (utter) utter.onend = () => btn.classList.remove('playing');
+  });
+}
+function onToggleCn(idx) {
+  const el = document.getElementById('cn-' + idx);
+  if (el) el.classList.toggle('hidden');
+}
+
+// ---------- 测评(quiz) ----------
+const quizSessions = {}; // "bookId_unitId" -> session
+
+function quizKey(bookId, unitId) { return bookId + '_' + unitId; }
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+async function startNewQuiz(bookId, unitId) {
+  const unit = await getUnit(bookId, unitId);
+  const order = shuffle(unit.quiz.map((_, i) => i));
+  quizSessions[quizKey(bookId, unitId)] = {
+    order, current: 0, locked: false, selected: null, inputVal: '',
+    correctCount: 0, answers: []
+  };
+}
+
+function quizHtml(book, unit) {
+  if (!unit.quiz || !unit.quiz.length) return `<div class="empty-tip">本单元测评内容建设中。</div>`;
+  const key = quizKey(book.id, unit.id);
+  let session = quizSessions[key];
+  if (!session) {
+    // 首次进入:同步创建 session(此时 unit 已经是完整数据,不需要再异步加载)
+    const order = shuffle(unit.quiz.map((_, i) => i));
+    session = quizSessions[key] = {
+      order, current: 0, locked: false, selected: null, inputVal: '',
+      correctCount: 0, answers: []
+    };
+  }
+
+  if (session.current >= session.order.length) {
+    return quizResultHtml(book, unit, session);
+  }
+  const qIndex = session.order[session.current];
+  const q = unit.quiz[qIndex];
+  const total = session.order.length;
+  const pct = Math.round((session.current) / total * 100);
+
+  const typeLabel = q.type === 'listening' ? '听力理解' : (q.type === 'fill' ? '填空题' : '选择题');
+
+  let bodyHtml = '';
+  if (q.type === 'fill') {
+    const locked = session.locked;
+    const correct = locked && session.lastCorrect;
+    bodyHtml = `
+      <input class="quiz-fill-input ${locked ? (correct ? 'correct' : 'wrong') : ''}"
+        id="fill-input" placeholder="请输入答案" value="${escapeHtml(session.inputVal || '')}"
+        ${locked ? 'disabled' : ''} oninput="onFillInput(this.value)">
+      ${locked ? `<div class="quiz-feedback ${correct ? 'ok' : 'bad'}">${correct ? '✓ 回答正确!' : '✗ 正确答案:' + escapeHtml(q.answer)}</div>` : ''}
+    `;
+  } else {
+    bodyHtml = `<div class="quiz-options">` + q.options.map((opt, i) => {
+      let cls = '';
+      if (session.locked) {
+        if (i === q.answer) cls = 'correct';
+        else if (i === session.selected) cls = 'wrong';
+      } else if (i === session.selected) {
+        cls = 'selected';
+      }
+      return `<button class="quiz-option ${cls}" ${session.locked ? 'disabled' : ''} onclick="onSelectOption(${i})">
+        <span class="letter">${String.fromCharCode(65 + i)}</span><span>${escapeHtml(opt)}</span>
+      </button>`;
+    }).join('') + `</div>`;
+    if (session.locked && q.explain) {
+      bodyHtml += `<div class="quiz-feedback ${session.lastCorrect ? 'ok' : 'bad'}">${escapeHtml(q.explain)}</div>`;
+    }
+  }
+
+  const listenBtn = q.type === 'listening'
+    ? `<button class="quiz-listen-btn" onclick="speak('${escapeHtml(q.audioText).replace(/'/g, "\\'")}', 1)">🔊 播放录音</button>`
+    : '';
+
+  const canSubmitFill = q.type === 'fill' && !session.locked;
+  const nextLabel = session.current === total - 1 ? '查看结果' : '下一题';
+
+  return `
+    <div class="quiz-progress-wrap">
+      <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${pct}%"></div></div>
+      <div class="quiz-meta"><span>第 ${session.current + 1} / ${total} 题</span><span>答对 ${session.correctCount} 题</span></div>
+    </div>
+    <div class="section" style="padding-left:0;padding-right:0">
+      <div class="quiz-card">
+        <span class="quiz-type-tag">${typeLabel}</span>
+        <div class="quiz-question">${escapeHtml(q.question)}</div>
+        ${listenBtn}
+        ${bodyHtml}
+        <div class="quiz-actions">
+          ${canSubmitFill
+            ? `<button class="primary-btn" onclick="onSubmitFill()">提交</button>`
+            : `<button class="primary-btn" ${session.locked ? '' : 'disabled'} onclick="onNextQuestion('${book.id}','${unit.id}')">${nextLabel}</button>`}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function onSelectOption(i) {
+  const key = quizKey(currentBookId, currentUnitId);
+  const session = quizSessions[key];
+  if (session.locked) return;
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    session.selected = i;
+    const qIndex = session.order[session.current];
+    const q = unit.quiz[qIndex];
+    session.locked = true;
+    session.lastCorrect = (i === q.answer);
+    if (session.lastCorrect) session.correctCount++;
+    session.answers.push({ qIndex, correct: session.lastCorrect });
+    render();
+  });
+}
+
+function onFillInput(val) {
+  const session = quizSessions[quizKey(currentBookId, currentUnitId)];
+  session.inputVal = val;
+}
+
+function onSubmitFill() {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const session = quizSessions[quizKey(currentBookId, currentUnitId)];
+    const qIndex = session.order[session.current];
+    const q = unit.quiz[qIndex];
+    const userVal = (session.inputVal || '').trim().toLowerCase();
+    const correct = userVal === String(q.answer).trim().toLowerCase();
+    session.locked = true;
+    session.lastCorrect = correct;
+    if (correct) session.correctCount++;
+    session.answers.push({ qIndex, correct });
+    render();
+  });
+}
+
+function onNextQuestion(bookId, unitId) {
+  const key = quizKey(bookId, unitId);
+  const session = quizSessions[key];
+  session.current++;
+  session.locked = false;
+  session.selected = null;
+  session.inputVal = '';
+  if (session.current >= session.order.length) {
+    saveBestScore(bookId, unitId, session.correctCount, session.order.length);
+  }
+  render();
+}
+
+function quizResultHtml(book, unit, session) {
+  const total = session.order.length;
+  const score = session.correctCount;
+  const pct = Math.round(score / total * 100);
+  const best = getBestScore(book.id, unit.id);
+  const wrongItems = session.answers.filter(a => !a.correct).map(a => {
+    const q = unit.quiz[a.qIndex];
+    const correctText = q.type === 'fill' ? q.answer : q.options[q.answer];
+    return `<div class="review-item">
+      <div class="q">${escapeHtml(q.question)}</div>
+      <div class="ans-bad">你的答案不正确</div>
+      <div class="ans-ok">正确答案:${escapeHtml(correctText)}</div>
+    </div>`;
+  }).join('');
+
+  return `
+    <div class="result-wrap">
+      <div class="result-score">${score}<small>/${total}</small></div>
+      <div class="result-sub">正确率 ${pct}%${best ? ` · 历史最佳 ${best.score}/${best.total}` : ''}</div>
+      <div class="result-actions">
+        <button class="ghost-btn" onclick="navigate('#/home')">返回首页</button>
+        <button class="primary-btn" onclick="onRetryQuiz('${book.id}','${unit.id}')">重新测评</button>
+      </div>
+      ${wrongItems ? `<div class="result-list"><div class="section-title" style="margin-top:6px">错题回顾</div>${wrongItems}</div>` : `<div class="empty-tip">全部正确,太棒了!🎉</div>`}
+    </div>
+  `;
+}
+function onRetryQuiz(bookId, unitId) {
+  delete quizSessions[quizKey(bookId, unitId)];
+  render();
+}
+
+function afterRenderHook() {
+  // 预留:每次渲染后的附加逻辑(目前无需操作)
+}
