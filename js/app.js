@@ -86,7 +86,7 @@ const BOOKS_META = [
       { id: 7, title: "Unit 7 Feel the Rhythm", status: "ready" },
       { id: 8, title: "Unit 8 More than a Game", status: "ready" },
     ]
-  },
+  }
 ];
 
 const app = document.getElementById('app');
@@ -577,13 +577,146 @@ function shuffle(arr) {
   return a;
 }
 
-async function startNewQuiz(bookId, unitId) {
-  const unit = await getUnit(bookId, unitId);
-  const order = shuffle(unit.quiz.map((_, i) => i));
+// ---------- 测评题目自动生成:在原有阅读理解题基础上,
+// 混入基于本单元词汇/课文数据自动生成的多种题型,增加测评的多样性 ----------
+
+function pickRandomDistinct(pool, excludeValues, count) {
+  const candidates = pool.filter(v => !excludeValues.includes(v));
+  return shuffle(candidates).slice(0, count);
+}
+
+// 词汇 · 选义:给出单词,选出正确的中文意思
+function buildVocabMeaningChoices(unit, count) {
+  const vocab = (unit.vocab || []).filter(v => v.word && v.meaning);
+  if (vocab.length < 2) return [];
+  const picked = shuffle(vocab).slice(0, Math.min(count, vocab.length));
+  return picked.map(v => {
+    const distractors = pickRandomDistinct(vocab.map(x => x.meaning), [v.meaning], 3);
+    const options = shuffle([v.meaning, ...distractors]);
+    return {
+      type: 'choice',
+      category: '词汇 · 选义',
+      question: `单词 "${v.word}" 的意思是:`,
+      options,
+      answer: options.indexOf(v.meaning),
+      explain: v.example ? `例句:${v.example}${v.exampleCn ? '(' + v.exampleCn + ')' : ''}` : ''
+    };
+  });
+}
+
+// 词汇 · 选词:给出中文意思,选出正确的英文单词
+function buildVocabWordChoices(unit, count) {
+  const vocab = (unit.vocab || []).filter(v => v.word && v.meaning);
+  if (vocab.length < 2) return [];
+  const picked = shuffle(vocab).slice(0, Math.min(count, vocab.length));
+  return picked.map(v => {
+    const distractors = pickRandomDistinct(vocab.map(x => x.word), [v.word], 3);
+    const options = shuffle([v.word, ...distractors]);
+    return {
+      type: 'choice',
+      category: '词汇 · 选词',
+      question: `"${v.meaning}" 对应的英文单词是:`,
+      options,
+      answer: options.indexOf(v.word),
+      explain: v.example ? `例句:${v.example}${v.exampleCn ? '(' + v.exampleCn + ')' : ''}` : ''
+    };
+  });
+}
+
+// 词汇 · 填空:挖空例句中的单词,凭中文提示补全
+function buildVocabFillBlanks(unit, count) {
+  const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const vocab = (unit.vocab || []).filter(v => {
+    if (!v.word || !v.example) return false;
+    try { return new RegExp('\\b' + escapeRe(v.word) + '\\b', 'i').test(v.example); }
+    catch (e) { return false; }
+  });
+  if (!vocab.length) return [];
+  const picked = shuffle(vocab).slice(0, Math.min(count, vocab.length));
+  return picked.map(v => {
+    const re = new RegExp('\\b' + escapeRe(v.word) + '\\b', 'i');
+    const blanked = v.example.replace(re, '____');
+    return {
+      type: 'fill',
+      category: '词汇 · 填空',
+      question: `补全句子中的单词(提示:${v.meaning}):${blanked}`,
+      answer: v.word
+    };
+  });
+}
+
+// 听力 · 单词:播放单词真人/合成发音,选出正确的中文意思
+function buildListeningWordChoices(unit, count) {
+  const vocab = (unit.vocab || []).filter(v => v.word && v.meaning);
+  if (vocab.length < 2) return [];
+  const picked = shuffle(vocab).slice(0, Math.min(count, vocab.length));
+  return picked.map(v => {
+    const distractors = pickRandomDistinct(vocab.map(x => x.meaning), [v.meaning], 3);
+    const options = shuffle([v.meaning, ...distractors]);
+    return {
+      type: 'listening',
+      category: '听力 · 单词',
+      audioText: v.word,
+      question: '听发音,选出正确的中文意思:',
+      options,
+      answer: options.indexOf(v.meaning)
+    };
+  });
+}
+
+// 听力 · 翻译:播放课文/听力句子,选出正确的中文翻译
+function buildListeningSentenceChoices(unit, count) {
+  const pool = [];
+  if (unit.reading && unit.reading.passages) {
+    unit.reading.passages.forEach(p => (p.sentences || []).forEach(s => pool.push(s)));
+  }
+  (unit.sentences || []).forEach(s => pool.push(s));
+  const seen = new Set();
+  const uniq = [];
+  pool.forEach(s => {
+    if (s && s.en && s.cn && !seen.has(s.en)) { seen.add(s.en); uniq.push(s); }
+  });
+  if (uniq.length < 2) return [];
+  const picked = shuffle(uniq).slice(0, Math.min(count, uniq.length));
+  return picked.map(s => {
+    const distractors = pickRandomDistinct(uniq.map(x => x.cn), [s.cn], 3);
+    const options = shuffle([s.cn, ...distractors]);
+    return {
+      type: 'listening',
+      category: '听力 · 翻译',
+      audioText: s.en,
+      question: '听录音,选出正确的中文翻译:',
+      options,
+      answer: options.indexOf(s.cn)
+    };
+  });
+}
+
+// 组装一次完整测评:保留原有阅读理解题,并混入自动生成的词汇/听力题型,
+// 每次开始/重新测评都会重新挑选与打乱,带来新鲜感
+function buildQuizQuestions(unit) {
+  const original = (unit.quiz || []).map(q => ({ ...q, category: q.category || '阅读理解' }));
+  const generated = [
+    ...buildVocabMeaningChoices(unit, 4),
+    ...buildVocabWordChoices(unit, 4),
+    ...buildVocabFillBlanks(unit, 3),
+    ...buildListeningWordChoices(unit, 3),
+    ...buildListeningSentenceChoices(unit, 3)
+  ];
+  return shuffle([...original, ...generated]);
+}
+
+function startNewQuiz(bookId, unitId, unit) {
   quizSessions[quizKey(bookId, unitId)] = {
-    order, current: 0, locked: false, selected: null, inputVal: '',
+    questions: buildQuizQuestions(unit),
+    current: 0, locked: false, selected: null, inputVal: '',
     correctCount: 0, answers: []
   };
+}
+
+function quizTypeLabel(q) {
+  if (q.category) return q.category;
+  return q.type === 'listening' ? '听力理解' : (q.type === 'fill' ? '填空题' : '选择题');
 }
 
 function quizHtml(book, unit) {
@@ -592,22 +725,18 @@ function quizHtml(book, unit) {
   let session = quizSessions[key];
   if (!session) {
     // 首次进入:同步创建 session(此时 unit 已经是完整数据,不需要再异步加载)
-    const order = shuffle(unit.quiz.map((_, i) => i));
-    session = quizSessions[key] = {
-      order, current: 0, locked: false, selected: null, inputVal: '',
-      correctCount: 0, answers: []
-    };
+    startNewQuiz(book.id, unit.id, unit);
+    session = quizSessions[key];
   }
 
-  if (session.current >= session.order.length) {
+  const total = session.questions.length;
+  if (session.current >= total) {
     return quizResultHtml(book, unit, session);
   }
-  const qIndex = session.order[session.current];
-  const q = unit.quiz[qIndex];
-  const total = session.order.length;
+  const q = session.questions[session.current];
   const pct = Math.round((session.current) / total * 100);
 
-  const typeLabel = q.type === 'listening' ? '听力理解' : (q.type === 'fill' ? '填空题' : '选择题');
+  const typeLabel = quizTypeLabel(q);
 
   let bodyHtml = '';
   if (q.type === 'fill') {
@@ -651,7 +780,7 @@ function quizHtml(book, unit) {
     </div>
     <div class="section" style="padding-left:0;padding-right:0">
       <div class="quiz-card">
-        <span class="quiz-type-tag">${typeLabel}</span>
+        <span class="quiz-type-tag">${escapeHtml(typeLabel)}</span>
         <div class="quiz-question">${escapeHtml(q.question)}</div>
         ${listenBtn}
         ${bodyHtml}
@@ -668,37 +797,32 @@ function quizHtml(book, unit) {
 function onSelectOption(i) {
   const key = quizKey(currentBookId, currentUnitId);
   const session = quizSessions[key];
-  if (session.locked) return;
-  getUnit(currentBookId, currentUnitId).then(unit => {
-    session.selected = i;
-    const qIndex = session.order[session.current];
-    const q = unit.quiz[qIndex];
-    session.locked = true;
-    session.lastCorrect = (i === q.answer);
-    if (session.lastCorrect) session.correctCount++;
-    session.answers.push({ qIndex, correct: session.lastCorrect });
-    render();
-  });
+  if (!session || session.locked) return;
+  const q = session.questions[session.current];
+  session.selected = i;
+  session.locked = true;
+  session.lastCorrect = (i === q.answer);
+  if (session.lastCorrect) session.correctCount++;
+  session.answers.push({ qIndex: session.current, correct: session.lastCorrect });
+  render();
 }
 
 function onFillInput(val) {
   const session = quizSessions[quizKey(currentBookId, currentUnitId)];
-  session.inputVal = val;
+  if (session) session.inputVal = val;
 }
 
 function onSubmitFill() {
-  getUnit(currentBookId, currentUnitId).then(unit => {
-    const session = quizSessions[quizKey(currentBookId, currentUnitId)];
-    const qIndex = session.order[session.current];
-    const q = unit.quiz[qIndex];
-    const userVal = (session.inputVal || '').trim().toLowerCase();
-    const correct = userVal === String(q.answer).trim().toLowerCase();
-    session.locked = true;
-    session.lastCorrect = correct;
-    if (correct) session.correctCount++;
-    session.answers.push({ qIndex, correct });
-    render();
-  });
+  const session = quizSessions[quizKey(currentBookId, currentUnitId)];
+  if (!session) return;
+  const q = session.questions[session.current];
+  const userVal = (session.inputVal || '').trim().toLowerCase();
+  const correct = userVal === String(q.answer).trim().toLowerCase();
+  session.locked = true;
+  session.lastCorrect = correct;
+  if (correct) session.correctCount++;
+  session.answers.push({ qIndex: session.current, correct });
+  render();
 }
 
 function onNextQuestion(bookId, unitId) {
@@ -708,19 +832,19 @@ function onNextQuestion(bookId, unitId) {
   session.locked = false;
   session.selected = null;
   session.inputVal = '';
-  if (session.current >= session.order.length) {
-    saveBestScore(bookId, unitId, session.correctCount, session.order.length);
+  if (session.current >= session.questions.length) {
+    saveBestScore(bookId, unitId, session.correctCount, session.questions.length);
   }
   render();
 }
 
 function quizResultHtml(book, unit, session) {
-  const total = session.order.length;
+  const total = session.questions.length;
   const score = session.correctCount;
   const pct = Math.round(score / total * 100);
   const best = getBestScore(book.id, unit.id);
   const wrongItems = session.answers.filter(a => !a.correct).map(a => {
-    const q = unit.quiz[a.qIndex];
+    const q = session.questions[a.qIndex];
     const correctText = q.type === 'fill' ? q.answer : q.options[q.answer];
     return `<div class="review-item">
       <div class="q">${escapeHtml(q.question)}</div>
