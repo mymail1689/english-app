@@ -102,6 +102,16 @@ function getBookMeta(bookId) {
   return BOOKS_META.find(b => b.id === bookId) || BOOKS_META[0];
 }
 
+// 浏览器标签标题:随当前册/单元/模块变化
+const SITE_TITLE = '初中英语(人教版)同步学习';
+function setPageTitle(grade, unitTitle, section) {
+  const parts = [];
+  if (unitTitle) parts.push(unitTitle);
+  if (section && sectionLabel(section)) parts.push(sectionLabel(section));
+  if (grade) parts.push(grade);
+  document.title = parts.length ? parts.join(' · ') + ' - ' + SITE_TITLE : SITE_TITLE;
+}
+
 function firstReadyUnitId(bookId) {
   const meta = getBookMeta(bookId);
   const u = meta.units.find(u => u.status === 'ready');
@@ -338,6 +348,7 @@ function bottomNavHtml(activeSection) {
 function renderHomeView() {
   currentUnitId = null;
   const meta = getBookMeta(currentBookId);
+  document.title = SITE_TITLE + ' · ' + meta.grade;
 
   const bookTabs = BOOKS_META.map(b => `
     <button class="book-tab ${b.id === currentBookId ? 'active' : ''}" onclick="navigate('#/book/${b.id}')">${escapeHtml(b.grade)}</button>
@@ -376,6 +387,7 @@ function renderUnitLoadingSkeleton(bookId, unitId, section) {
   const meta = getBookMeta(bookId);
   const unitMeta = meta.units.find(u => String(u.id) === String(unitId));
   const title = unitMeta ? unitMeta.title : '';
+  setPageTitle(meta.grade, title, section);
   app.innerHTML = `
     <div class="topbar">
       <button class="back-btn" onclick="navigate('#/home')">‹</button>
@@ -390,6 +402,7 @@ function renderUnitLoadingSkeleton(bookId, unitId, section) {
 function renderUnitView(book, unit, section) {
   currentUnitId = unit.id;
   currentSection = section;
+  setPageTitle(book.grade, unit.title, section);
   let body = '';
   if (section === 'vocab') body = vocabHtml(book, unit);
   else if (section === 'reading') body = readingHtml(book, unit);
