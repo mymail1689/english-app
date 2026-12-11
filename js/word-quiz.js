@@ -644,6 +644,7 @@
       return (bookCache[bookId] || []).reduce(function (all, u) { return all.concat(u.vocab || []); }, []);
     },
     TYPES: TYPES,
+    injectCss: injectCss,          // 供 grammar-quiz.js 复用同一套样式
     _answerVariants: answerVariants
   };
 })(window);

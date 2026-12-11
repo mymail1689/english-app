@@ -335,7 +335,7 @@ function bottomNavHtml(activeSection) {
   return `<nav class="bottom-nav">
     ${items.map(it => {
       // 单词测评(wordquiz)属于"测评"下的子页,底部导航仍高亮"测评"
-      const active = activeSection === it.key || (it.key === 'quiz' && activeSection === 'wordquiz');
+      const active = activeSection === it.key || (it.key === 'quiz' && (activeSection === 'wordquiz' || activeSection === 'grammarquiz'));
       const href = it.key === 'home' ? '#/home' : `#/unit/${currentBookId}/${targetUnit}/${it.key}`;
       return `<button class="nav-item ${active ? 'active' : ''}" onclick="navigate('${href}')">
         <span class="icon">${it.icon}</span><span>${it.label}</span>
@@ -410,6 +410,7 @@ function renderUnitView(book, unit, section) {
   else if (section === 'listening') body = listeningHtml(unit);
   else if (section === 'quiz') body = quizTabsHtml(book, unit, 'quiz') + quizHtml(book, unit);
   else if (section === 'wordquiz') body = quizTabsHtml(book, unit, 'wordquiz') + `<div id="word-quiz-mount"></div>`;
+  else if (section === 'grammarquiz') body = quizTabsHtml(book, unit, 'grammarquiz') + `<div id="grammar-quiz-mount"><div class="empty-tip">正在加载语法题库…</div></div>`;
   else body = vocabHtml(book, unit);
 
   app.innerHTML = `
@@ -424,7 +425,7 @@ function renderUnitView(book, unit, section) {
 }
 
 function sectionLabel(section) {
-  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评' }[section] || '';
+  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评', grammarquiz: '语法测评' }[section] || '';
 }
 
 // ---------- 词汇 ----------
@@ -889,8 +890,9 @@ function onRetryQuiz(bookId, unitId) {
 // 题型:英译汉 / 汉译英 / 听音选义 / 看义拼写 / 听音写词,逻辑在 js/word-quiz.js
 function quizTabsHtml(book, unit, active) {
   const tabs = [
-    { key: 'quiz', label: '📝 综合测评' },
-    { key: 'wordquiz', label: '🔤 单词测评' }
+    { key: 'quiz', label: '综合测评' },
+    { key: 'wordquiz', label: '单词测评' },
+    { key: 'grammarquiz', label: '语法测评' }
   ];
   return `<div class="quiz-tabs">${tabs.map(t => `
     <button class="quiz-tab ${active === t.key ? 'active' : ''}" onclick="navigate('#/unit/${book.id}/${unit.id}/${t.key}')">${t.label}</button>
@@ -919,7 +921,57 @@ function mountWordQuiz(book, unit) {
   });
 }
 
+// ---------- 语法测评(grammarquiz):题库按册懒加载 data/grammar/<bookId>.js ----------
+// 新增某册题库时:放入 data/grammar/<bookId>.js 并在这里登记即可
+const GRAMMAR_FILES = {
+  g8a: 'data/grammar/g8a.js'
+};
+window.__grammarCache = window.__grammarCache || {};
+window.__registerGrammar = function (bookId, units) {
+  window.__grammarCache[bookId] = units;
+};
+const __grammarLoadPromises = {};
+
+function loadGrammarData(bookId) {
+  if (window.__grammarCache[bookId]) return Promise.resolve(window.__grammarCache[bookId]);
+  if (!GRAMMAR_FILES[bookId]) return Promise.resolve(null);
+  if (__grammarLoadPromises[bookId]) return __grammarLoadPromises[bookId];
+  const p = new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = GRAMMAR_FILES[bookId] + '?v=20261211c';
+    script.onload = () => resolve(window.__grammarCache[bookId] || null);
+    script.onerror = () => { delete __grammarLoadPromises[bookId]; reject(new Error('加载失败: ' + GRAMMAR_FILES[bookId])); };
+    document.body.appendChild(script);
+  });
+  __grammarLoadPromises[bookId] = p;
+  return p;
+}
+
+function mountGrammarQuiz(book, unit) {
+  const el = document.getElementById('grammar-quiz-mount');
+  if (!el) return;
+  if (!GRAMMAR_FILES[book.id]) {
+    const ready = BOOKS_META.filter(b => GRAMMAR_FILES[b.id]).map(b => b.grade).join('、');
+    el.innerHTML = `<div class="empty-tip">本册语法题库建设中。<br>目前已上线:${escapeHtml(ready)}</div>`;
+    return;
+  }
+  loadGrammarData(book.id).then(data => {
+    if (!document.body.contains(el)) return; // 期间已切换到别的页面
+    const bank = data && data[String(unit.id)];
+    if (!window.GrammarQuiz) {
+      el.innerHTML = `<div class="empty-tip">语法测评模块加载失败,请刷新页面重试。</div>`;
+    } else if (!bank || !bank.qs || !bank.qs.length) {
+      el.innerHTML = `<div class="empty-tip">本单元语法题库建设中。</div>`;
+    } else {
+      window.GrammarQuiz.mount(el, bank, { bookId: book.id, unitId: unit.id, unitTitle: unit.title });
+    }
+  }).catch(() => {
+    if (document.body.contains(el)) el.innerHTML = `<div class="empty-tip">语法题库加载失败,请检查网络后重试。</div>`;
+  });
+}
+
 function afterRenderHook(unit, section, book) {
   // 每次渲染后的附加逻辑
   if (section === 'wordquiz' && book) mountWordQuiz(book, unit);
+  if (section === 'grammarquiz' && book) mountGrammarQuiz(book, unit);
 }
