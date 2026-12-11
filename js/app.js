@@ -324,7 +324,8 @@ function bottomNavHtml(activeSection) {
   const targetUnit = currentUnitId || firstReadyUnitId(currentBookId);
   return `<nav class="bottom-nav">
     ${items.map(it => {
-      const active = activeSection === it.key;
+      // 单词测评(wordquiz)属于"测评"下的子页,底部导航仍高亮"测评"
+      const active = activeSection === it.key || (it.key === 'quiz' && activeSection === 'wordquiz');
       const href = it.key === 'home' ? '#/home' : `#/unit/${currentBookId}/${targetUnit}/${it.key}`;
       return `<button class="nav-item ${active ? 'active' : ''}" onclick="navigate('${href}')">
         <span class="icon">${it.icon}</span><span>${it.label}</span>
@@ -394,7 +395,8 @@ function renderUnitView(book, unit, section) {
   else if (section === 'reading') body = readingHtml(book, unit);
   else if (section === 'grammar') body = grammarHtml(unit);
   else if (section === 'listening') body = listeningHtml(unit);
-  else if (section === 'quiz') body = quizHtml(book, unit);
+  else if (section === 'quiz') body = quizTabsHtml(book, unit, 'quiz') + quizHtml(book, unit);
+  else if (section === 'wordquiz') body = quizTabsHtml(book, unit, 'wordquiz') + `<div id="word-quiz-mount"></div>`;
   else body = vocabHtml(book, unit);
 
   app.innerHTML = `
@@ -405,11 +407,11 @@ function renderUnitView(book, unit, section) {
     <div class="section">${body}</div>
     ${bottomNavHtml(section)}
   `;
-  afterRenderHook(unit, section);
+  afterRenderHook(unit, section, book);
 }
 
 function sectionLabel(section) {
-  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评' }[section] || '';
+  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评' }[section] || '';
 }
 
 // ---------- 词汇 ----------
@@ -870,6 +872,41 @@ function onRetryQuiz(bookId, unitId) {
   render();
 }
 
-function afterRenderHook() {
-  // 预留:每次渲染后的附加逻辑(目前无需操作)
+// ---------- 单词测评(wordquiz):单元测评下的子页 ----------
+// 题型:英译汉 / 汉译英 / 听音选义 / 看义拼写 / 听音写词,逻辑在 js/word-quiz.js
+function quizTabsHtml(book, unit, active) {
+  const tabs = [
+    { key: 'quiz', label: '📝 综合测评' },
+    { key: 'wordquiz', label: '🔤 单词测评' }
+  ];
+  return `<div class="quiz-tabs">${tabs.map(t => `
+    <button class="quiz-tab ${active === t.key ? 'active' : ''}" onclick="navigate('#/unit/${book.id}/${unit.id}/${t.key}')">${t.label}</button>
+  `).join('')}</div>`;
+}
+
+function mountWordQuiz(book, unit) {
+  const el = document.getElementById('word-quiz-mount');
+  if (!el) return;
+  if (!window.WordQuiz) {
+    el.innerHTML = `<div class="empty-tip">单词测评模块加载失败,请刷新页面重试。</div>`;
+    return;
+  }
+  if (!unit.vocab || !unit.vocab.length) {
+    el.innerHTML = `<div class="empty-tip">本单元暂无词汇数据。</div>`;
+    return;
+  }
+  // 整册词汇作为干扰项来源,单元词较少时选项更丰富
+  const bookUnits = window.__bookDataCache[book.id] || [];
+  const pool = bookUnits.reduce((all, u) => all.concat(u.vocab || []), []);
+  window.WordQuiz.mount(el, unit.vocab, {
+    bookId: book.id,
+    unitId: unit.id,
+    unitTitle: unit.title,
+    distractorPool: pool
+  });
+}
+
+function afterRenderHook(unit, section, book) {
+  // 每次渲染后的附加逻辑
+  if (section === 'wordquiz' && book) mountWordQuiz(book, unit);
 }
