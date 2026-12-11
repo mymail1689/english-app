@@ -927,7 +927,8 @@ const GRAMMAR_FILES = {
   g7a: 'data/grammar/g7a.js',
   g7b: 'data/grammar/g7b.js',
   g8a: 'data/grammar/g8a.js',
-  g8b: 'data/grammar/g8b.js'
+  g8b: 'data/grammar/g8b.js',
+  g9: 'data/grammar/g9.js'
 };
 window.__grammarCache = window.__grammarCache || {};
 window.__registerGrammar = function (bookId, units) {
@@ -941,7 +942,7 @@ function loadGrammarData(bookId) {
   if (__grammarLoadPromises[bookId]) return __grammarLoadPromises[bookId];
   const p = new Promise((resolve, reject) => {
     const script = document.createElement('script');
-    script.src = GRAMMAR_FILES[bookId] + '?v=20261212c';
+    script.src = GRAMMAR_FILES[bookId] + '?v=20261212d';
     script.onload = () => resolve(window.__grammarCache[bookId] || null);
     script.onerror = () => { delete __grammarLoadPromises[bookId]; reject(new Error('加载失败: ' + GRAMMAR_FILES[bookId])); };
     document.body.appendChild(script);
