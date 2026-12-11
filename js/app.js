@@ -345,39 +345,133 @@ function bottomNavHtml(activeSection) {
 }
 
 // ---------- 首页(只需要 BOOKS_META,不触发任何懒加载) ----------
+// 每册一套主题色(渐变起止色)
+const BOOK_THEMES = {
+  g7a: ['#0ea5e9', '#6366f1'],
+  g7b: ['#10b981', '#0891b2'],
+  g8a: ['#6366f1', '#8b5cf6'],
+  g8b: ['#8b5cf6', '#ec4899'],
+  g9:  ['#f97316', '#e11d48']
+};
+function bookTheme(id) { return BOOK_THEMES[id] || ['#6366f1', '#8b5cf6']; }
+function shortGrade(g) { return String(g).replace('年级', '').replace('册', ''); } // 七年级上册 → 七上
+
+function readJSON(key) {
+  try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+}
+// 三项测评的历史最佳(统一换算成百分制,没做过为 null)
+function unitScores(bookId, unitId) {
+  const q = getBestScore(bookId, unitId);
+  const w = readJSON('wq_best:' + bookId + ':' + unitId);
+  const g = readJSON('gq_best:' + bookId + ':' + unitId);
+  return {
+    quiz: q && q.total ? Math.round(q.score / q.total * 100) : null,
+    word: w && w.score != null ? w.score : null,
+    grammar: g && g.score != null ? g.score : null
+  };
+}
+function greeting() {
+  const h = new Date().getHours();
+  if (h < 5) return '夜深了,注意休息';
+  if (h < 11) return '早上好';
+  if (h < 14) return '中午好';
+  if (h < 18) return '下午好';
+  return '晚上好';
+}
+function getLastUnit() { return readJSON(LS_PREFIX + 'last_unit'); }
+function setLastUnit(bookId, unitId, section) {
+  try { localStorage.setItem(LS_PREFIX + 'last_unit', JSON.stringify({ bookId, unitId, section })); } catch (e) {}
+}
+
 function renderHomeView() {
   currentUnitId = null;
   const meta = getBookMeta(currentBookId);
   document.title = SITE_TITLE + ' · ' + meta.grade;
+  const [c1, c2] = bookTheme(meta.id);
+  const ready = meta.units.filter(u => u.status === 'ready');
 
-  const bookTabs = BOOKS_META.map(b => `
-    <button class="book-tab ${b.id === currentBookId ? 'active' : ''}" onclick="navigate('#/book/${b.id}')">${escapeHtml(b.grade)}</button>
-  `).join('');
+  // 本册学习统计
+  let mastered = 0, tested = 0, sum = 0, cnt = 0;
+  ready.forEach(u => {
+    mastered += getMastered(meta.id, u.id).length;
+    const s = unitScores(meta.id, u.id);
+    const vals = [s.quiz, s.word, s.grammar].filter(v => v != null);
+    if (vals.length) tested++;
+    vals.forEach(v => { sum += v; cnt++; });
+  });
+  const avg = cnt ? Math.round(sum / cnt) : null;
 
-  const cards = meta.units.map(u => {
-    const disabled = u.status !== 'ready';
-    const best = !disabled ? getBestScore(meta.id, u.id) : null;
-    const label = typeof u.id === 'string' && u.id.startsWith('s') ? 'S' + u.id.slice(1) : 'U' + u.id;
-    return `<button class="unit-card ${disabled ? 'disabled' : ''}" ${disabled ? '' : `onclick="navigate('#/unit/${meta.id}/${u.id}/vocab')"`}>
-      <div class="num">${label}</div>
-      <div class="info">
-        <div class="title">${escapeHtml(u.title)}</div>
-        ${disabled
-          ? `<span class="badge-soon">内容建设中</span>`
-          : `<div class="status">${best ? `最佳成绩 ${best.score}/${best.total}` : '点击开始学习'}</div>`}
+  // 继续学习:上次学到的单元;没有记录就从本册第一个单元开始
+  let cont = null;
+  const last = getLastUnit();
+  if (last) {
+    const lb = BOOKS_META.find(b => b.id === last.bookId);
+    const lu = lb && lb.units.find(u => String(u.id) === String(last.unitId) && u.status === 'ready');
+    if (lu) cont = { book: lb, unit: lu, section: last.section || 'vocab', resume: true };
+  }
+  if (!cont && ready.length) cont = { book: meta, unit: ready[0], section: 'vocab', resume: false };
+  const continueHtml = cont ? `
+    <button class="h-continue" onclick="navigate('#/unit/${cont.book.id}/${cont.unit.id}/${cont.section}')">
+      <div class="h-continue-icon">▶</div>
+      <div class="h-continue-text">
+        <span>${cont.resume ? `继续学习 · ${escapeHtml(shortGrade(cont.book.grade))} · ${escapeHtml(sectionLabel(cont.section))}` : '从这里开始'}</span>
+        <b>${escapeHtml(cont.unit.title)}</b>
       </div>
-      ${disabled ? '' : '<div class="chev">›</div>'}
+      <div class="h-continue-go">›</div>
+    </button>` : '';
+
+  const bookTabs = BOOKS_META.map(b => {
+    const [a, z] = bookTheme(b.id);
+    return `<button class="h-book ${b.id === meta.id ? 'active' : ''}" style="--c1:${a};--c2:${z}" onclick="navigate('#/book/${b.id}')">
+      <span class="h-book-dot"></span>${escapeHtml(b.grade)}</button>`;
+  }).join('');
+
+  const chip = (name, v) => `<span class="h-chip ${v == null ? '' : (v >= 85 ? 'hi' : v >= 60 ? 'mid' : 'lo')}">${name} ${v == null ? '—' : v}</span>`;
+  const cards = meta.units.map((u, i) => {
+    const disabled = u.status !== 'ready';
+    const num = typeof u.id === 'string' && u.id.startsWith('s') ? 'S' + u.id.slice(1) : 'U' + u.id;
+    const name = u.title.replace(/^(Starter Unit|Unit)\s+\d+\s*/, '') || u.title;
+    const kind = /^Starter/.test(u.title) ? 'Starter' : 'Unit';
+    const s = disabled ? {} : unitScores(meta.id, u.id);
+    const done = [s.quiz, s.word, s.grammar].filter(v => v != null).length;
+    return `<button class="h-unit ${disabled ? 'disabled' : ''}" style="animation-delay:${i * 35}ms" ${disabled ? '' : `onclick="navigate('#/unit/${meta.id}/${u.id}/vocab')"`}>
+      <div class="h-unit-top">
+        <span class="h-unit-num">${num}</span>
+        <span class="h-unit-kind">${kind}<br><em>${disabled ? '建设中' : (done ? `已测 ${done}/3` : '未测评')}</em></span>
+      </div>
+      <div class="h-unit-name">${escapeHtml(name)}</div>
+      ${disabled ? '' : `<div class="h-chips">${chip('综合', s.quiz)}${chip('单词', s.word)}${chip('语法', s.grammar)}</div>
+      <div class="h-progress"><i style="width:${Math.round(done / 3 * 100)}%"></i></div>`}
     </button>`;
   }).join('');
 
   app.innerHTML = `
-    <div class="topbar"><h1>初中英语同步学习<span class="sub">人教版 · ${escapeHtml(meta.desc)}</span></h1></div>
-    <div class="book-tabs">${bookTabs}</div>
-    <div class="home-hero">
-      <div class="grade">${escapeHtml(meta.grade)}</div>
-      <div class="desc">选择一个单元,开始词汇 · 课文 · 语法 · 测评的同步学习</div>
+    <div class="h-wrap" style="--c1:${c1};--c2:${c2}">
+      <header class="h-hero">
+        <div class="h-hero-top">
+          <div>
+            <div class="h-hello">${greeting()} 👋</div>
+            <h1 class="h-title">初中英语同步学习</h1>
+            <div class="h-sub">人教版 · 新课标 · 词汇 / 课文 / 语法 / 测评</div>
+          </div>
+          <div class="h-logo">英</div>
+        </div>
+        <div class="h-stats">
+          <div><b>${ready.length}</b><span>本册单元</span></div>
+          <div><b>${mastered}</b><span>已掌握单词</span></div>
+          <div><b>${tested}</b><span>已测评单元</span></div>
+          <div><b>${avg == null ? '—' : avg}</b><span>平均得分</span></div>
+        </div>
+      </header>
+      ${continueHtml}
+      <div class="h-label">选择册别</div>
+      <div class="h-books">${bookTabs}</div>
+      <div class="h-head">
+        <div class="h-label">${escapeHtml(meta.grade)}</div>
+        <div class="h-legend">卡片下方为三项测评的最佳成绩</div>
+      </div>
+      <div class="h-units">${cards}</div>
     </div>
-    <div class="unit-list">${cards}</div>
     ${bottomNavHtml('home')}
   `;
 }
@@ -403,6 +497,7 @@ function renderUnitView(book, unit, section) {
   currentUnitId = unit.id;
   currentSection = section;
   setPageTitle(book.grade, unit.title, section);
+  setLastUnit(book.id, unit.id, section);
   let body = '';
   if (section === 'vocab') body = vocabHtml(book, unit);
   else if (section === 'reading') body = readingHtml(book, unit);
@@ -942,7 +1037,7 @@ function loadGrammarData(bookId) {
   if (__grammarLoadPromises[bookId]) return __grammarLoadPromises[bookId];
   const p = new Promise((resolve, reject) => {
     const script = document.createElement('script');
-    script.src = GRAMMAR_FILES[bookId] + '?v=20261212d';
+    script.src = GRAMMAR_FILES[bookId] + '?v=20261212e';
     script.onload = () => resolve(window.__grammarCache[bookId] || null);
     script.onerror = () => { delete __grammarLoadPromises[bookId]; reject(new Error('加载失败: ' + GRAMMAR_FILES[bookId])); };
     document.body.appendChild(script);
