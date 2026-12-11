@@ -255,8 +255,8 @@ function ttsSpeak(text, rate) {
 // 单词发音按钮点击:优先真人录音,失败则用语音合成兜底
 // ---------- 预生成音频(微软 Azure 语音,由 tools/gen_audio.py 生成到 audio/<bookId>/) ----------
 // 已生成音频的册登记在这里;没登记的册、或某句没有音频时,自动退回原来的发音方式
-const AUDIO_BOOKS = { g8a: true };
-const AUDIO_VERSION = '20261212f';
+const AUDIO_BOOKS = { g8a: true, g8b: true };
+const AUDIO_VERSION = '20261212g';
 window.__audioCache = window.__audioCache || {};
 window.__registerAudio = function (bookId, map) { window.__audioCache[bookId] = map; };
 const __audioLoadPromises = {};
@@ -1114,7 +1114,7 @@ function loadGrammarData(bookId) {
   if (__grammarLoadPromises[bookId]) return __grammarLoadPromises[bookId];
   const p = new Promise((resolve, reject) => {
     const script = document.createElement('script');
-    script.src = GRAMMAR_FILES[bookId] + '?v=20261212e';
+    script.src = GRAMMAR_FILES[bookId] + '?v=20261212g';
     script.onload = () => resolve(window.__grammarCache[bookId] || null);
     script.onerror = () => { delete __grammarLoadPromises[bookId]; reject(new Error('加载失败: ' + GRAMMAR_FILES[bookId])); };
     document.body.appendChild(script);
