@@ -583,6 +583,24 @@ a { color: var(--primary); text-decoration: none; }
 .review-item .ans-bad { color: var(--danger); }
 .result-actions { display: flex; gap: 10px; justify-content: center; margin-top: 18px; }
 
+/* ---------- Quiz tabs: 综合测评 / 单词测评 ---------- */
+.quiz-tabs {
+  display: flex;
+  gap: 6px;
+  background: #e9eaf3;
+  padding: 4px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+.quiz-tab {
+  flex: 1;
+  padding: 9px 0;
+  border-radius: 9px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.quiz-tab.active { background: #fff; color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+
 /* ---------- Bottom nav ---------- */
 .bottom-nav {
   position: fixed;
@@ -624,6 +642,7 @@ a { color: var(--primary); text-decoration: none; }
 </head>
 <body>
 <div id="app"></div>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=20261211"></script>
+<script src="js/word-quiz.js?v=20261211"></script>
 </body>
 </html>
