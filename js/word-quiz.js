@@ -280,8 +280,9 @@
   };
 
   Quiz.prototype.speak = function (word, slow) {
-    if (typeof this.opts.speak === 'function') this.opts.speak(word, slow);
-    else speakWord(word, slow);
+    // opts.speak 返回 false 表示没有可用音频,改用自带的发音方式
+    if (typeof this.opts.speak === 'function' && this.opts.speak(word, slow) !== false) return;
+    speakWord(word, slow);
   };
 
   Quiz.prototype.getWrong = function () { return store('wq_wrong:' + this.keyBase) || []; };

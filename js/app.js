@@ -239,7 +239,8 @@ function pickEnglishVoice() {
   if (anyUS) return anyUS;
   return cachedVoices.find(v => /^en/i.test(v.lang)) || null;
 }
-function speak(text, rate) {
+function ttsSpeak(text, rate) {
+  stopAudio();
   if (!window.speechSynthesis) { alert('当前浏览器不支持语音合成朗读'); return; }
   window.speechSynthesis.cancel();
   const utter = new SpeechSynthesisUtterance(text);
@@ -252,12 +253,86 @@ function speak(text, rate) {
 }
 
 // 单词发音按钮点击:优先真人录音,失败则用语音合成兜底
+// ---------- 预生成音频(微软 Azure 语音,由 tools/gen_audio.py 生成到 audio/<bookId>/) ----------
+// 已生成音频的册登记在这里;没登记的册、或某句没有音频时,自动退回原来的发音方式
+const AUDIO_BOOKS = { g8a: true };
+const AUDIO_VERSION = '20261212f';
+window.__audioCache = window.__audioCache || {};
+window.__registerAudio = function (bookId, map) { window.__audioCache[bookId] = map; };
+const __audioLoadPromises = {};
+function loadAudioManifest(bookId) {
+  if (!AUDIO_BOOKS[bookId] || window.__audioCache[bookId]) return Promise.resolve();
+  if (!__audioLoadPromises[bookId]) {
+    __audioLoadPromises[bookId] = new Promise(resolve => {
+      const sc = document.createElement('script');
+      sc.src = 'audio/' + bookId + '/manifest.js?v=' + AUDIO_VERSION;
+      sc.onload = () => resolve();
+      sc.onerror = () => { delete __audioLoadPromises[bookId]; resolve(); };
+      document.body.appendChild(sc);
+    });
+  }
+  return __audioLoadPromises[bookId];
+}
+function findAudio(text) {
+  const key = String(text || '').replace(/\s+/g, ' ').trim();
+  if (!key) return null;
+  const books = [currentBookId].concat(Object.keys(window.__audioCache));
+  for (const b of books) {
+    const m = window.__audioCache[b];
+    if (m && m[key]) return 'audio/' + b + '/' + m[key];
+  }
+  return null;
+}
+let currentAudio = null;
+function stopAudio() {
+  if (currentAudio) { try { currentAudio.pause(); } catch (e) {} currentAudio = null; }
+}
+// 播放预生成音频;没有对应文件返回 null。返回的 handle.onend 在播完时调用(兼容原来 utter.onend 的用法)
+function playPrecomputed(text, rate, onFail) {
+  const url = findAudio(text);
+  if (!url) return null;
+  stopAudio();
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  const handle = {};
+  const audio = new Audio(url);
+  audio.defaultPlaybackRate = audio.playbackRate = rate || 1;
+  audio.preservesPitch = audio.mozPreservesPitch = audio.webkitPreservesPitch = true; // 慢速播放不变调
+  let failed = false;
+  const fail = () => {
+    if (failed) return;
+    failed = true;
+    if (currentAudio === audio) currentAudio = null;
+    if (onFail) onFail(handle);
+  };
+  audio.onended = () => { if (currentAudio === audio) currentAudio = null; if (handle.onend) handle.onend(); };
+  audio.onerror = fail;
+  currentAudio = audio;
+  const pr = audio.play();
+  if (pr && pr.catch) pr.catch(fail);
+  return handle;
+}
+// 整句朗读:优先预生成音频,失败或没有时用浏览器语音合成
+function speak(text, rate) {
+  const h = playPrecomputed(text, rate, handle => {
+    const u = ttsSpeak(text, rate);
+    if (u) u.onend = () => { if (handle.onend) handle.onend(); };
+  });
+  return h || ttsSpeak(text, rate);
+}
+
+// 单词发音:优先预生成音频;没有时用在线真人录音,再不行用语音合成
 async function playWord(word, btn) {
+  if (playPrecomputed(word, 1, () => playWordOnline(word, btn))) return;
+  await playWordOnline(word, btn);
+}
+async function playWordOnline(word, btn) {
   if (btn) btn.classList.add('loading');
   const url = await fetchWordAudio(word);
   if (btn) btn.classList.remove('loading');
   if (url) {
+    stopAudio();
     const audio = new Audio(url);
+    currentAudio = audio;
     audio.play().catch(() => speak(word));
   } else {
     speak(word);
@@ -310,7 +385,7 @@ async function render() {
   renderUnitLoadingSkeleton(route.bookId, route.unitId, route.section);
   let unit;
   try {
-    unit = await getUnit(route.bookId, route.unitId);
+    unit = (await Promise.all([getUnit(route.bookId, route.unitId), loadAudioManifest(route.bookId)]))[0];
   } catch (e) {
     if (myToken !== renderToken) return;
     app.innerHTML = `<div class="section"><div class="empty-tip">内容加载失败,请检查网络后重试。</div></div>${bottomNavHtml('')}`;
@@ -1012,7 +1087,9 @@ function mountWordQuiz(book, unit) {
     bookId: book.id,
     unitId: unit.id,
     unitTitle: unit.title,
-    distractorPool: pool
+    distractorPool: pool,
+    // 有预生成音频就播放(慢速按 0.7 倍),没有返回 false,由单词测评用自带方式发音
+    speak: (w, slow) => !!playPrecomputed(w, slow ? 0.7 : 1, () => playWord(w))
   });
 }
 
