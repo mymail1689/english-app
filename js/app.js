@@ -255,8 +255,8 @@ function ttsSpeak(text, rate) {
 // 单词发音按钮点击:优先真人录音,失败则用语音合成兜底
 // ---------- 预生成音频(微软 Azure 语音,由 tools/gen_audio.py 生成到 audio/<bookId>/) ----------
 // 已生成音频的册登记在这里;没登记的册、或某句没有音频时,自动退回原来的发音方式
-const AUDIO_BOOKS = { g7b: true, g8a: true, g8b: true };
-const AUDIO_VERSION = '20261212h';
+const AUDIO_BOOKS = { g7a: true, g7b: true, g8a: true, g8b: true, g9: true };
+const AUDIO_VERSION = '20261212i';
 window.__audioCache = window.__audioCache || {};
 window.__registerAudio = function (bookId, map) { window.__audioCache[bookId] = map; };
 const __audioLoadPromises = {};
