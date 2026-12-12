@@ -453,7 +453,7 @@
     const t = today();
     page(isNew ? '制定学习计划' : '编辑学习计划', '6 天学习 + 1 天小结', `
       <div class="p-card">
-        <div class="p-field"><label>开始日期</label><div class="p-row">
+        <div class="p-field"><label style="width:auto">开始日期</label><div class="p-row">
           <input type="date" class="p-date" value="${d.start}" onchange="Plan.ed('start',this.value)">
           <button class="p-mini" onclick="Plan.ed('start','${t}')">今天</button>
           <button class="p-mini" onclick="Plan.ed('start','${addD(t, 1)}')">明天</button>
