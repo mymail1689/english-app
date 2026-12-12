@@ -633,7 +633,7 @@ function vocabHtml(book, unit) {
       <div class="flash-meaning">${escapeHtml(v.meaning)}</div>
       <div class="flash-example">${escapeHtml(v.example)}<div class="cn">${escapeHtml(v.exampleCn)}</div></div>
       <div class="flash-bottom">
-        <button class="mark-btn ${isMastered ? 'active' : ''}" onclick="onToggleMastered('${book.id}','${unit.id}','${escapeHtml(v.word)}')">
+        <button class="mark-btn ${isMastered ? 'active' : ''}" data-word="${escapeHtml(v.word)}" onclick="onToggleMastered('${book.id}','${unit.id}',this.dataset.word)">
           ${isMastered ? '✓ 已掌握' : '标记已掌握'}
         </button>
       </div>
@@ -970,7 +970,7 @@ function quizHtml(book, unit) {
   }
 
   const listenBtn = q.type === 'listening'
-    ? `<button class="quiz-listen-btn" onclick="speak('${escapeHtml(q.audioText).replace(/'/g, "\\'")}', 1)">🔊 播放录音</button>`
+    ? `<button class="quiz-listen-btn" onclick="onPlayQuizAudio()">🔊 播放录音</button>`
     : '';
 
   const canSubmitFill = q.type === 'fill' && !session.locked;
@@ -995,6 +995,13 @@ function quizHtml(book, unit) {
       </div>
     </div>
   `;
+}
+
+// 播放当前听力题的录音(从 session 取原文,避免句子里的撇号 ' 破坏 onclick)
+function onPlayQuizAudio() {
+  const session = quizSessions[quizKey(currentBookId, currentUnitId)];
+  const q = session && session.questions[session.current];
+  if (q && q.audioText) speak(q.audioText, 1);
 }
 
 function onSelectOption(i) {
