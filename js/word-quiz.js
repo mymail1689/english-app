@@ -499,6 +499,8 @@
 
     // 历史最佳（错词专练不计入）
     var bestKey = 'wq_best:' + this.keyBase, best = store(bestKey), newBest = false;
+    // 通知学习计划:完成了一次测评
+    try { window.dispatchEvent(new CustomEvent('study', { detail: { t: 'quiz', k: 'word', b: this.opts.bookId, u: this.opts.unitId, sc: score, w: !!this.wrongOnly } })); } catch (e) {}
     if (!this.wrongOnly && (!best || score > best.score)) {
       newBest = true;
       store(bestKey, { score: score, date: new Date().toLocaleDateString('zh-CN') });

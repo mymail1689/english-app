@@ -180,6 +180,12 @@ function toggleMastered(bookId, unitId, word) {
   const idx = list.indexOf(word);
   if (idx >= 0) list.splice(idx, 1); else list.push(word);
   setMastered(bookId, unitId, list);
+  emitStudy({ t: 'master', b: bookId, u: unitId, on: idx < 0 });
+}
+
+// 学习事件:供学习计划(js/plan.js)记录 —— visit 进入单元 / master 标记掌握 / quiz 完成测评
+function emitStudy(detail) {
+  try { window.dispatchEvent(new CustomEvent('study', { detail })); } catch (e) {}
 }
 
 function getBestScore(bookId, unitId) {
@@ -352,6 +358,9 @@ function parseHash() {
   if (parts[0] === 'book' && parts[1]) {
     return { view: 'home', bookId: parts[1] };
   }
+  if (parts[0] === 'plan') {
+    return { view: 'plan', bookId: null, sub: parts[1] || '', arg: parts[2] };
+  }
   if (parts[0] === 'unit' && parts[1] && parts[2]) {
     return { view: 'unit', bookId: parts[1], unitId: parts[2], section: parts[3] || 'vocab' };
   }
@@ -374,6 +383,12 @@ async function render() {
     setLastBookId(currentBookId);
   } else if (!currentBookId) {
     currentBookId = getLastBookId() || BOOKS_META[0].id;
+  }
+
+  if (route.view === 'plan') {
+    currentUnitId = null;
+    if (window.Plan) window.Plan.view(route); else navigate('#/home');
+    return;
   }
 
   if (route.view === 'home') {
@@ -538,6 +553,7 @@ function renderHomeView() {
           <div><b>${avg == null ? '—' : avg}</b><span>平均得分</span></div>
         </div>
       </header>
+      ${window.Plan ? window.Plan.homeCard() : ''}
       ${continueHtml}
       <div class="h-label">选择册别</div>
       <div class="h-books">${bookTabs}</div>
@@ -573,6 +589,7 @@ function renderUnitView(book, unit, section) {
   currentSection = section;
   setPageTitle(book.grade, unit.title, section);
   setLastUnit(book.id, unit.id, section);
+  emitStudy({ t: 'visit', b: book.id, u: unit.id, s: section, vc: (unit.vocab || []).length });
   let body = '';
   if (section === 'vocab') body = vocabHtml(book, unit);
   else if (section === 'reading') body = readingHtml(book, unit);
@@ -1020,6 +1037,7 @@ function onNextQuestion(bookId, unitId) {
   session.inputVal = '';
   if (session.current >= session.questions.length) {
     saveBestScore(bookId, unitId, session.correctCount, session.questions.length);
+    emitStudy({ t: 'quiz', k: 'quiz', b: bookId, u: unitId, sc: Math.round(session.correctCount / session.questions.length * 100) });
   }
   render();
 }
