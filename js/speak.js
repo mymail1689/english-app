@@ -15,7 +15,7 @@
  *     onScored(score, result, best)   每次评分后回调
  *   }
  *
- * 评分(0-100)由三部分组成:
+ * 评分(0-100)由三部分组成(权重 70% / 20% / 10%,可切换 宽松 / 标准 / 严格):
  *   内容准确  浏览器语音识别(Web Speech API)把录音转成文字,与原文逐词比对(容忍同音词、英美拼写、缩写)
  *   发音相似  录音与预生成的标准音频做声学对比(MFCC + DTW),完全在本地计算,不上传录音
  *   语速流利  有效发音时长与标准音的比例
@@ -201,7 +201,7 @@
       var a = align(R, mergeSplit(R, tokens(h))), got = 0, n = R.length;
       a.st.forEach(function (s, i) {
         if (wt[i] < 1 && s === 'miss') s = a.st[i] = 'near';
-        got += wt[i] * (s === 'ok' ? 1 : (s === 'near' ? 0.5 : 0));
+        got += wt[i] * (s === 'ok' ? 1 : (s === 'near' ? 0.7 : 0));
       });
       var acc = got / W * 100 - Math.max(0, a.ins - Math.max(1, Math.round(n * 0.25))) * 5;
       acc = clamp(acc, 0, 100);
@@ -330,13 +330,21 @@
     }
     return prev[m] / (n + m);
   }
-  // 距离 → 0-100(用本项目的标准音频做过标定:同一词 ≈ 11,不同词 ≈ 18)
-  function acScore(dist) { return 100 / (1 + Math.exp((dist - 16) / 1.8)); }
-  // 有效发音时长 / 标准音时长:0.75~1.7 倍都算正常(初学者读得慢一些很正常)
+  // 评分标准(可在面板底部切换,记在 localStorage 的 sp_level)
+  var LEVELS = { loose: { t: '宽松', off: 2, cap: 80 }, std: { t: '标准', off: 0, cap: 70 }, strict: { t: '严格', off: -2.5, cap: 60 } };
+  function curLevel() { var k = null; try { k = localStorage.getItem('sp_level'); } catch (e) {} return LEVELS[k] ? k : 'std'; }
+  // 距离 → 0-100。用 10 种不同音色(男/女/童声)标定:读同一个词距离约 10~17,读别的词约 17~23;
+  // 句子同内容约 11~17,不同内容 28 以上。所以不同嗓音、口音读对了也能拿到高分
+  var AC_CENTER = { word: 19.5, phrase: 21, sentence: 24 };
+  function acScore(dist, kind) {
+    var c = (AC_CENTER[kind] || 19.5) + LEVELS[curLevel()].off, sc = kind === 'sentence' ? 2 : 1.5;
+    return 100 / (1 + Math.exp((dist - c) / sc));
+  }
+  // 有效发音时长 / 标准音时长:0.6~2 倍都算正常(初学者读得慢一些很正常)
   function fluency(r) {
-    if (r >= 0.75 && r <= 1.7) return 100;
-    if (r < 0.75) return clamp(100 * (r - 0.35) / 0.4, 0, 100);
-    return clamp(100 * (3 - r) / 1.3, 0, 100);
+    if (r >= 0.6 && r <= 2.0) return 100;
+    if (r < 0.6) return clamp(100 * (r - 0.25) / 0.35, 0, 100);
+    return clamp(100 * (3.5 - r) / 1.5, 0, 100);
   }
   function to16k(x, sr) {
     if (sr === 16000) return x;
@@ -507,17 +515,19 @@
       if (r.st) { r.acc = Math.round(r.st.acc); r.heardText = r.st.hyp; }
     } else if (srTried) r.srEmpty = true;
     if (user && ref && ref.f.length >= 4 && user.f.length >= 4) {
-      r.ac = Math.round(acScore(dtwDist(ref.f, user.f)));
+      r.ac = Math.round(acScore(dtwDist(ref.f, user.f), item.kind));
       r.ratio = user.dur / ref.dur;
       r.flu = Math.round(fluency(r.ratio));
     }
     if (r.acc != null) {
-      var tot = r.ac != null ? r.acc * 0.6 + r.ac * 0.3 + r.flu * 0.1 : r.acc;
-      if (r.acc < 40) tot = Math.min(tot, r.acc + 15);   // 内容基本不对时,声音再像也不给高分
+      var acx = r.ac;
+      if (acx != null && r.acc >= 90) acx = Math.max(acx, 60);   // 内容全读对时,嗓音 / 口音不同不再大幅扣分
+      var tot = acx != null ? r.acc * 0.7 + acx * 0.2 + r.flu * 0.1 : r.acc;
+      if (r.acc < 40) tot = Math.min(tot, r.acc + 20);   // 内容基本不对时,声音再像也不给高分
       r.score = Math.round(tot);
     } else if (r.ac != null) {
-      r.score = Math.round(r.ac * 0.8 + r.flu * 0.2);
-      if (r.srEmpty) r.score = Math.min(r.score, 60); else r.acOnly = true;
+      r.score = Math.round(r.ac * 0.85 + r.flu * 0.15);
+      if (r.srEmpty) r.score = Math.min(r.score, LEVELS[curLevel()].cap); else r.acOnly = true;
     } else if (r.srEmpty) r.note = 'unrecognized';
     return r;
   }
@@ -618,6 +628,9 @@
     } else if (a === 'word') {
       var w = b.getAttribute('data-w');
       if (w && !busy) { this.stopMine(); if (this.o.demo) this.o.demo({ kind: 'word', key: w, text: w }, false); else ttsFallback(w); }
+    } else if (a === 'lv') {
+      try { localStorage.setItem('sp_level', b.getAttribute('data-v')); } catch (e) {}
+      if (this.last && this.state === 'done') this.score(); else this.render();
     } else if (a === 'srretry') {
       try { sessionStorage.removeItem('sp_sr_off'); } catch (e) {}
       this.render();
@@ -673,18 +686,22 @@
       if (self.dead) return;
       var srRes = r[0], ref = r[1];
       if (srRes && srRes.err && SR_FATAL[srRes.err]) { try { sessionStorage.setItem('sp_sr_off', srRes.err); } catch (e) {} }
-      var user = features(to16k(audio.pcm, audio.sr));
-      self.res = computeScore(self.item, user, ref, srRes, audio.heard);
+      self.last = { user: features(to16k(audio.pcm, audio.sr)), ref: ref, srRes: srRes, heard: audio.heard };
       self.state = 'done';
-      if (self.res.score != null) {
-        self.best = saveItemBest(self.o.bookId, self.o.unitId, self.item.key, self.res.score);
-        if (self.o.onScored) self.o.onScored(self.res.score, self.res, self.best);
-      }
-      self.render();
+      self.score();
     }).catch(function (e) {
       if (self.dead) return;
       self.state = 'idle'; self.msg = '评分出错:' + ((e && e.message) || e); self.render();
     });
+  };
+  Practice.prototype.score = function () {
+    var L = this.last;
+    this.res = computeScore(this.item, L.user, L.ref, L.srRes, L.heard);
+    if (this.res.score != null) {
+      this.best = saveItemBest(this.o.bookId, this.o.unitId, this.item.key, this.res.score);
+      if (this.o.onScored) this.o.onScored(this.res.score, this.res, this.best);
+    }
+    this.render();
   };
   Practice.prototype.destroy = function () {
     this.dead = true;
@@ -759,9 +776,16 @@
       ((st === 'rec' || st === 'busy') && this.sr ? '<div class="sp-live">' + esc(this.live || '') + '</div>' : '') +
       (this.msg ? '<div class="sp-warn">' + esc(this.msg) + '</div>' : '') +
       (st === 'done' && r ? resultHtml(r, this.best) : '') +
+      levelHtml('data-sp') +
       '<div class="sp-engine">' + engineNote() + '</div>' +
     '</div>';
   };
+  function levelHtml(attr) {
+    var k = curLevel();
+    return '<div class="sp-lvs">评分标准:' + Object.keys(LEVELS).map(function (x) {
+      return '<button ' + attr + '="lv" data-v="' + x + '"' + (x === k ? ' class="on"' : '') + '>' + LEVELS[x].t + '</button>';
+    }).join('') + '</div>';
+  }
   function ttsFallback(text, slow) {
     if (!global.speechSynthesis) return;
     global.speechSynthesis.cancel();
@@ -840,6 +864,9 @@
       writeJSON('sq_settings', this.set); this.render();
     } else if (a === 'count') {
       this.set.count = +v; writeJSON('sq_settings', this.set); this.render();
+    } else if (a === 'lv') {
+      try { localStorage.setItem('sp_level', v); } catch (e) {}
+      this.render();
     } else if (a === 'start') {
       this.begin(this.pick(), false);
     } else if (a === 'skip' || a === 'next') {
@@ -908,7 +935,7 @@
         '<div class="sp-label">数量</div><div class="sp-chips">' + chipsC + '</div>' +
         (best ? '<div class="sp-desc" style="margin-top:14px">历史最佳:<b style="color:' + levelOf(best.score).c + '">' + best.score + ' 分</b></div>' : '') +
         (env ? '<div class="sp-warn">' + esc(env) + '</div>' : '') +
-        '<button class="sp-primary sp-start" data-q="start">开始测评</button>' +
+        '<button class="sp-primary sp-start" data-q="start">开始测评</button>' + levelHtml('data-q') +
         '<div class="sp-engine">' + engineNote().replace(/<button[^>]*>.*?<\/button>/, '') + '</div>' +
       '</div>';
       return;
@@ -1035,6 +1062,9 @@
       '.sp-miss{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--text-muted,#6b7280)}',
       '.sp-miss button{font-size:13px;color:#dc2626;background:#fef2f2;border-radius:999px;padding:4px 10px}',
       '.sp-best{margin-top:8px;font-size:12px;color:var(--text-muted,#6b7280);text-align:right}',
+      '.sp-lvs{margin-top:12px;display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:12px;color:#9499a6}',
+      '.sp-lvs button{font-size:12px;padding:3px 11px;border-radius:999px;background:#f1f2f6;color:var(--text-muted,#6b7280)}',
+      '.sp-lvs button.on{background:var(--primary-light,#eef2ff);color:var(--primary,#4f46e5);font-weight:600}',
       '.sp-engine{margin-top:12px;font-size:11.5px;color:#9499a6;line-height:1.6}',
       '.sp-engine button{color:var(--primary,#4f46e5);font-size:11.5px;text-decoration:underline;margin-left:4px}',
       '.sp-card{background:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}',
