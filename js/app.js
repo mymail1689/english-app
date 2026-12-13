@@ -425,7 +425,7 @@ function bottomNavHtml(activeSection) {
   return `<nav class="bottom-nav">
     ${items.map(it => {
       // 单词测评(wordquiz)属于"测评"下的子页,底部导航仍高亮"测评"
-      const active = activeSection === it.key || (it.key === 'quiz' && (activeSection === 'wordquiz' || activeSection === 'grammarquiz'));
+      const active = activeSection === it.key || (it.key === 'quiz' && (activeSection === 'wordquiz' || activeSection === 'grammarquiz' || activeSection === 'speakquiz'));
       const href = it.key === 'home' ? '#/home' : `#/unit/${currentBookId}/${targetUnit}/${it.key}`;
       return `<button class="nav-item ${active ? 'active' : ''}" onclick="navigate('${href}')">
         <span class="icon">${it.icon}</span><span>${it.label}</span>
@@ -454,10 +454,12 @@ function unitScores(bookId, unitId) {
   const q = getBestScore(bookId, unitId);
   const w = readJSON('wq_best:' + bookId + ':' + unitId);
   const g = readJSON('gq_best:' + bookId + ':' + unitId);
+  const sp = readJSON('sq_best:' + bookId + ':' + unitId);
   return {
     quiz: q && q.total ? Math.round(q.score / q.total * 100) : null,
     word: w && w.score != null ? w.score : null,
-    grammar: g && g.score != null ? g.score : null
+    grammar: g && g.score != null ? g.score : null,
+    speak: sp && sp.score != null ? sp.score : null
   };
 }
 function greeting() {
@@ -485,7 +487,7 @@ function renderHomeView() {
   ready.forEach(u => {
     mastered += getMastered(meta.id, u.id).length;
     const s = unitScores(meta.id, u.id);
-    const vals = [s.quiz, s.word, s.grammar].filter(v => v != null);
+    const vals = [s.quiz, s.word, s.grammar, s.speak].filter(v => v != null);
     if (vals.length) tested++;
     vals.forEach(v => { sum += v; cnt++; });
   });
@@ -523,15 +525,15 @@ function renderHomeView() {
     const name = u.title.replace(/^(Starter Unit|Unit)\s+\d+\s*/, '') || u.title;
     const kind = /^Starter/.test(u.title) ? 'Starter' : 'Unit';
     const s = disabled ? {} : unitScores(meta.id, u.id);
-    const done = [s.quiz, s.word, s.grammar].filter(v => v != null).length;
+    const done = [s.quiz, s.word, s.grammar, s.speak].filter(v => v != null).length;
     return `<button class="h-unit ${disabled ? 'disabled' : ''}" style="animation-delay:${i * 35}ms" ${disabled ? '' : `onclick="navigate('#/unit/${meta.id}/${u.id}/vocab')"`}>
       <div class="h-unit-top">
         <span class="h-unit-num">${num}</span>
-        <span class="h-unit-kind">${kind}<br><em>${disabled ? '建设中' : (done ? `已测 ${done}/3` : '未测评')}</em></span>
+        <span class="h-unit-kind">${kind}<br><em>${disabled ? '建设中' : (done ? `已测 ${done}/4` : '未测评')}</em></span>
       </div>
       <div class="h-unit-name">${escapeHtml(name)}</div>
-      ${disabled ? '' : `<div class="h-chips">${chip('综合', s.quiz)}${chip('单词', s.word)}${chip('语法', s.grammar)}</div>
-      <div class="h-progress"><i style="width:${Math.round(done / 3 * 100)}%"></i></div>`}
+      ${disabled ? '' : `<div class="h-chips">${chip('综合', s.quiz)}${chip('单词', s.word)}${chip('语法', s.grammar)}${chip('口语', s.speak)}</div>
+      <div class="h-progress"><i style="width:${Math.round(done / 4 * 100)}%"></i></div>`}
     </button>`;
   }).join('');
 
@@ -559,7 +561,7 @@ function renderHomeView() {
       <div class="h-books">${bookTabs}</div>
       <div class="h-head">
         <div class="h-label">${escapeHtml(meta.grade)}</div>
-        <div class="h-legend">卡片下方为三项测评的最佳成绩</div>
+        <div class="h-legend">卡片下方为四项测评的最佳成绩</div>
       </div>
       <div class="h-units">${cards}</div>
     </div>
@@ -598,6 +600,7 @@ function renderUnitView(book, unit, section) {
   else if (section === 'quiz') body = quizTabsHtml(book, unit, 'quiz') + quizHtml(book, unit);
   else if (section === 'wordquiz') body = quizTabsHtml(book, unit, 'wordquiz') + `<div id="word-quiz-mount"></div>`;
   else if (section === 'grammarquiz') body = quizTabsHtml(book, unit, 'grammarquiz') + `<div id="grammar-quiz-mount"><div class="empty-tip">正在加载语法题库…</div></div>`;
+  else if (section === 'speakquiz') body = quizTabsHtml(book, unit, 'speakquiz') + `<div id="speak-quiz-mount"></div>`;
   else body = vocabHtml(book, unit);
 
   app.innerHTML = `
@@ -612,7 +615,7 @@ function renderUnitView(book, unit, section) {
 }
 
 function sectionLabel(section) {
-  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评', grammarquiz: '语法测评' }[section] || '';
+  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评', grammarquiz: '语法测评', speakquiz: '口语测评' }[section] || '';
 }
 
 // ---------- 词汇 ----------
@@ -629,6 +632,7 @@ function vocabHtml(book, unit) {
         <span class="flash-phonetic">${v.phonetic ? escapeHtml(v.phonetic) : ''}</span>
         <span class="flash-pos">${escapeHtml(v.pos)}</span>
         <button class="flash-audio-btn" data-word="${escapeHtml(v.word)}" onclick="onPlayWordClick(this)">🔊</button>
+        <button class="flash-mic-btn" data-word="${escapeHtml(v.word)}" onclick="onSpeakVocab(this)" title="跟读评分">🎤${speakBadge(book.id, unit.id, v.word)}</button>
       </div>
       <div class="flash-meaning">${escapeHtml(v.meaning)}</div>
       <div class="flash-example">${escapeHtml(v.example)}<div class="cn">${escapeHtml(v.exampleCn)}</div></div>
@@ -680,7 +684,7 @@ function readingHtml(book, unit) {
         </div>
         ${p.sentences.map((s, si) => `
           <div class="reading-para-block">
-            <div class="reading-en" onclick="onReadSentence(${pi}, ${si})">${escapeHtml(s.en)}<span class="audio-icon">🔊</span></div>
+            <div class="reading-en" onclick="onReadSentence(${pi}, ${si})">${escapeHtml(s.en)}<span class="audio-icon">🔊</span><button class="read-mic" onclick="event.stopPropagation();onSpeakReading(this, ${pi}, ${si})" title="跟读评分">🎤${speakBadge(book.id, unit.id, s.en)}</button></div>
             ${readingShowCn ? `<div class="reading-cn">${escapeHtml(s.cn)}</div>` : ''}
           </div>
         `).join('')}
@@ -739,6 +743,7 @@ function listeningHtml(unit) {
         <div class="listen-en">${escapeHtml(s.en)}</div>
         <div class="listen-cn hidden" id="cn-${i}">${escapeHtml(s.cn)}</div>
       </div>
+      <button class="listen-mic" onclick="onSpeakListen(this, ${i})" title="跟读评分">🎤${speakBadge(currentBookId, unit.id, s.en)}</button>
       <button class="toggle-chip" style="flex-shrink:0" onclick="onToggleCn(${i})">译文</button>
     </div>
   `).join('') || `<div class="empty-tip">本单元听力内容建设中。</div>`;
@@ -1087,7 +1092,8 @@ function quizTabsHtml(book, unit, active) {
   const tabs = [
     { key: 'quiz', label: '综合测评' },
     { key: 'wordquiz', label: '单词测评' },
-    { key: 'grammarquiz', label: '语法测评' }
+    { key: 'grammarquiz', label: '语法测评' },
+    { key: 'speakquiz', label: '口语测评' }
   ];
   return `<div class="quiz-tabs">${tabs.map(t => `
     <button class="quiz-tab ${active === t.key ? 'active' : ''}" onclick="navigate('#/unit/${book.id}/${unit.id}/${t.key}')">${t.label}</button>
@@ -1175,4 +1181,62 @@ function afterRenderHook(unit, section, book) {
   // 每次渲染后的附加逻辑
   if (section === 'wordquiz' && book) mountWordQuiz(book, unit);
   if (section === 'grammarquiz' && book) mountGrammarQuiz(book, unit);
+  if (section === 'speakquiz' && book) mountSpeakQuiz(book, unit);
+}
+
+// ---------- 跟读录音 + 发音评分(逻辑在 js/speak.js) ----------
+// 词汇卡片 / 课文 / 听力的每一条都有 🎤 按钮,弹出跟读评分面板;测评页的「口语测评」逐条跟读给出单元总分
+function speakOpts(extra) {
+  return Object.assign({
+    bookId: currentBookId,
+    unitId: currentUnitId,
+    findAudio: findAudio,       // 预生成的标准音频,用于声学对比评分
+    stopAudio: () => { stopAudio(); if (window.speechSynthesis) window.speechSynthesis.cancel(); },
+    // 示范音:句子 / 慢速用整句朗读,单词用单词发音(都会优先用预生成音频)
+    demo: (it, slow) => (it.kind === 'sentence' || slow) ? speak(it.key, slow ? 0.7 : 1) : playWord(it.key)
+  }, extra || {});
+}
+function speakBadge(bookId, unitId, key) {
+  const s = window.Speak ? window.Speak.itemBest(bookId, unitId, key) : null;
+  return s == null ? '' : `<em class="sp-badge ${window.Speak.levelClass(s)}">${s}</em>`;
+}
+function updateSpeakBadge(btn, best) {
+  if (!btn || best == null || !window.Speak || !document.body.contains(btn)) return;
+  let em = btn.querySelector('em');
+  if (!em) { em = document.createElement('em'); btn.appendChild(em); }
+  em.className = 'sp-badge ' + window.Speak.levelClass(best);
+  em.textContent = best;
+}
+function openSpeak(btn, item) {
+  if (!window.Speak || !item) { alert('跟读模块加载失败,请刷新页面重试'); return; }
+  window.Speak.open(item, speakOpts({ onScored: (sc, res, best) => updateSpeakBadge(btn, best) }));
+}
+function onSpeakVocab(btn) {
+  const word = btn.getAttribute('data-word');
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const v = unit && (unit.vocab || []).find(x => x.word === word);
+    if (v) openSpeak(btn, window.Speak && window.Speak.itemFromVocab(v));
+  });
+}
+function onSpeakListen(btn, idx) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const s = unit && unit.sentences && unit.sentences[idx];
+    if (s) openSpeak(btn, window.Speak && window.Speak.itemFromSentence(s));
+  });
+}
+function onSpeakReading(btn, pi, si) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const p = unit && unit.reading && unit.reading.passages && unit.reading.passages[pi];
+    const s = p && p.sentences && p.sentences[si];
+    if (s) openSpeak(btn, window.Speak && window.Speak.itemFromSentence(s));
+  });
+}
+function mountSpeakQuiz(book, unit) {
+  const el = document.getElementById('speak-quiz-mount');
+  if (!el) return;
+  if (!window.Speak) {
+    el.innerHTML = `<div class="empty-tip">口语测评模块加载失败,请刷新页面重试。</div>`;
+    return;
+  }
+  window.Speak.mountQuiz(el, unit, speakOpts({ bookId: book.id, unitId: unit.id }));
 }

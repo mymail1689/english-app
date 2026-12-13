@@ -31,7 +31,7 @@
   ];
   const DEF_MODS = { preview: ['vocab', 'reading'], sync: ['vocab', 'reading', 'listening', 'grammar'], review: ['quiz', 'wrong'] };
   const NEED = { vocab: 180, reading: 180, listening: 180, grammar: 120 }; // 各页面需学习的秒数
-  const QK = { quiz: '综合测评', word: '单词测评', grammar: '语法测评' };
+  const QK = { quiz: '综合测评', word: '单词测评', grammar: '语法测评', speak: '口语测评' };
   const catOf = k => CATS.find(c => c.k === k) || CATS[0];
   const modOf = k => MODS.find(m => m.k === k) || MODS[0];
   const clone = o => JSON.parse(JSON.stringify(o));
@@ -201,7 +201,7 @@
       case 'vocab': return '学满 3 分钟或新掌握 5 个词' + (s ? ',今天已学 ' + mins(s) : '');
       case 'reading': case 'listening': return '学满 3 分钟' + (s ? ',今天已学 ' + mins(s) : '');
       case 'grammar': return '学满 2 分钟或做一次语法测评' + (s ? ',今天已学 ' + mins(s) : '');
-      case 'quiz': return '做一次综合 / 单词 / 语法测评';
+      case 'quiz': return '做一次综合 / 单词 / 语法 / 口语测评';
       case 'wrong': { const n = wrongCount(it.b, it.u); return n ? '错题本里有 ' + n + ' 个,做一次错题专练' : (tested(it.b, it.u) ? '' : '还没有测评记录,先做一次测评'); }
     }
     return '';
