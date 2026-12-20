@@ -16,7 +16,7 @@
 
   var SERVICE_ID = 'service_wabcvui';
   var TEMPLATE_ID = 'template_ox9tkg8';
-  var PUBLIC_KEY = 'OqAYwbNYTgpEOgcY_UBzL';
+  var PUBLIC_KEY = 'D084TeqE9vNr22bGE';
   var TO_EMAIL = '1095221248@qq.com';
 
   var EMAILJS_CONFIGURED = !!(SERVICE_ID && TEMPLATE_ID && PUBLIC_KEY);
