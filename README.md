@@ -80,6 +80,17 @@ english-app/
     推荐用 **Edge 浏览器**或 **iPhone/iPad 的 Safari**,评分最完整。
   - 录音需要 HTTPS(GitHub Pages 网址即可)或 `http://localhost`,直接双击打开 `index.html` 不能录音。
   - 本地存储:`sp_best:<册>:<单元>`(每条最佳分)、`sq_best:<册>:<单元>`(口语测评最佳)、`sq_settings`。
+- **测评报告邮件**(逻辑在 `js/report.js`):综合测评 / 单词测评 / 语法测评 / 口语测评,
+  每次完成(含「错题专练」)都会自动发一封邮件到指定邮箱,内容为测评时间、册别 + 单元 + 测评类型、得分。
+  通过免费的 [EmailJS](https://www.emailjs.com/) 从纯前端直接发送,无需服务器。
+  - 启用方法:打开 `js/report.js`,在文件顶部填入在 emailjs.com 申请到的
+    `SERVICE_ID`、`TEMPLATE_ID`、`PUBLIC_KEY`(三者都不是密码,可以放在前端代码里),
+    以及收件邮箱 `TO_EMAIL`。三者任意一个留空则不发送,不影响其他功能。
+  - 申请步骤:注册 emailjs.com 账号 → **Email Services** 里添加你自己的邮箱作为发信账号,
+    记下 Service ID → **Email Templates** 新建模板,模板里用 `{{time}}`、`{{content}}`、`{{score}}`
+    三个变量,收件地址(To Email)直接填收件邮箱,记下 Template ID → **Account → General**
+    页面复制 Public Key。
+  - 免费版每月可发约 200 封邮件,够个人使用。
 
 ### 预生成音频(百度语音)
 
