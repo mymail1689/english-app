@@ -4,6 +4,54 @@
     id: 1,
     title: "Unit 1 The Changing World",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Over the past few years, great changes have taken place in ___.", cn: "过去几年里，___发生了巨大的变化。" },
+        { en: "People used to ___, but now they ___.", cn: "人们过去常常___，但现在他们___。" },
+        { en: "Thanks to the new ___, our daily life has become much more convenient.", cn: "多亏了新的___，我们的日常生活变得方便多了。" },
+        { en: "More and more young people have chosen to ___ instead of working in big cities.", cn: "越来越多的年轻人选择___，而不是在大城市工作。" },
+        { en: "With the help of modern technology, we can now ___ easily.", cn: "借助现代科技，我们现在可以轻松地___。" },
+        { en: "Although the changes happened quickly, one thing has stayed the same: ___.", cn: "尽管变化发生得很快，但有一件事始终没变：___。" },
+        { en: "Looking back, I am amazed at how much ___ has achieved.", cn: "回首过去，我惊讶于___取得了多大的成就。" },
+        { en: "I believe my hometown will become even better in the future.", cn: "我相信我的家乡未来会变得更好。" }
+      ],
+      groupA: [
+        {
+          title: "The Changes in My Hometown",
+          text: "Ten years ago, my hometown was a small, quiet village surrounded by farmland. People used to grow a little rice and vegetables to sell at the local market, and the roads were narrow and bumpy. Now, everything is different. A wide new highway connects our village to the city, and it only takes half an hour to get there by car. Thanks to the government's support, many families have built large greenhouses to grow fruit and sell it online to customers all over the country. What impressed me most was that our village has even become a popular tourist spot, attracting visitors from faraway cities every weekend. My grandfather, who used to complain about the hard life in the countryside, now proudly tells his old friends about our new hospital and library. Although my hometown has changed so much, the warmth and kindness of the villagers have never changed. I feel lucky to witness such a wonderful transformation, and I truly believe it will keep growing brighter.",
+          cn: "十年前，我的家乡是一个被农田环绕的安静小村庄。人们过去常常种一点水稻和蔬菜拿到集市上卖，道路又窄又颠簸。现在，一切都不同了。一条宽阔的新高速公路把我们村和城市连接起来，开车只需半小时就能到达。多亏了政府的支持，许多家庭都建起了大棚种植水果，并通过网络把水果卖给全国各地的顾客。最让我印象深刻的是，我们村甚至成了一个受欢迎的旅游景点，每个周末都吸引着来自远方城市的游客。我爷爷过去常抱怨农村生活艰苦，现在却自豪地向老朋友介绍我们村新建的医院和图书馆。虽然我的家乡发生了这么大的变化，但村民们的热情和善良从未改变。我感到很幸运能见证这样一场美好的变迁，并真心相信它会变得越来越好。",
+          html: "<p>Ten years ago, my hometown was a small, quiet village surrounded by farmland. People used to grow a little rice and vegetables to sell at the local market, and the roads were narrow and bumpy. Now, everything is different. A wide new highway connects our village to the city, and it only takes half an hour to get there by car. <mark data-n="1">Thanks to the government's support, many families have built large greenhouses to grow fruit and sell it online to customers all over the country.</mark> <mark data-n="2">What impressed me most was that our village has even become a popular tourist spot, attracting visitors from faraway cities every weekend.</mark> My grandfather, who used to complain about the hard life in the countryside, now proudly tells his old friends about our new hospital and library. <mark data-n="3">Although my hometown has changed so much, the warmth and kindness of the villagers have never changed.</mark> I feel lucky to witness such a wonderful transformation, and I truly believe it will keep growing brighter.</p>",
+          notes: [
+            { n: 1, text: "用“Thanks to...”引出原因，表达感激和因果关系，比单独用because更简洁自然；后面用并列的不定式to grow...and sell...说明具体做法。" },
+            { n: 2, text: "用“What impressed me most was that...”这一主语从句结构，突出强调最打动人的事情，使表达更有层次感。" },
+            { n: 3, text: "用although引导让步状语从句，形成“虽然……但是……”的对比，强调变化虽大但情感不变，使文章结尾更有深度。" }
+          ]
+        },
+        {
+          title: "How Technology Has Changed Our Lives",
+          text: "Nowadays, technology has brought huge changes to the way we live and study. In the past, people had to write letters and wait for days to receive a reply, but now we can send a message and get an answer within seconds. My parents often tell me that they used to do their homework under candlelight because there was no electricity in their village. Today, every student in my class has a tablet, and we can watch online classes taught by experts from top schools. What surprised me the most was learning that doctors in the countryside can now talk to specialists in big hospitals through video calls, which has saved many lives. Although smart devices make our life easier, I think we should still spend enough time reading books and talking with family face to face. In my opinion, technology should help us grow closer, not push us further apart. I look forward to seeing even more exciting changes in the future.",
+          cn: "如今，科技给我们的生活和学习方式带来了巨大的变化。过去，人们写信要等好几天才能收到回信，而现在我们发一条信息几秒钟就能得到回复。我父母常跟我说，他们过去常在烛光下做作业，因为村里没有电。如今，我班上每个学生都有一台平板电脑，我们可以观看由名校专家讲授的网课。最让我惊讶的是，我了解到农村的医生现在可以通过视频通话与大医院的专家交流，这挽救了许多生命。尽管智能设备让我们的生活更便利，我认为我们仍应花足够的时间读书并和家人面对面交谈。我认为科技应该让我们更亲近，而不是把我们推得更远。我期待未来看到更多令人兴奋的变化。",
+          html: "<p>Nowadays, technology has brought huge changes to the way we live and study. In the past, people had to write letters and wait for days to receive a reply, but now we can send a message and get an answer within seconds. My parents often tell me that they used to do their homework under candlelight because there was no electricity in their village. Today, every student in my class has a tablet, and we can watch online classes taught by experts from top schools. <mark data-n="1">What surprised me the most was learning that doctors in the countryside can now talk to specialists in big hospitals through video calls, which has saved many lives.</mark> <mark data-n="2">Although smart devices make our life easier, I think we should still spend enough time reading books and talking with family face to face.</mark> <mark data-n="3">In my opinion, technology should help us grow closer, not push us further apart.</mark> I look forward to seeing even more exciting changes in the future.</p>",
+          notes: [
+            { n: 1, text: "主语从句“What surprised me the most was learning that...”嵌套宾语从句，并用which引导非限制性定语从句补充结果，句式层层递进，内容充实。" },
+            { n: 2, text: "although让步状语从句与think后接宾语从句结合，表达辩证的观点，使文章更有思辨性。" },
+            { n: 3, text: "用“not...but...”的隐含对比结构（help...grow closer, not push...further apart），语言精炼，富有哲理，是常见的高分句型。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Letter to My Future Self",
+          en: "Dear future me, I am writing this letter to tell you about the changes happening around me right now. Our city is building a new subway line, and soon it will connect our neighborhood to the city center. My school has also changed a lot. We used to have only a few computers in the library, but now every classroom has a smart screen for lessons. I remember how excited everyone was when the new sports center opened last month. I wonder what our city will look like when you read this letter. Will there be flying cars, or will people still ride bicycles to work? Whatever happens, I hope you still remember how hard everyone worked to make our hometown better. I hope you are proud of how far we have come, and I hope you keep working to make even greater changes. Take care of yourself, and never forget where you started.",
+          cn: "亲爱的未来的我：我写这封信是想告诉你我周围正在发生的变化。我们的城市正在修建一条新地铁线，很快它就会把我们小区和市中心连接起来。我的学校也变化很大。我们过去图书馆里只有几台电脑，但现在每间教室都有智能屏幕用于上课。我记得上个月新的体育中心开放时，大家有多兴奋。我想知道，当你读到这封信时，我们的城市会是什么样子。会有飞行汽车吗，还是人们依然骑自行车上班？不管怎样，我希望你依然记得大家为让家乡变得更好付出了多大的努力。我希望你为我们走过的路感到骄傲，并继续努力创造更大的改变。照顾好自己，永远不要忘记你的起点。"
+        },
+        {
+          title: "My Grandparents' Stories About the Past",
+          en: "Every weekend, I love listening to my grandparents talk about how different life was when they were young. My grandfather says that in his childhood, there were no highways near our village, so it took him an entire day to visit his cousin in the next town. Now the same trip only takes thirty minutes by car. My grandmother remembers that families used to share one small black-and-white television, and the whole neighborhood would gather to watch it together. Today, almost every family has a smart TV, and we can choose from thousands of channels and programs. What touches me most is that, although their lives were much harder than mine, my grandparents never stopped smiling when they talked about those simple days. Listening to their stories makes me appreciate how fortunate I am to live in this modern time, and it reminds me to be grateful for everything I have.",
+          cn: "每个周末，我都喜欢听爷爷奶奶讲他们年轻时生活有多么不同。爷爷说，他小时候村子附近没有高速公路，所以去邻镇看望表哥要花整整一天时间。现在同样的路程坐车只要三十分钟。奶奶记得那时几户人家共用一台小小的黑白电视机，整个街坊邻里都会聚在一起看。如今，几乎每家都有智能电视，可以从成千上万个频道和节目中挑选。最让我感动的是，尽管他们的生活比我艰苦得多，但爷爷奶奶谈起那些简单的日子时从未停止微笑。听他们讲故事让我更加珍惜自己生活在这个现代化时代是多么幸运，也提醒我要对拥有的一切心存感激。"
+        }
+      ]
+    },
     vocab: [
       { word: "reporter", pos: "n.", phonetic: "/ɹɪˈpɔːtə/", meaning: "记者", example: "Reporter: How has life changed in your hometown over the last 20 years?", exampleCn: "过去 20 年你家乡的生活发生了哪些变化？" },
       { word: "villager", pos: "n.", phonetic: "/ˈvɪlɪd͡ʒə/", meaning: "村民", example: "Jiang Hui's friends and fellow villagers call her the \"flower girl\".", exampleCn: "江慧的朋友和乡亲们叫她“花姑娘”。" },
@@ -423,6 +471,54 @@
     id: 2,
     title: "Unit 2 Inspiring People",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "___ is a person I truly admire because of ___.", cn: "___是我真正钦佩的人，因为___。" },
+        { en: "Although he/she faced many difficulties, he/she never gave up on ___.", cn: "尽管他/她面临许多困难，但他/她从未放弃___。" },
+        { en: "What impressed me most about him/her was ___.", cn: "最让我印象深刻的是他/她的___。" },
+        { en: "He/She spent years ___ in order to achieve his/her dream.", cn: "他/她花了多年时间___，以实现自己的梦想。" },
+        { en: "With great determination, he/she managed to ___.", cn: "凭借坚定的决心，他/她成功地___。" },
+        { en: "His/Her story taught me that ___.", cn: "他/她的故事告诉我___。" },
+        { en: "I hope to be as brave and hardworking as ___ one day.", cn: "我希望有一天能像___一样勇敢而努力。" },
+        { en: "People like him/her inspire us to work hard for our own dreams.", cn: "像他/她这样的人激励着我们为自己的梦想努力奋斗。" }
+      ],
+      groupA: [
+        {
+          title: "A Person Who Inspires Me",
+          text: "Among all the people I admire, my Chinese teacher, Mr. Li, inspires me the most. He grew up in a poor mountain village where there was no proper school, yet he studied hard every night by the light of a small lamp. After graduating from university, he could have found a well-paid job in the city, but he chose to return to his hometown to teach local children instead. He often tells us that education is the only way to change a person's future. During the first few years, the school had almost no equipment, and many parents did not believe education mattered. However, Mr. Li never stopped encouraging both the students and their families. Slowly, more and more children in the village began to attend school regularly, and some of them later became doctors and engineers. What touches me most is that he always says the greatest reward of being a teacher is watching his students succeed. His story has taught me that true happiness comes from helping others grow.",
+          cn: "在我钦佩的所有人当中，我的语文老师李老师最令我敬佩。他在一个没有像样学校的贫困山村长大，但他每晚都借着一盏小灯刻苦学习。大学毕业后，他本可以在城市找到一份高薪工作，但他却选择回到家乡教当地的孩子们。他常常告诉我们，教育是改变一个人命运的唯一途径。最初几年，学校几乎没有任何设备，许多家长也不相信教育真的重要。然而，李老师从未停止鼓励学生和他们的家人。渐渐地，村里越来越多的孩子开始按时上学，其中一些后来成了医生和工程师。最打动我的是，他总说当老师最大的回报就是看着学生们取得成功。他的故事告诉我，真正的幸福来自于帮助他人成长。",
+          html: "<p>Among all the people I admire, my Chinese teacher, Mr. Li, inspires me the most. He grew up in a poor mountain village where there was no proper school, yet he studied hard every night by the light of a small lamp. <mark data-n="1">After graduating from university, he could have found a well-paid job in the city, but he chose to return to his hometown to teach local children instead.</mark> He often tells us that education is the only way to change a person's future. During the first few years, the school had almost no equipment, and many parents did not believe education mattered. <mark data-n="2">However, Mr. Li never stopped encouraging both the students and their families.</mark> Slowly, more and more children in the village began to attend school regularly, and some of them later became doctors and engineers. <mark data-n="3">What touches me most is that he always says the greatest reward of being a teacher is watching his students succeed.</mark> His story has taught me that true happiness comes from helping others grow.</p>",
+          notes: [
+            { n: 1, text: "用“could have done”表示过去本可以做却没有做的虚拟语气，突出主人公放弃优越条件、甘于奉献的精神，表达更有力度。" },
+            { n: 2, text: "用never stop doing sth.的否定结构强调坚持不懈，比直接说“kept encouraging”语气更强烈。" },
+            { n: 3, text: "用“What touches me most is that...”主语从句嵌套宾语从句，层层递进，使情感表达更细腻、更有层次。" }
+          ]
+        },
+        {
+          title: "The Woman Who Never Gave Up",
+          text: "Zhang Hui is a young scientist who has inspired thousands of people with her story. As a child, she loved asking questions about the stars and dreamed of becoming an astronomer one day. However, her family was too poor to buy her any science books, so she had to borrow them from her school library again and again. Although many people around her doubted that a girl from the countryside could ever become a scientist, she refused to give up on her dream. She studied day and night, and eventually won a scholarship to study physics at a top university. After years of hard work, she joined a team researching new technology for satellites, which has helped farmers in remote areas get accurate weather information. What impressed me most about her was her simple belief that hard work could change anything. Her courage reminds all of us that no dream is too big if we are willing to work for it.",
+          cn: "张慧是一位年轻的科学家，她的故事激励了成千上万的人。小时候，她喜欢问关于星星的问题，梦想有一天成为一名天文学家。然而，她的家境贫困，买不起任何科学书籍，所以她不得不一次又一次地从学校图书馆借书。尽管身边许多人怀疑一个来自农村的女孩能否成为科学家，她却拒绝放弃自己的梦想。她夜以继日地学习，最终获得了一所顶尖大学的物理专业奖学金。经过多年努力，她加入了一个研究卫星新技术的团队，该技术帮助偏远地区的农民获得了准确的天气信息。最让我印象深刻的是，她坚信努力可以改变一切。她的勇气提醒我们所有人：只要我们愿意为之努力，没有什么梦想是太大的。",
+          html: "<p>Zhang Hui is a young scientist who has inspired thousands of people with her story. As a child, she loved asking questions about the stars and dreamed of becoming an astronomer one day. However, her family was too poor to buy her any science books, so she had to borrow them from her school library again and again. <mark data-n="1">Although many people around her doubted that a girl from the countryside could ever become a scientist, she refused to give up on her dream.</mark> She studied day and night, and eventually won a scholarship to study physics at a top university. <mark data-n="2">After years of hard work, she joined a team researching new technology for satellites, which has helped farmers in remote areas get accurate weather information.</mark> <mark data-n="3">What impressed me most about her was her simple belief that hard work could change anything.</mark> Her courage reminds all of us that no dream is too big if we are willing to work for it.</p>",
+          notes: [
+            { n: 1, text: "although引导让步状语从句，和refuse to give up搭配，突出主人公在质疑声中坚持梦想的意志力。" },
+            { n: 2, text: "which引导非限制性定语从句补充说明研究成果带来的影响，使句子信息密度更高、更连贯。" },
+            { n: 3, text: "What引导的主语从句+belief that同位语从句，结构紧凑，表达出人物信念对她成功的核心作用。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Favourite Sports Star",
+          en: "My favourite sports star is a young swimmer named Sun Yang. He started swimming when he was only six years old, and he trained in the pool every single day, even on holidays. At first, he was not the fastest swimmer on his team, and some coaches thought he would never become a champion. However, he never stopped believing in himself. Every morning, he woke up at five o'clock to practice before school, and he kept a diary to record his progress and mistakes. After years of hard training, he finally won a gold medal at a national competition, and his hometown held a big celebration for him. What I admire most is that he always stays humble and thanks his coaches and family for their support. His story shows me that talent is important, but hard work and patience matter even more. Whenever I feel like giving up on something difficult, I think of him and try again.",
+          cn: "我最喜欢的体育明星是一位名叫孙阳的年轻游泳运动员。他六岁就开始游泳，每天都在泳池训练，即使在假期也不例外。起初，他并不是队里游得最快的选手，一些教练认为他永远不会成为冠军。然而，他从未停止相信自己。每天早上五点，他就起床在上学前训练，并坚持写日记记录自己的进步和不足。经过多年的刻苦训练，他终于在全国比赛中获得了金牌，家乡还为他举行了盛大的庆祝活动。我最欣赏的是，他始终保持谦虚，并感谢教练和家人的支持。他的故事告诉我，天赋固然重要，但努力和耐心更为重要。每当我想要放弃一件困难的事情时，我都会想起他，然后再次尝试。"
+        },
+        {
+          title: "An Ordinary Hero in My Community",
+          en: "In my neighborhood, there lives an ordinary but remarkable man named Mr. Wang, who has delivered newspapers and letters for over thirty years. Rain or shine, he rides his old bicycle through every street early in the morning to make sure everyone receives their mail on time. Although his job seems simple, it is not always easy, especially during cold winters and hot summers. Once, he even walked through a flood to deliver an important letter to an elderly woman who was waiting anxiously for news from her son. Many people in our community call him \"Uncle Postman\" and greet him warmly whenever they see him. What makes him special is that he always remembers everyone's name and asks about their families with a smile. Mr. Wang has taught me that being responsible and caring about others, even in a small job, can make someone a true hero in people's hearts.",
+          cn: "在我家附近住着一位普通却了不起的王叔叔，他送报纸和信件已经三十多年了。不管刮风下雨，他每天清晨都骑着那辆旧自行车穿梭于每条街道，确保大家都能准时收到邮件。虽然他的工作看似简单，但并不总是轻松的，尤其是在寒冷的冬天和炎热的夏天。有一次，他甚至蹚过洪水，只为给一位焦急等待儿子消息的老太太送去一封重要的信。社区里很多人都亲切地称他为"邮差叔叔"，每次见到他都热情地打招呼。他的特别之处在于，他总能记住每个人的名字，并微笑着询问他们的家人。王叔叔让我明白，即使是一份平凡的工作，只要尽职尽责、关心他人，也能让一个人成为人们心中真正的英雄。"
+        }
+      ]
+    },
     vocab: [
       { word: "admire", pos: "v.", phonetic: "/ədˈmaɪə/", meaning: "钦佩；仰慕", example: "Adam: Who is the person you admire the most?", exampleCn: "你们最钦佩的人是谁？" },
       { word: "favourite", pos: "adj.", phonetic: "/ˈfeɪv.ɹɪt/", meaning: "最喜欢的", example: "Yaming: My favourite person is I.M. Pei.", exampleCn: "我最喜欢的人是贝聿铭。" },
@@ -849,6 +945,54 @@
     id: 3,
     title: "Unit 3 Smart Learning",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "With the development of technology, ___ has become easier than before.", cn: "随着科技的发展，___变得比以前更容易了。" },
+        { en: "Many students now use ___ to help them study more efficiently.", cn: "现在许多学生使用___来帮助他们更高效地学习。" },
+        { en: "Smart learning tools allow us to ___ whenever and wherever we want.", cn: "智能学习工具让我们能够随时随地___。" },
+        { en: "Although online classes are convenient, we should not forget the importance of ___.", cn: "虽然网课很方便，但我们不应忘记___的重要性。" },
+        { en: "By using ___, I have improved my ___ a lot.", cn: "通过使用___，我的___提高了很多。" },
+        { en: "It is important to use technology wisely instead of relying on it too much.", cn: "明智地使用科技而不是过度依赖它很重要。" },
+        { en: "In my opinion, the best way to learn is to combine technology with ___.", cn: "在我看来，最好的学习方式是把科技和___结合起来。" },
+        { en: "I believe smart learning will make education more fair and enjoyable for everyone.", cn: "我相信智能学习会让教育对每个人都更公平、更有趣。" }
+      ],
+      groupA: [
+        {
+          title: "How Smart Learning Has Changed My Study",
+          text: "Two years ago, I used to spend hours copying notes from the blackboard and looking up every new word in a thick paper dictionary. Today, my study habits have completely changed because of smart learning tools. With an app on my tablet, I can scan any English word and instantly get its pronunciation, meaning, and example sentences. What has helped me the most is a program that creates personalized exercises based on the mistakes I make, so I can focus on exactly what I need to improve. Last month, I used an online platform to join a math class taught by a teacher from another city, which gave me a chance to learn from different teaching styles. Although these tools save a lot of time, I still write down important notes by hand, because writing helps me remember things better. In my opinion, the best way to learn is to combine technology with traditional methods. Smart learning has not only made my study more efficient but also made it more enjoyable.",
+          cn: "两年前，我常常花好几个小时抄黑板上的笔记，还要在厚厚的纸质词典里查每一个生词。如今，由于智能学习工具，我的学习习惯发生了彻底的改变。用平板电脑上的一个应用程序，我可以扫描任何一个英语单词，立刻得到它的发音、意思和例句。帮助我最多的是一个根据我犯的错误生成个性化练习的程序，这样我就能集中精力提高真正需要改进的地方。上个月，我用一个在线平台加入了另一个城市老师教的数学课，这让我有机会学习不同的教学风格。虽然这些工具节省了大量时间，我仍然会手写重要的笔记，因为书写有助于我记得更牢。在我看来，最好的学习方式是把科技和传统方法结合起来。智能学习不仅让我的学习更高效，也让学习变得更有乐趣。",
+          html: "<p>Two years ago, I used to spend hours copying notes from the blackboard and looking up every new word in a thick paper dictionary. Today, my study habits have completely changed because of smart learning tools. With an app on my tablet, I can scan any English word and instantly get its pronunciation, meaning, and example sentences. <mark data-n="1">What has helped me the most is a program that creates personalized exercises based on the mistakes I make, so I can focus on exactly what I need to improve.</mark> <mark data-n="2">Last month, I used an online platform to join a math class taught by a teacher from another city, which gave me a chance to learn from different teaching styles.</mark> Although these tools save a lot of time, I still write down important notes by hand, because writing helps me remember things better. <mark data-n="3">In my opinion, the best way to learn is to combine technology with traditional methods.</mark> Smart learning has not only made my study more efficient but also made it more enjoyable.</p>",
+          notes: [
+            { n: 1, text: "What引导主语从句，表语部分含有that定语从句和based on短语，结构复杂但逻辑清晰，突出工具的个性化优势。" },
+            { n: 2, text: "过去分词短语taught by...作后置定语，再用which引导非限制性定语从句补充结果，句子信息丰富且衔接自然。" },
+            { n: 3, text: "用“In my opinion, the best way to do sth. is to do sth.”这一常用观点句型，清晰表达自己的看法，是议论文中的典型高分句式。" }
+          ]
+        },
+        {
+          title: "The Benefits and Problems of Online Classes",
+          text: "During the past few years, online classes have become a common way of learning for students around the world. One clear benefit is that students living in remote areas can now attend lessons taught by excellent teachers from big cities, which was almost impossible before. Moreover, recorded lessons allow students to review difficult parts again and again until they fully understand them. However, online learning also brings some problems that cannot be ignored. Many students find it hard to stay focused for a long time in front of a screen, and some even forget to take proper breaks between classes. What worries parents most is that staring at screens for hours may be harmful to children's eyesight. Despite these challenges, I believe online classes will keep improving as technology develops further. As long as students learn to manage their time wisely and teachers design more interactive lessons, smart learning can truly benefit everyone. We should welcome new technology while also keeping a balanced and healthy lifestyle.",
+          cn: "在过去几年里，网课已成为世界各地学生普遍的学习方式之一。一个明显的好处是，生活在偏远地区的学生现在可以上大城市优秀老师的课，而这在以前几乎是不可能的。此外，录播课程让学生能够一遍又一遍地复习难懂的部分，直到完全理解为止。然而，网络学习也带来了一些不能忽视的问题。许多学生发现很难长时间盯着屏幕保持专注，有些人甚至忘记在课间适当休息。最让家长担心的是，长时间盯着屏幕可能会损害孩子的视力。尽管存在这些挑战，我相信随着科技的进一步发展，网课会不断改进。只要学生学会合理安排时间，老师设计更多互动性的课程，智能学习就真正能惠及每个人。我们应该欢迎新科技，同时也要保持平衡健康的生活方式。",
+          html: "<p>During the past few years, online classes have become a common way of learning for students around the world. <mark data-n="1">One clear benefit is that students living in remote areas can now attend lessons taught by excellent teachers from big cities, which was almost impossible before.</mark> Moreover, recorded lessons allow students to review difficult parts again and again until they fully understand them. However, online learning also brings some problems that cannot be ignored. <mark data-n="2">What worries parents most is that staring at screens for hours may be harmful to children's eyesight.</mark> Despite these challenges, I believe online classes will keep improving as technology develops further. <mark data-n="3">As long as students learn to manage their time wisely and teachers design more interactive lessons, smart learning can truly benefit everyone.</mark> We should welcome new technology while also keeping a balanced and healthy lifestyle.</p>",
+          notes: [
+            { n: 1, text: "主系表结构中嵌套that宾语从句，并用which引导非限制性定语从句对前面整句进行评价，常用于说明优势的议论文中。" },
+            { n: 2, text: "What引导主语从句作主语，突出家长的担忧，是表达观点和问题常用的高级句型。" },
+            { n: 3, text: "As long as引导条件状语从句，表达“只要……就……”的逻辑关系，使结尾的建议更有说服力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Day of Using Smart Learning Tools",
+          en: "Last Saturday, I spent the whole day exploring different smart learning tools to prepare for my English exam. In the morning, I used a vocabulary app that tested me with short games, which made memorizing new words much more interesting than before. Around noon, I joined a live online class where a teacher explained grammar rules through real-life examples and answered questions from students all over the country. In the afternoon, I practiced listening by watching short videos with subtitles and repeating the sentences out loud. I also used a speaking app that recorded my pronunciation and gave me suggestions on how to improve. By the end of the day, I felt more confident about my exam than ever before. These smart tools made learning feel like a fun adventure instead of boring homework. I realized that if I use technology in the right way, studying can actually become something I look forward to every day.",
+          cn: "上周六，我花了一整天时间探索不同的智能学习工具，为英语考试做准备。早上，我用了一款词汇应用程序，它通过小游戏来测试我，这让记单词比以前有趣多了。中午左右，我参加了一节在线直播课，老师通过真实的例子讲解语法规则，并回答来自全国各地学生的问题。下午，我通过看带字幕的短视频并大声跟读句子来练习听力。我还用了一个口语应用程序，它会录下我的发音并给出改进建议。到了一天结束时，我对考试的信心比以往任何时候都更强。这些智能工具让学习变得像有趣的冒险，而不是枯燥的作业。我意识到，只要正确使用科技，学习其实可以成为我每天都期待的事情。"
+        },
+        {
+          title: "My Opinion on Using Phones for Learning",
+          en: "Nowadays, many students use smartphones to help with their studies, and I think this can be a good thing if we use it correctly. On the one hand, phones give us access to countless learning resources, such as dictionaries, online courses, and educational videos. For example, whenever I meet a difficult word, I can simply take a photo and get its meaning in a few seconds. On the other hand, phones can also be a distraction if students spend too much time playing games or chatting with friends instead of studying. Some of my classmates even forget to finish their homework because they are too busy watching short videos. In my opinion, parents and teachers should guide students to use phones for learning rather than simply banning them. We students should also learn to control ourselves and set clear study goals before picking up our phones. If used wisely, smart devices can truly become powerful partners in our education.",
+          cn: "如今，许多学生用智能手机来帮助学习，我认为如果使用得当，这可以是一件好事。一方面，手机让我们能够获得无数的学习资源，比如词典、在线课程和教育视频。例如，每当我遇到一个难词时，只要拍张照片，几秒钟内就能知道它的意思。另一方面，如果学生花太多时间玩游戏或和朋友聊天而不是学习，手机也可能成为分散注意力的东西。我的一些同学甚至因为忙着看短视频而忘记完成作业。在我看来，家长和老师应该引导学生用手机学习，而不是简单地禁止使用。我们学生也应该学会自我控制，在拿起手机之前先定好明确的学习目标。如果使用得当，智能设备真的可以成为我们教育中的强大伙伴。"
+        }
+      ]
+    },
     vocab: [
       { word: "podcast", pos: "n.", phonetic: "/ˈpɑːdkæst/", meaning: "播客", example: "Ella: Hi, this is Ella's podcast.", exampleCn: "大家好，这里是埃拉的播客。" },
       { word: "guest", pos: "n.", phonetic: "/ɡɛst/", meaning: "嘉宾", example: "Ella: Today's guest is Binbin.", exampleCn: "今天的嘉宾是彬彬。" },
@@ -1268,6 +1412,54 @@
     id: 4,
     title: "Unit 4 Our Memory",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "One of the most unforgettable memories in my life happened when ___.", cn: "我人生中最难忘的记忆之一发生在___的时候。" },
+        { en: "Every time I think of ___, I can still remember every detail clearly.", cn: "每次想起___，我仍然能清楚地记得每一个细节。" },
+        { en: "Although it happened a long time ago, I will never forget how ___.", cn: "尽管那是很久以前发生的事，我永远不会忘记___。" },
+        { en: "That memory taught me an important lesson about ___.", cn: "那段记忆教会了我一个关于___的重要道理。" },
+        { en: "Whenever I feel ___, I think back to that moment and feel encouraged.", cn: "每当我感到___时，我都会回想起那一刻并感到鼓舞。" },
+        { en: "It was the first time that I had ever ___.", cn: "那是我第一次___。" },
+        { en: "Looking back now, I realize how much that experience changed me.", cn: "现在回想起来，我意识到那段经历改变了我多少。" },
+        { en: "This memory will always stay in my heart, no matter how much time passes.", cn: "无论时间过去多久，这段记忆都会永远留在我心中。" }
+      ],
+      groupA: [
+        {
+          title: "An Unforgettable Memory of My Grandmother",
+          text: "When I was eight years old, I spent a whole summer living with my grandmother in her small village. Every morning, she woke me up early and we walked together to the river to catch small fish, which she later cooked for breakfast. I still remember how patiently she taught me to tell the difference between weeds and vegetables in her garden, even though I kept pulling out the wrong plants by mistake. One rainy afternoon, the power went out, and instead of complaining, my grandmother lit a candle and told me old stories about her own childhood, which made that dark evening feel warm and magical. It was the first time that I had ever felt so close to history, as if I could truly picture what life was like decades ago. Although I returned to the city at the end of that summer, the smell of her garden and the sound of her gentle voice have stayed in my memory ever since. That summer taught me that happiness often comes from the simplest moments we share with people we love.",
+          cn: "我八岁那年，和奶奶在她的小村庄一起度过了整整一个夏天。每天早上，她都早早叫醒我，我们一起走到河边捉小鱼，她后来会用这些鱼做早餐。我至今还记得她是如何耐心地教我分辨花园里的杂草和蔬菜，尽管我总是把它们拔错。一个下雨的下午，停电了，奶奶没有抱怨，而是点上蜡烛，给我讲她小时候的故事，这让那个黑暗的夜晚变得温暖而神奇。那是我第一次感觉到离历史如此之近，仿佛能真切地想象几十年前的生活是什么样子。虽然那个夏天结束后我就回到了城市，但她花园的气味和温柔的声音从那以后一直留在我的记忆中。那个夏天教会了我，幸福往往来自我们与所爱的人一起分享的最简单的时刻。",
+          html: "<p>When I was eight years old, I spent a whole summer living with my grandmother in her small village. Every morning, she woke me up early and we walked together to the river to catch small fish, which she later cooked for breakfast. I still remember how patiently she taught me to tell the difference between weeds and vegetables in her garden, even though I kept pulling out the wrong plants by mistake. One rainy afternoon, the power went out, and instead of complaining, my grandmother lit a candle and told me old stories about her own childhood, which made that dark evening feel warm and magical. <mark data-n="1">It was the first time that I had ever felt so close to history, as if I could truly picture what life was like decades ago.</mark> <mark data-n="2">Although I returned to the city at the end of that summer, the smell of her garden and the sound of her gentle voice have stayed in my memory ever since.</mark> <mark data-n="3">That summer taught me that happiness often comes from the simplest moments we share with people we love.</mark></p>",
+          notes: [
+            { n: 1, text: "用“It was the first time that + 过去完成时”强调这是人生中第一次体验某种感受，再用as if引导的方式状语从句增强画面感。" },
+            { n: 2, text: "although让步状语从句与现在完成时have stayed连用，强调记忆从过去持续到现在，表达思念绵延不绝。" },
+            { n: 3, text: "that引导宾语从句，并省略that再接定语从句we share with people we love修饰moments，句式紧凑而富有哲理。" }
+          ]
+        },
+        {
+          title: "A Memory I Will Never Forget",
+          text: "Three years ago, my class took part in a singing competition, and I still remember that day as if it happened yesterday. I had practiced for weeks, but just before we went on stage, I suddenly forgot the lyrics to our song. My heart was beating so fast that I almost wanted to run away. At that moment, my best friend quietly squeezed my hand and whispered the first line to remind me. With her support, I managed to calm down and sing with the rest of the class. Although we did not win first prize, our teacher told us that she had never seen a group work so well together under pressure. What I remember most clearly is the proud look on my friend's face when we walked off the stage together. That experience taught me that true friendship means standing beside someone when they need help the most. Even now, whenever I feel nervous before a big event, I think of that moment and remind myself that I am never truly alone.",
+          cn: "三年前，我们班参加了一场歌唱比赛，我至今记得那天，仿佛就发生在昨天。我练习了好几个星期，但就在我们要上台前，我突然忘记了歌词。我的心跳得非常快，几乎想要逃跑。就在那一刻，我最好的朋友悄悄地握住我的手，轻声提醒我第一句歌词。在她的支持下，我设法平静下来，和全班同学一起唱完了歌。虽然我们没有获得一等奖，但老师告诉我们，她从未见过一个团队能在压力下合作得这么好。我记得最清楚的是，我们一起走下舞台时，朋友脸上那种自豪的神情。那次经历让我明白，真正的友谊意味着在别人最需要帮助时陪伴在他们身边。即使是现在，每当我在重要场合前感到紧张时，都会想起那一刻，并提醒自己从不是真正孤单一人。",
+          html: "<p>Three years ago, my class took part in a singing competition, and I still remember that day as if it happened yesterday. I had practiced for weeks, but just before we went on stage, I suddenly forgot the lyrics to our song. My heart was beating so fast that I almost wanted to run away. <mark data-n="1">At that moment, my best friend quietly squeezed my hand and whispered the first line to remind me.</mark> With her support, I managed to calm down and sing with the rest of the class. <mark data-n="2">Although we did not win first prize, our teacher told us that she had never seen a group work so well together under pressure.</mark> What I remember most clearly is the proud look on my friend's face when we walked off the stage together. <mark data-n="3">That experience taught me that true friendship means standing beside someone when they need help the most.</mark> Even now, whenever I feel nervous before a big event, I think of that moment and remind myself that I am never truly alone.</p>",
+          notes: [
+            { n: 1, text: "用At that moment开头引出关键转折点，描写动作细节（squeezed my hand, whispered）生动刻画友谊，增强画面感。" },
+            { n: 2, text: "although让步状语从句加上宾语从句嵌套，表达比赛结果虽不完美但过程值得肯定，逻辑层次分明。" },
+            { n: 3, text: "用“taught me that... means doing sth.”的结构点明主旨，mean后接动名词短语，表达深刻而简洁。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My First Day at Junior High School",
+          en: "I still remember my first day at junior high school very clearly, even though it was already three years ago. I woke up extremely early that morning because I was too nervous to sleep well. When I walked into the new classroom, I did not know anyone, and I felt a little scared sitting alone at my desk. However, a classmate sitting next to me smiled and offered to share her textbook with me because I had forgotten mine at home. We talked during the break and quickly became good friends. By the end of that day, my nervousness had completely disappeared, and I was looking forward to going to school the next morning. That small act of kindness made my first day much easier than I had expected. Even now, we still study in the same class, and we often laugh about how nervous we both were on that very first day. I will always treasure this memory because it reminds me how a simple act of kindness can brighten someone's whole day.",
+          cn: "我至今还清楚地记得初中的第一天，尽管那已经是三年前的事了。那天早上我醒得特别早，因为我太紧张以至于没睡好。走进新教室时，我一个人也不认识，独自坐在座位上感到有点害怕。然而，坐在我旁边的一位同学微笑着主动把课本借给我看，因为我把自己的课本忘在家里了。课间我们聊了起来，很快就成了好朋友。到那天结束时，我的紧张感已经完全消失了，我开始期待第二天早上去学校。那个小小的善举让我的第一天比我预想的要轻松许多。即使是现在，我们仍在同一个班学习，还经常笑谈我们第一天有多紧张。我会永远珍惜这段记忆，因为它提醒着我，一个简单的善举就能照亮别人的一整天。"
+        },
+        {
+          title: "A Family Trip I Will Always Remember",
+          en: "Last winter, my family took a trip to the countryside to visit my uncle's farm, and it became one of my favourite memories. On the first night, there was a heavy snowfall, and the whole farm turned into a beautiful white world the next morning. My cousins and I built a huge snowman together and had a lively snowball fight until our hands were red with cold. In the evening, we all sat around a warm fire while my uncle told funny stories about his childhood on the farm. My little sister laughed so hard that she could not stop, and even my usually serious father joined in the laughter. We also helped feed the chickens and collect eggs, which was a completely new experience for my sister and me. Although the trip lasted only three days, it felt like the happiest weekend of the whole year. Whenever winter comes again, I always think of that cold but warm-hearted trip and smile to myself.",
+          cn: "去年冬天，我们全家去乡下探望叔叔的农场，这成了我最喜欢的记忆之一。第一晚下了一场大雪，第二天早上整个农场都变成了美丽的白色世界。我和表兄弟们一起堆了一个巨大的雪人，还打了一场热闹的雪仗，直到双手都冻得通红。晚上，我们都围坐在温暖的火堆旁，叔叔讲着他小时候在农场的趣事。我妹妹笑得停不下来，就连平时很严肃的爸爸也加入了笑声中。我们还帮忙喂鸡、捡鸡蛋，这对我和妹妹来说是一次全新的体验。虽然这次旅行只持续了三天，但感觉像是那一整年最快乐的一个周末。每当冬天再次来临，我总会想起那次寒冷却温馨的旅行，不禁微笑起来。"
+        }
+      ]
+    },
     vocab: [
       { word: "worried", pos: "adj.", phonetic: "/ˈwʌɹid/", meaning: "担心的", example: "Chen Jie: Why do you look worried, Rick?", exampleCn: "你为什么看起来很担心，Rick？" },
       { word: "memory", pos: "n.", phonetic: "/ˈmɛm(ə)ɹi/", meaning: "记忆", example: "Chen Jie: Well, you know how some people's memory gets worse as they get older.", exampleCn: "嗯，你知道有些人的记忆会随着年龄增长而变差。" },
@@ -1720,6 +1912,54 @@
     id: 5,
     title: "Unit 5 Power of Ideas",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "A great idea can often come from a very small ___.", cn: "一个伟大的想法往往源于一个很小的___。" },
+        { en: "If we had not thought of ___, we would never have solved the problem.", cn: "如果我们没有想到___，我们就永远不会解决这个问题。" },
+        { en: "At first, people doubted whether this idea could really ___.", cn: "起初，人们怀疑这个想法是否真的能够___。" },
+        { en: "With creativity and hard work, the inventor finally managed to ___.", cn: "凭借创造力和努力，发明者最终成功地___。" },
+        { en: "This simple invention has made a huge difference to ___.", cn: "这项简单的发明给___带来了巨大的改变。" },
+        { en: "It is the power of ideas that drives human progress forward.", cn: "正是思想的力量推动着人类不断进步。" },
+        { en: "I believe that even the smallest idea can change the world if we put it into action.", cn: "我相信，只要付诸行动，哪怕是最微小的想法也能改变世界。" },
+        { en: "We should always be brave enough to turn our ideas into reality.", cn: "我们应该始终有勇气把自己的想法变为现实。" }
+      ],
+      groupA: [
+        {
+          title: "The Power of a Small Idea",
+          text: "A few years ago, a teenager named Wang Fei noticed that many elderly people in his neighborhood had trouble reading small words on medicine bottles. Instead of ignoring the problem, he came up with a simple idea: a magnifying sticker that could be stuck onto any bottle to make the words easier to read. At first, his classmates laughed at the idea, saying it was too simple to be useful. However, Wang Fei believed that the smallest ideas could sometimes solve the biggest problems. He spent his weekends testing different materials until he found one that worked perfectly and cost almost nothing to produce. After sharing his invention with a local charity, thousands of these stickers were given to elderly people for free, which made their daily lives much safer. What amazed everyone was that such a tiny invention could prevent so many dangerous mistakes with medicine. His story proves that you do not need to be a famous scientist to make a real difference in people's lives. Sometimes, all it takes is noticing a problem and having the courage to act on a simple idea.",
+          cn: "几年前，一个名叫王飞的少年注意到他所在社区里许多老人很难看清药瓶上的小字。他没有忽视这个问题，而是想出了一个简单的主意：一种可以贴在任何瓶子上、让字体更容易看清的放大贴纸。起初，他的同学嘲笑这个想法，说它太简单，没什么用。然而，王飞相信，最微小的想法有时也能解决最大的问题。他利用周末的时间测试不同的材料，直到找到一种效果完美且几乎不花什么成本的材料。在把这项发明分享给当地一家慈善机构后，成千上万张这样的贴纸被免费发放给老人，让他们的日常生活安全了许多。令大家惊讶的是，这样一个微小的发明竟能避免如此多危险的用药失误。他的故事证明，你不需要成为一名著名的科学家，也能给人们的生活带来真正的改变。有时候，所需要的只是注意到一个问题，并有勇气将一个简单的想法付诸行动。",
+          html: "<p>A few years ago, a teenager named Wang Fei noticed that many elderly people in his neighborhood had trouble reading small words on medicine bottles. Instead of ignoring the problem, he came up with a simple idea: a magnifying sticker that could be stuck onto any bottle to make the words easier to read. At first, his classmates laughed at the idea, saying it was too simple to be useful. <mark data-n="1">However, Wang Fei believed that the smallest ideas could sometimes solve the biggest problems.</mark> He spent his weekends testing different materials until he found one that worked perfectly and cost almost nothing to produce. <mark data-n="2">After sharing his invention with a local charity, thousands of these stickers were given to elderly people for free, which made their daily lives much safer.</mark> <mark data-n="3">What amazed everyone was that such a tiny invention could prevent so many dangerous mistakes with medicine.</mark> His story proves that you do not need to be a famous scientist to make a real difference in people's lives. Sometimes, all it takes is noticing a problem and having the courage to act on a simple idea.</p>",
+          notes: [
+            { n: 1, text: "用believe that引导宾语从句，表达主人公坚定的信念，形成与同学嘲笑的强烈对比，突出人物性格。" },
+            { n: 2, text: "After doing sth.状语+被动语态were given+which引导非限制性定语从句补充结果，句式紧凑、逻辑清晰。" },
+            { n: 3, text: "What引导主语从句作主语，突出发明的惊人效果，是表达“令人惊讶的是”的常见高级句型。" }
+          ]
+        },
+        {
+          title: "An Idea That Changed My School Life",
+          text: "Last year, our class faced a problem: many students forgot to bring their homework because they were too busy in the morning. One of my classmates, Li Ming, suggested that we create a simple homework reminder board and put it right next to the classroom door. Although the idea sounded too easy to work, our teacher decided to give it a try. Every afternoon, the student on duty would write down the next day's homework on the board in big, colorful letters. Surprisingly, within just two weeks, the number of students forgetting their homework dropped significantly. What made this idea so successful was that it required almost no cost and could be managed entirely by the students themselves. Soon, other classes in our school began copying the same method, and even our teachers praised it as a clever solution. This experience taught me that a good idea does not have to be complicated or expensive; it only has to solve a real problem effectively. I now believe that every student has the ability to create positive change, as long as they are willing to think and try.",
+          cn: "去年，我们班遇到了一个问题：许多同学因为早上太忙而忘记带作业。我的一位同学李明提议，我们可以制作一块简单的作业提醒板，放在教室门旁。虽然这个想法听起来太简单了，不太可能有效，但老师还是决定试一试。每天下午，值日生会用大大的彩色字体把第二天的作业写在板上。令人惊讶的是，仅仅两周之内，忘记带作业的学生人数就明显下降了。这个主意之所以如此成功，是因为它几乎不需要任何成本，而且完全可以由学生自己来管理。很快，学校里其他班级也开始效仿这种方法，连老师们都称赞这是个聪明的解决办法。这次经历让我明白，一个好的想法不一定要复杂或昂贵，它只需要能切实有效地解决问题。我现在相信，只要愿意思考并尝试，每个学生都有能力创造积极的改变。",
+          html: "<p>Last year, our class faced a problem: many students forgot to bring their homework because they were too busy in the morning. One of my classmates, Li Ming, suggested that we create a simple homework reminder board and put it right next to the classroom door. <mark data-n="1">Although the idea sounded too easy to work, our teacher decided to give it a try.</mark> Every afternoon, the student on duty would write down the next day's homework on the board in big, colorful letters. Surprisingly, within just two weeks, the number of students forgetting their homework dropped significantly. <mark data-n="2">What made this idea so successful was that it required almost no cost and could be managed entirely by the students themselves.</mark> Soon, other classes in our school began copying the same method, and even our teachers praised it as a clever solution. <mark data-n="3">This experience taught me that a good idea does not have to be complicated or expensive; it only has to solve a real problem effectively.</mark> I now believe that every student has the ability to create positive change, as long as they are willing to think and try.</p>",
+          notes: [
+            { n: 1, text: "although让步状语从句，too...to...结构表达“太……以至于不能”，与后文的成功结果形成反差，增强说服力。" },
+            { n: 2, text: "What引导主语从句，内含宾语从句并列谓语required和could be managed，结构严谨地解释成功原因。" },
+            { n: 3, text: "that引导宾语从句，内部用not have to be...; it only has to...的并列结构归纳主旨，逻辑清楚、升华主题。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "An Interesting Invention I Know About",
+          en: "One invention that always fascinates me is the foldable umbrella, which was created to solve a very common problem. Long ago, umbrellas were large, heavy, and difficult to carry around, so many people simply chose not to bring one even when rain was likely. An inventor thought about this inconvenience and designed an umbrella with a special frame that could fold into a much smaller size. At first, some people worried that the folding parts would break easily, but after careful testing, the design became strong and reliable. Nowadays, almost everyone owns a foldable umbrella that fits easily into a school bag or handbag. Whenever it suddenly starts raining on my way home, I am always thankful for this clever invention. It is a perfect example of how paying attention to small daily inconveniences can lead to an idea that improves millions of people's lives. I hope that one day I can also think of a simple but useful invention like this.",
+          cn: "有一项发明总是让我着迷，那就是折叠伞，它是为了解决一个非常常见的问题而被发明出来的。很久以前，雨伞又大又重，携带不方便，所以很多人即使预料到会下雨，也干脆选择不带伞。一位发明家想到了这个不便之处，设计了一种带有特殊伞骨架的雨伞，可以折叠成小得多的尺寸。起初，一些人担心折叠部分容易损坏，但经过仔细测试后，这种设计变得坚固可靠。如今，几乎每个人都拥有一把能轻松放进书包或手提包的折叠伞。每当回家路上突然下起雨来，我总会对这项聪明的发明心存感激。它是一个完美的例子，说明关注日常生活中的小小不便，也能带来改善千百万人生活的想法。我希望有一天我也能想出这样一个简单却有用的发明。"
+        },
+        {
+          title: "My Idea for a Better Classroom",
+          en: "If I could improve one thing about my classroom, I would create a quiet corner where students can go to relax for a few minutes when they feel stressed. Nowadays, students face a lot of pressure from exams and homework, and sometimes we just need a short break to calm down. My idea is to set up a small area with comfortable chairs, some plants, and a few books, where anyone can sit quietly without being disturbed. Students could use this corner during short breaks between classes, as long as they return to their seats before the next lesson begins. I believe this simple change could help reduce stress and improve everyone's mood during the school day. I once shared this idea with my teacher, and she seemed very interested in trying it out in our classroom next semester. Although it is just a small idea, I truly hope it can make our school life a little happier and more comfortable for everyone.",
+          cn: "如果可以改善教室里的一件事，我会在教室里建一个安静的角落，让学生在感到压力大的时候可以去那里放松几分钟。如今，学生面临着来自考试和作业的许多压力，有时我们只是需要短暂的休息来平静下来。我的想法是设置一个小区域，摆上舒适的椅子、一些植物和几本书，让任何人都能安静地坐在那里，不受打扰。学生可以在课间短暂休息时使用这个角落，只要在下一节课开始前回到座位即可。我相信这个简单的改变可以帮助减轻压力，改善大家在校期间的情绪。我曾经把这个想法分享给老师，她似乎对下学期在我们教室里尝试这个主意很感兴趣。虽然这只是一个小小的想法，但我真心希望它能让大家的校园生活变得更快乐、更舒适一些。"
+        }
+      ]
+    },
     vocab: [
       { word: "invention", pos: "n.", phonetic: "/ɪnˈvɛnʃən/", meaning: "发明", example: "Fu Xing: What do you think is the most useful invention of all time, Peter?", exampleCn: "彼得，你认为有史以来最有用的发明是什么？" },
       { word: "useful", pos: "adj.", phonetic: "/ˈjuːsfəl/", meaning: "有用的", example: "Fu Xing: What do you think is the most useful invention of all time, Peter?", exampleCn: "彼得，你认为有史以来最有用的发明是什么？" },
@@ -2117,6 +2357,54 @@
     id: 6,
     title: "Unit 6 Beyond Earth",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Have you ever imagined what life would be like if we could travel to ___?", cn: "你有没有想象过，如果我们能去___旅行，生活会是什么样子？" },
+        { en: "Scientists have been studying ___ for many years in order to understand ___ better.", cn: "科学家们多年来一直在研究___，以便更好地了解___。" },
+        { en: "It is believed that there might be ___ on other planets.", cn: "人们相信其他星球上可能存在___。" },
+        { en: "Thanks to advanced technology, astronauts are now able to ___ in space.", cn: "多亏了先进的科技，宇航员现在能够在太空中___。" },
+        { en: "If humans want to live on Mars one day, we must first solve the problem of ___.", cn: "如果人类有朝一日想要在火星上生活，我们必须首先解决___的问题。" },
+        { en: "Exploring space is not only exciting but also helps us learn more about ___.", cn: "探索太空不仅令人兴奋，还能帮助我们更多地了解___。" },
+        { en: "I dream of becoming ___ so that I can discover the secrets of the universe.", cn: "我梦想成为___，这样我就能发现宇宙的秘密。" },
+        { en: "No matter how far we travel into space, our love for planet Earth will never change.", cn: "无论我们在太空中走多远，我们对地球的热爱都不会改变。" }
+      ],
+      groupA: [
+        {
+          title: "My Dream of Exploring Space",
+          text: "Ever since I was a small child, I have been fascinated by the mystery of the night sky. I still remember the night my father pointed a small telescope at the moon and let me see its rocky surface for the first time, which completely changed the way I looked at the universe. Since then, I have read many books about astronauts and spacecraft, hoping to understand how humans manage to survive in such a dangerous environment. What amazes me most is that scientists are now developing advanced spacesuits that allow astronauts to work outside their spacecraft for hours without feeling the extreme cold of space. I often imagine what it would be like to float weightlessly above the Earth, looking down at the blue planet that I call home. Although becoming an astronaut requires years of difficult training, I am determined to study hard in science and physical education so that I might have a chance one day. I believe that no dream is too distant if we are brave enough to work toward it, even one as far away as the stars themselves.",
+          cn: "从我还是个小孩子的时候起，我就对夜空的奥秘着迷。我仍然记得父亲把一个小型望远镜对准月亮，让我第一次看到它坑坑洼洼的表面，这完全改变了我看待宇宙的方式。从那以后，我读了许多关于宇航员和宇宙飞船的书，希望了解人类是如何在如此危险的环境中生存下来的。最让我惊叹的是，科学家们正在研发先进的宇航服，使宇航员能够在飞船外工作数小时，而不会感受到太空的极度寒冷。我常常想象，漂浮在失重状态下，俯瞰我称之为家园的蓝色星球会是什么感觉。虽然成为宇航员需要多年的艰苦训练，我决心努力学习科学和体育，这样有朝一日我也许能获得机会。我相信，只要我们有勇气为之努力，再遥远的梦想都不算太远，即使它像星星本身一样遥不可及。",
+          html: "<p>Ever since I was a small child, I have been fascinated by the mystery of the night sky. I still remember the night my father pointed a small telescope at the moon and let me see its rocky surface for the first time, which completely changed the way I looked at the universe. Since then, I have read many books about astronauts and spacecraft, hoping to understand how humans manage to survive in such a dangerous environment. <mark data-n="1">What amazes me most is that scientists are now developing advanced spacesuits that allow astronauts to work outside their spacecraft for hours without feeling the extreme cold of space.</mark> I often imagine what it would be like to float weightlessly above the Earth, looking down at the blue planet that I call home. <mark data-n="2">Although becoming an astronaut requires years of difficult training, I am determined to study hard in science and physical education so that I might have a chance one day.</mark> <mark data-n="3">I believe that no dream is too distant if we are brave enough to work toward it, even one as far away as the stars themselves.</mark></p>",
+          notes: [
+            { n: 1, text: "What引导主语从句，内嵌that宾语从句，并用allow sb. to do sth.结构说明宇航服的功能，信息层层嵌套、逻辑严密。" },
+            { n: 2, text: "although让步状语从句+so that引导目的状语从句，表达坚定决心，是表达梦想与努力关系的典型高级句式。" },
+            { n: 3, text: "用“no dream is too distant if...”句型总结全文主旨，并用even one as...as...比较结构加强语气，升华情感。" }
+          ]
+        },
+        {
+          title: "Is There Life Beyond Earth?",
+          text: "For hundreds of years, people have been asking the same fascinating question: are we alone in this vast universe? With the development of powerful telescopes, scientists have discovered thousands of planets outside our solar system, some of which might have conditions similar to Earth. What excites researchers the most is finding planets that are not too hot or too cold, because these planets could possibly have liquid water, which is essential for life as we know it. Although no alien life has ever been found so far, many scientists believe that it is only a matter of time before we discover some kind of life beyond our planet. Some people worry that meeting other forms of life could be dangerous, while others believe it would be one of the greatest discoveries in human history. Personally, I think that even if we never meet aliens, the search itself teaches us valuable lessons about our own planet. By studying how rare and precious Earth's conditions are, we learn to appreciate and protect our home more than ever before.",
+          cn: "几百年来，人们一直在问同一个引人入胜的问题：在这浩瀚的宇宙中，我们是否孤独？随着强大望远镜的发展，科学家们已经发现了太阳系外成千上万颗行星，其中一些可能具有与地球相似的条件。最让研究人员兴奋的是找到那些既不太热也不太冷的行星，因为这些行星可能拥有液态水，而液态水对于我们所知的生命来说至关重要。虽然到目前为止还没有发现任何外星生命，但许多科学家相信，我们发现地球以外某种生命形式只是时间问题。有些人担心遇到其他形式的生命可能会很危险，而另一些人则认为这将是人类历史上最伟大的发现之一。就我个人而言，我认为即使我们从未遇到外星人，这种探索本身也教会了我们关于自己星球的宝贵道理。通过研究地球的条件有多么稀有和珍贵，我们学会了比以往任何时候都更加珍惜和保护我们的家园。",
+          html: "<p>For hundreds of years, people have been asking the same fascinating question: are we alone in this vast universe? With the development of powerful telescopes, scientists have discovered thousands of planets outside our solar system, some of which might have conditions similar to Earth. <mark data-n="1">What excites researchers the most is finding planets that are not too hot or too cold, because these planets could possibly have liquid water, which is essential for life as we know it.</mark> <mark data-n="2">Although no alien life has ever been found so far, many scientists believe that it is only a matter of time before we discover some kind of life beyond our planet.</mark> Some people worry that meeting other forms of life could be dangerous, while others believe it would be one of the greatest discoveries in human history. <mark data-n="3">By studying how rare and precious Earth's conditions are, we learn to appreciate and protect our home more than ever before.</mark></p>",
+          notes: [
+            { n: 1, text: "What引导主语从句，内部嵌套多重从句（that定语从句、because原因状语从句、which非限制性定语从句），信息密度极高。" },
+            { n: 2, text: "although让步状语从句+it is only a matter of time before...固定句型，表达“……只是时间问题”，是地道的高级表达。" },
+            { n: 3, text: "by doing sth.状语开头，引出学习方式和结果，句末more than ever before强化比较，突出主题升华。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Trip to the Moon (An Imaginary Story)",
+          en: "Last night, I had an incredible dream in which I traveled all the way to the moon in a silver spacecraft. As soon as I stepped out in my spacesuit, I felt almost weightless, and every small jump sent me flying high into the air. The ground was covered with grey dust, and in the distance, I could see the beautiful blue Earth hanging in the dark sky like a giant marble. I collected a few moon rocks to bring back as souvenirs and planted a small flag to mark my visit. Suddenly, I noticed strange footprints near a crater that did not look like mine at all, and my heart began to race with excitement and curiosity. Before I could investigate further, my alarm clock rang and woke me up from the dream. Although it was only imaginary, the dream made me even more curious about outer space, and it made me promise myself that I would study hard and maybe visit the moon for real one day.",
+          cn: "昨晚，我做了一个不可思议的梦，梦见自己乘坐一艘银色的宇宙飞船一路飞到了月球。我一穿上宇航服走出舱门，就感到几乎失重，每跳一下都会把我送得又高又远。地面覆盖着灰色的尘土，远处我能看到美丽的蓝色地球挂在黑暗的天空中，像一颗巨大的弹珠。我收集了一些月岩带回去做纪念，还插上一面小旗子以标记我的到访。突然，我注意到一个陨石坑附近有一些奇怪的脚印，看起来根本不像是我的，我的心开始因兴奋和好奇而狂跳。还没等我进一步调查，闹钟就响了，把我从梦中吵醒。虽然那只是想象，但这个梦让我对外太空更加好奇，也让我暗自承诺要努力学习，也许有一天真的去月球看看。"
+        },
+        {
+          title: "What I Learned from a Space Documentary",
+          en: "Last weekend, I watched a documentary about the International Space Station, and it taught me many surprising facts about life in space. I learned that astronauts cannot simply walk around because there is almost no gravity, so they float from one place to another and often use straps to stay in place while sleeping. Eating is also quite different; food comes in special packages, and astronauts have to be careful because loose crumbs could float away and damage the equipment. What surprised me the most was that astronauts have to exercise for about two hours every day to keep their muscles and bones strong, since staying in space for a long time can weaken the human body. The documentary also showed how astronauts from different countries work together peacefully, sharing meals and celebrating birthdays together far above the Earth. After watching this documentary, I gained a much deeper respect for astronauts and realized how much teamwork and courage are needed to live and work in space.",
+          cn: "上周末，我看了一部关于国际空间站的纪录片，它让我了解到许多关于太空生活的惊人事实。我了解到宇航员不能像在地面上那样随意走动，因为那里几乎没有重力，所以他们是从一个地方飘到另一个地方，睡觉时常常要用带子把自己固定住。吃东西也很不一样，食物都是特殊包装的，宇航员必须小心，因为散落的食物碎屑可能会飘走并损坏设备。最让我惊讶的是，宇航员每天必须锻炼大约两个小时，以保持肌肉和骨骼的强壮，因为长时间待在太空中会使人体变得虚弱。纪录片还展示了来自不同国家的宇航员如何在远离地球的地方和平合作，一起分享餐食、庆祝生日。看完这部纪录片后，我对宇航员产生了更深的敬意，也意识到在太空中生活和工作需要多么强的团队合作精神和勇气。"
+        }
+      ]
+    },
     vocab: [
       { word: "explore", pos: "v.", phonetic: "/ɪkˈsplɔː/", meaning: "探索", example: "Host: Our question today is: Why do we explore space?", exampleCn: "我们今天的问题是：我们为什么要探索太空？" },
       { word: "space", pos: "n.", phonetic: "/speɪs/", meaning: "太空", example: "Host: Our question today is: Why do we explore space?", exampleCn: "我们今天的问题是：我们为什么要探索太空？" },
@@ -2525,6 +2813,54 @@
     id: 7,
     title: "Unit 7 Feel the Rhythm",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Music has always played an important role in ___.", cn: "音乐一直在___中扮演着重要的角色。" },
+        { en: "Whenever I feel ___, listening to music always helps me feel better.", cn: "每当我感到___时，听音乐总能让我感觉好一些。" },
+        { en: "My favourite kind of music is ___ because it makes me feel ___.", cn: "我最喜欢的音乐类型是___，因为它让我感到___。" },
+        { en: "Learning to play ___ taught me the importance of patience and practice.", cn: "学习弹奏___教会了我耐心和练习的重要性。" },
+        { en: "Although it was difficult at first, I gradually fell in love with ___.", cn: "虽然一开始很困难，我渐渐地爱上了___。" },
+        { en: "Music can bring people from different cultures together, no matter what language they speak.", cn: "音乐能够把来自不同文化的人们连接在一起，无论他们讲什么语言。" },
+        { en: "I will never forget the first time I performed ___ in front of an audience.", cn: "我永远不会忘记第一次在观众面前表演___的情景。" },
+        { en: "To me, music is not just a hobby, but a way of expressing my true feelings.", cn: "对我来说，音乐不仅仅是一种爱好，更是表达我真实感受的方式。" }
+      ],
+      groupA: [
+        {
+          title: "How Music Changed My Life",
+          text: "When I was ten years old, my parents gave me a small guitar as a birthday present, and at first, I had no idea how much it would change my life. During the first few months, my fingers hurt every time I practiced, and the strange sounds I made were far from pleasant to listen to. Although it was difficult at first, I gradually fell in love with the feeling of creating music with my own hands. Whenever I felt stressed about exams, playing a few simple songs always helped me calm down and forget my worries for a while. Last year, my music teacher invited me to perform at the school's spring concert, which was the first time I had ever played in front of such a large audience. My hands were shaking before I walked onto the stage, but as soon as I started playing, all my fear disappeared, and I simply enjoyed the music. What surprised me most was that after the performance, several classmates who had never talked to me before came to say how much they had enjoyed my song. That experience taught me that music has the power to connect people in ways that words sometimes cannot. To me, music is not just a hobby, but a way of expressing my true feelings.",
+          cn: "我十岁那年，父母送给我一把小吉他作为生日礼物，起初我完全没想到它会给我的生活带来多大的改变。最初几个月，我每次练习手指都会疼，我弹出来的声音听起来也很难听。虽然一开始很困难，我还是渐渐爱上了用自己的双手创造音乐的感觉。每当我因为考试感到压力很大时，弹几首简单的曲子总能让我平静下来，暂时忘却烦恼。去年，我的音乐老师邀请我在学校的春季音乐会上演出，那是我第一次在这么多观众面前表演。走上舞台之前我的手都在发抖，但一开始弹奏，所有的恐惧都消失了，我只是单纯地享受音乐。最让我惊讶的是，演出结束后，几位以前从没跟我说过话的同学走过来告诉我，他们有多喜欢我的演奏。那次经历让我明白，音乐有一种有时语言都无法达到的、将人们连接起来的力量。对我来说，音乐不仅仅是一种爱好，更是表达我真实感受的方式。",
+          html: "<p>When I was ten years old, my parents gave me a small guitar as a birthday present, and at first, I had no idea how much it would change my life. During the first few months, my fingers hurt every time I practiced, and the strange sounds I made were far from pleasant to listen to. <mark data-n="1">Although it was difficult at first, I gradually fell in love with the feeling of creating music with my own hands.</mark> Whenever I felt stressed about exams, playing a few simple songs always helped me calm down and forget my worries for a while. Last year, my music teacher invited me to perform at the school's spring concert, which was the first time I had ever played in front of such a large audience. My hands were shaking before I walked onto the stage, but as soon as I started playing, all my fear disappeared, and I simply enjoyed the music. <mark data-n="2">What surprised me most was that after the performance, several classmates who had never talked to me before came to say how much they had enjoyed my song.</mark> <mark data-n="3">That experience taught me that music has the power to connect people in ways that words sometimes cannot.</mark></p>",
+          notes: [
+            { n: 1, text: "although让步状语从句与fall in love with搭配，表达情感由困难到喜爱的转变过程，增强叙事的真实感。" },
+            { n: 2, text: "What引导主语从句，内含who引导的定语从句和how引导的感叹式宾语从句，结构复杂却逻辑清晰，突出情感高潮。" },
+            { n: 3, text: "that引导宾语从句，内嵌in ways that... 定语从句，用抽象名词power形象地概括音乐的作用，是典型的总结升华句。" }
+          ]
+        },
+        {
+          title: "The Beauty of Traditional Chinese Music",
+          text: "Last month, our school organized a cultural event where a guest musician played several pieces on the guzheng, a traditional Chinese instrument with a history of more than two thousand years. Before the performance, I had always thought traditional music was too slow and boring compared to modern pop songs. However, as soon as the musician's fingers touched the strings, the whole hall fell silent, and everyone was captured by the gentle yet powerful sound that filled the room. What impressed me most was learning that each note of the guzheng could represent different emotions, from the quiet flow of a river to the sudden excitement of a storm. The musician explained that ancient poets often used this instrument to express feelings that were too deep for ordinary words. After the concert, many students, including myself, who used to prefer only pop music, suddenly became curious about learning a traditional instrument. This experience made me realize that true beauty in music does not depend on how modern or popular it is, but on how deeply it can touch the human heart. I now believe that preserving traditional music is just as important as enjoying new songs.",
+          cn: "上个月，我们学校组织了一场文化活动，一位特邀音乐家演奏了几首古筝曲，古筝是一种有两千多年历史的中国传统乐器。演出之前，我一直认为传统音乐和现代流行歌曲相比太慢、太无聊了。然而，音乐家的手指一碰到琴弦，整个大厅就安静下来，每个人都被那充满房间的、柔和却有力的声音所吸引。最让我印象深刻的是，我了解到古筝的每一个音符都能代表不同的情感，从河水的静静流淌到暴风雨突然来临的激动。音乐家解释说，古代诗人常用这种乐器来表达用普通言语难以表达的深刻情感。音乐会结束后，许多学生，包括我自己在内，这些原本只喜欢流行音乐的人突然对学习一种传统乐器产生了兴趣。这次经历让我意识到，音乐真正的美并不取决于它有多现代或多流行，而在于它能多深地触动人心。我现在相信，传承传统音乐和欣赏新歌同样重要。",
+          html: "<p>Last month, our school organized a cultural event where a guest musician played several pieces on the guzheng, a traditional Chinese instrument with a history of more than two thousand years. Before the performance, I had always thought traditional music was too slow and boring compared to modern pop songs. However, as soon as the musician's fingers touched the strings, the whole hall fell silent, and everyone was captured by the gentle yet powerful sound that filled the room. <mark data-n="1">What impressed me most was learning that each note of the guzheng could represent different emotions, from the quiet flow of a river to the sudden excitement of a storm.</mark> The musician explained that ancient poets often used this instrument to express feelings that were too deep for ordinary words. <mark data-n="2">After the concert, many students, including myself, who used to prefer only pop music, suddenly became curious about learning a traditional instrument.</mark> <mark data-n="3">This experience made me realize that true beauty in music does not depend on how modern or popular it is, but on how deeply it can touch the human heart.</mark></p>",
+          notes: [
+            { n: 1, text: "What引导主语从句，内嵌宾语从句和from...to...对比短语，生动描绘出古筝音乐情感变化之丰富。" },
+            { n: 2, text: "插入语including myself和who引导的非限制性定语从句补充说明学生群体的变化，使叙述更真实细腻。" },
+            { n: 3, text: "用“not...but...”并列结构对比两种衡量标准，表达深刻的音乐观点，是议论升华常用句型。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Experience Learning the Violin",
+          en: "Two years ago, I decided to learn the violin because I was deeply moved after watching a concert on television. At the beginning, holding the bow correctly felt almost impossible, and the sounds I produced were so unpleasant that even my dog ran out of the room. My teacher told me that every great violinist once made terrible sounds too, which encouraged me to keep practicing every single day. Slowly, after months of hard work, I was finally able to play simple songs without making painful mistakes. Last winter, I had the chance to perform a short piece at my school's talent show, and although I was extremely nervous, the applause I received at the end made all the hard practice worthwhile. Learning the violin has taught me that patience and daily practice are more important than natural talent. Now, whenever I feel tired from studying, I pick up my violin and play for a while, which always helps me relax and feel refreshed again.",
+          cn: "两年前，我决定学习小提琴，因为看了一场电视上的音乐会后我深受感动。刚开始时，正确地握弓几乎是不可能的，我拉出来的声音非常难听，连我家的狗都跑出了房间。老师告诉我，每一位伟大的小提琴家曾经也发出过糟糕的声音，这鼓励我坚持每天练习。慢慢地，经过几个月的努力，我终于能够毫无差错地演奏简单的曲子了。去年冬天，我有机会在学校的才艺表演中演奏一小段曲子，虽然我极度紧张，但最后得到的掌声让所有的辛苦练习都变得值得。学习小提琴让我明白，耐心和每天的练习比天赋更重要。现在，每当我学习累了，我就会拿起小提琴拉一会儿，这总能让我放松下来，重新振作精神。"
+        },
+        {
+          title: "Why I Love Listening to Music",
+          en: "Music has become an important part of my daily life, and I cannot imagine a day without it. Every morning on my way to school, I listen to cheerful songs that help me wake up and feel energetic for the whole day. When I am studying and feeling tired, soft instrumental music helps me focus better and forget about distractions around me. My favourite moments are in the evening, when I lie on my bed and listen to calm songs that help me relax after a long day of classes and homework. Sometimes, when I feel sad or worried about something, a certain song can express exactly how I feel, even better than I could explain it myself. My friends and I also enjoy sharing playlists with each other, discovering new songs from different countries and cultures. Through music, I have learned about different languages and ways of thinking, which has made me more open-minded. I truly believe that music is one of the most beautiful gifts that connects people's hearts together.",
+          cn: "音乐已成为我日常生活中重要的一部分，我无法想象没有音乐的一天。每天早上上学的路上，我都会听欢快的歌曲，这能帮助我清醒过来，让我一整天都充满活力。当我学习感到疲惫时，柔和的器乐曲能帮助我更好地集中注意力，忘记周围的干扰。我最喜欢的时刻是在晚上，躺在床上听舒缓的歌曲，帮助我在一天漫长的上课和写作业后放松下来。有时，当我感到悲伤或担心某件事时，某首歌能恰好表达出我的感受，甚至比我自己解释得还要好。我和朋友们也喜欢互相分享播放列表，发现来自不同国家和文化的新歌。通过音乐，我了解了不同的语言和思维方式，这让我变得更加开放包容。我真心相信，音乐是能将人们的心紧紧相连的最美好的礼物之一。"
+        }
+      ]
+    },
     vocab: [
       { word: "concert", pos: "n.", phonetic: "/ˈkɒnsət/", meaning: "音乐会", example: "Clarice: That was a great concert!", exampleCn: "那真是一场很棒的音乐会！" },
       { word: "performance", pos: "n.", phonetic: "/pərˈfɔːrməns/", meaning: "表演", example: "Clarice: Which performance did you like the best, Jack?", exampleCn: "Jack，你最喜欢哪个表演？" },
@@ -2932,6 +3268,54 @@
     id: 8,
     title: "Unit 8 More than a Game",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Sports are not just about winning; they also teach us ___.", cn: "体育运动不仅仅关乎输赢，它们还教会我们___。" },
+        { en: "Although our team lost the game, we learned an important lesson about ___.", cn: "虽然我们队输掉了比赛，但我们学到了关于___的重要一课。" },
+        { en: "Playing ___ has helped me build friendships that I will treasure forever.", cn: "打___帮助我建立了我将永远珍惜的友谊。" },
+        { en: "Through hard training, our team finally managed to ___.", cn: "通过刻苦训练，我们队最终成功地___。" },
+        { en: "What matters most in a game is not the result but ___.", cn: "一场比赛中最重要的不是结果而是___。" },
+        { en: "Whenever I feel like giving up, I remember the spirit of ___.", cn: "每当我想要放弃时，我都会想起___的精神。" },
+        { en: "Sport has taught me that teamwork is often more powerful than individual talent.", cn: "体育教会我，团队合作往往比个人天赋更有力量。" },
+        { en: "I will always remember the moment when our whole team cheered together.", cn: "我将永远记得我们全队一起欢呼的那一刻。" }
+      ],
+      groupA: [
+        {
+          title: "More Than Just a Game",
+          text: "Last spring, our school basketball team entered the city final, and I will never forget what happened during that unforgettable match. From the very beginning, our opponents played aggressively and quickly took a large lead, which made many of us feel nervous and discouraged. During the break, our coach reminded us that basketball is more than a game about scoring points; it is about trusting each other and never giving up, no matter how difficult the situation seems. Encouraged by his words, we returned to the court with renewed confidence and started passing the ball more smoothly as a team. Although we were still behind with only two minutes left, my teammate made an incredible three-point shot that brought the crowd to their feet, cheering loudly for us. In the end, we lost the game by just one point, but surprisingly, none of us felt truly disappointed. What mattered most to us was not the final score but the way we had supported each other throughout the whole match. That day taught me that teamwork and courage can be far more valuable than any trophy, and I believe this lesson will stay with me for the rest of my life.",
+          cn: "去年春天，我们学校的篮球队进入了市决赛，我永远不会忘记那场难忘比赛中发生的事情。从一开始，对手就打得很凶猛，很快就取得了大比分领先，这让我们很多人感到紧张和沮丧。中场休息时，教练提醒我们，篮球不仅仅是一场关于得分的比赛，它更关乎彼此信任、永不放弃，无论情况看起来有多困难。受到他话语的鼓舞，我们带着重新找回的信心回到球场，开始更顺畅地团队传球。虽然仅剩两分钟时我们仍落后，但我的队友投进了一个不可思议的三分球，让全场观众起立为我们高声欢呼。最终，我们仅以一分之差输掉了比赛，但令人惊讶的是，我们之中没有一个人感到真正的失望。对我们来说最重要的不是最终的比分，而是我们在整场比赛中彼此支持的方式。那一天让我明白，团队合作和勇气远比任何奖杯都更有价值，我相信这个道理会伴随我一生。",
+          html: "<p>Last spring, our school basketball team entered the city final, and I will never forget what happened during that unforgettable match. From the very beginning, our opponents played aggressively and quickly took a large lead, which made many of us feel nervous and discouraged. <mark data-n="1">During the break, our coach reminded us that basketball is more than a game about scoring points; it is about trusting each other and never giving up, no matter how difficult the situation seems.</mark> Encouraged by his words, we returned to the court with renewed confidence and started passing the ball more smoothly as a team. Although we were still behind with only two minutes left, my teammate made an incredible three-point shot that brought the crowd to their feet, cheering loudly for us. <mark data-n="2">In the end, we lost the game by just one point, but surprisingly, none of us felt truly disappointed.</mark> <mark data-n="3">What mattered most to us was not the final score but the way we had supported each other throughout the whole match.</mark> That day taught me that teamwork and courage can be far more valuable than any trophy, and I believe this lesson will stay with me for the rest of my life.</p>",
+          notes: [
+            { n: 1, text: "用“more than...; it is about...”并列结构，加上no matter how引导的让步状语从句，深化比赛精神的内涵。" },
+            { n: 2, text: "but surprisingly的转折加副词修饰，制造出结果与情感不一致的悬念效果，使叙述更具感染力。" },
+            { n: 3, text: "What引导主语从句，并用not...but...结构对比“比分”与“支持”，突出文章想要表达的核心价值观。" }
+          ]
+        },
+        {
+          title: "What Sports Taught Me About Life",
+          text: "I used to think that running was simply a boring way to exercise until I joined my school's long-distance running club two years ago. During my very first training session, I could barely finish two kilometers without stopping to catch my breath, while my teammates easily ran twice that distance without any difficulty. Feeling embarrassed, I almost decided to quit the club after just one week. However, my coach told me something that I have never forgotten: progress in sports, just like progress in life, usually happens slowly and quietly, without anyone noticing it at first. Taking his advice seriously, I started training a little every single day, gradually increasing my distance no matter how tired I felt. Six months later, I successfully completed a ten-kilometer race for the first time, which felt like one of the proudest moments of my life. What surprised me most was discovering that my body and mind were far stronger than I had ever imagined. This experience taught me that true strength does not come from winning instantly, but from refusing to give up even when progress feels painfully slow.",
+          cn: "我曾经认为跑步只是一种枯燥的锻炼方式，直到两年前加入了学校的长跑俱乐部。在我的第一次训练中，我跑不到两公里就得停下来喘气，而我的队友们却能轻松跑完两倍的距离而毫不费力。因为感到尴尬，我一周后就差点决定退出俱乐部。然而，教练告诉我一句我从未忘记的话：体育上的进步，就像生活中的进步一样，通常是悄悄地、缓慢地发生的，一开始没有人会注意到。认真听取他的建议后，我开始每天进行一点训练，无论多累都在逐渐增加跑步的距离。六个月后，我第一次成功地完成了十公里的赛跑，这感觉是我人生中最自豪的时刻之一。最让我惊讶的是，我发现自己的身体和意志比我想象的要强大得多。这次经历让我明白，真正的力量不是来自瞬间的胜利，而是来自即使进步缓慢到令人痛苦也绝不放弃。",
+          html: "<p>I used to think that running was simply a boring way to exercise until I joined my school's long-distance running club two years ago. During my very first training session, I could barely finish two kilometers without stopping to catch my breath, while my teammates easily ran twice that distance without any difficulty. Feeling embarrassed, I almost decided to quit the club after just one week. <mark data-n="1">However, my coach told me something that I have never forgotten: progress in sports, just like progress in life, usually happens slowly and quietly, without anyone noticing it at first.</mark> Taking his advice seriously, I started training a little every single day, gradually increasing my distance no matter how tired I felt. Six months later, I successfully completed a ten-kilometer race for the first time, which felt like one of the proudest moments of my life. <mark data-n="2">What surprised me most was discovering that my body and mind were far stronger than I had ever imagined.</mark> <mark data-n="3">This experience taught me that true strength does not come from winning instantly, but from refusing to give up even when progress feels painfully slow.</mark></p>",
+          notes: [
+            { n: 1, text: "that引导的宾语从句中嵌入插入语just like progress in life类比说理，比喻生动，使道理更易理解接受。" },
+            { n: 2, text: "What引导主语从句作主语，内嵌动名词discovering充当表语，表达认知上的转变与惊喜。" },
+            { n: 3, text: "用“not...but from...”并列对比结构，结尾even when引导的让步状语从句深化主题，使结尾更有力量。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Favourite Sport: Table Tennis",
+          en: "Table tennis has always been my favourite sport since I first picked up a paddle at the age of seven. My grandfather, who used to play table tennis when he was young, taught me the basic skills in our small living room, and I was instantly hooked. At first, I could barely hit the ball back over the net, but after years of practice, I gradually became skillful enough to join my school team. What I love most about table tennis is how quickly it requires me to think and react, which makes every single match feel exciting and unpredictable. Last year, I took part in a district competition and, although I did not win first prize, I managed to defeat a player who had beaten me the year before. That small victory meant more to me than any trophy could. Playing table tennis has not only kept me physically fit but also taught me to stay calm and focused under pressure. Whenever I hold a paddle in my hand, I feel a sense of joy and confidence that nothing else can give me.",
+          cn: "自从七岁第一次拿起球拍以来，乒乓球一直是我最喜欢的运动。我爷爷年轻时打过乒乓球，他在我们家小小的客厅里教了我基本技巧，我一下子就爱上了这项运动。起初，我几乎接不住过网的球，但经过多年练习，我渐渐变得足够熟练，加入了学校代表队。我最喜欢乒乓球的一点是，它要求我迅速思考和反应，这让每一场比赛都变得刺激而充满未知。去年，我参加了一场区级比赛，虽然没有获得第一名，但我成功击败了去年曾打败过我的选手。那场小小的胜利对我而言比任何奖杯都更有意义。打乒乓球不仅让我保持了良好的体能，还教会我在压力下保持冷静和专注。每当我手握球拍时，都能感受到一种别的事情无法给予我的喜悦和自信。"
+        },
+        {
+          title: "A Football Match I Will Never Forget",
+          en: "Last autumn, my class organized a friendly football match against another class, and it turned into one of the most exciting afternoons of my school life. Before the game, most of us were quite nervous because the other class had a reputation for being very strong at sports. During the first half, we fell behind by two goals, and some of my classmates started to lose hope of winning. However, our captain gathered everyone together and reminded us that giving up was not an option, no matter how difficult the situation looked. Inspired by his words, we started playing with much more energy and teamwork in the second half. Finally, with only a few minutes left, I managed to score the equalizing goal, and the whole team rushed over to celebrate with me. Although the match ended in a tie, it felt like the greatest victory we had ever experienced together. That afternoon taught me that believing in your team can turn even the most difficult situation into something truly unforgettable.",
+          cn: "去年秋天，我们班组织了一场和另一个班级的友谊足球赛，这成了我校园生活中最激动人心的下午之一。比赛前，我们大多数人都相当紧张，因为对方班级以擅长体育而闻名。上半场，我们落后两个球，一些同学开始对取胜失去信心。然而，我们的队长把大家召集在一起，提醒我们无论情况看起来有多困难，放弃都不是一个选择。受到他话语的鼓舞，我们在下半场打得更加充满活力和团队精神。最终，在只剩几分钟的时候，我成功打进了扳平比分的一球，全队都冲过来和我一起庆祝。虽然比赛最终以平局收场，但那感觉像是我们一起经历过的最伟大的胜利。那个下午让我明白，相信你的团队能够把再困难的局面也变成真正令人难忘的事情。"
+        }
+      ]
+    },
     vocab: [
       { word: "Olympics", pos: "n.", phonetic: "/əˈlɪmpɪks/", meaning: "奥运会", example: "Ella: The Winter Olympics start next month.", exampleCn: "冬奥会下个月就要开始了。" },
       { word: "event", pos: "n.", phonetic: "/əˈvɛnt/", meaning: "比赛项目；事件", example: "Ella: What event would you like to watch?", exampleCn: "你想看哪个项目？" },

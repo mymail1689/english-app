@@ -4,6 +4,54 @@
     id: 1,
     title: "Unit 1 Animal Friends",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "My favourite animal is the ___.", cn: "我最喜欢的动物是___。" },
+        { en: "It lives in ___ and usually eats ___.", cn: "它生活在___，通常吃___。" },
+        { en: "It has a ___ body and ___ legs.", cn: "它有一个___的身体和___的腿。" },
+        { en: "What makes it special is that it can ___.", cn: "它特别之处在于它能够___。" },
+        { en: "Unlike other animals, it ___.", cn: "和其他动物不同，它___。" },
+        { en: "Sadly, these animals are in danger because ___.", cn: "遗憾的是，这些动物正处于危险之中，因为___。" },
+        { en: "I think we should ___ to protect them.", cn: "我认为我们应该___来保护它们。" },
+        { en: "I love this animal because it teaches me ___.", cn: "我喜欢这种动物，因为它教会了我___。" }
+          ],
+          groupA: [
+        {
+          title: "My Favourite Animal — The Panda",
+          text: "My favourite animal is the giant panda. It lives in the forests of Sichuan and usually eats bamboo all day long. It has a round black-and-white body and short strong legs, which make it look clever and lovely at the same time. What makes it special is that it can climb trees easily even though it looks heavy. Unlike other animals, a panda spends most of its time eating instead of hunting for food. Sadly, these animals were once in danger because people cut down too many forests and left them with little space to live. Now, thanks to the hard work of scientists and the government, pandas have more land to live in and their number is growing again. I think we should keep protecting their forests and never stop caring about wild animals. I love this animal because it teaches me that patience and gentleness can also be a kind of strength.",
+          cn: "我最喜欢的动物是大熊猫。它生活在四川的森林里，整天几乎都在吃竹子。它有一个圆滚滚的黑白相间的身体和短而有力的腿，这让它看起来既聪明又可爱。它特别之处在于，尽管看起来很笨重，它却能轻松地爬树。和其他动物不同，大熊猫大部分时间都在吃东西，而不是捕猎食物。遗憾的是，这些动物曾经一度处于危险之中，因为人们砍伐了太多森林，使它们的生存空间越来越小。如今，多亏了科学家和政府的努力，大熊猫有了更多的栖息地，数量也在重新增长。我认为我们应该继续保护它们的森林，永远不要停止关爱野生动物。我喜欢这种动物，因为它教会了我耐心和温和也可以是一种力量。",
+          html: "<p>My favourite animal is the giant panda. It lives in the forests of Sichuan and usually eats bamboo all day long. <mark data-n=\"1\">It has a round black-and-white body and short strong legs, which make it look clever and lovely at the same time.</mark> <mark data-n=\"2\">What makes it special is that it can climb trees easily even though it looks heavy.</mark> Unlike other animals, a panda spends most of its time eating instead of hunting for food. Sadly, these animals were once in danger because people cut down too many forests and left them with little space to live. <mark data-n=\"3\">Now, thanks to the hard work of scientists and the government, pandas have more land to live in and their number is growing again.</mark> I think we should keep protecting their forests and never stop caring about wild animals. I love this animal because it teaches me that patience and gentleness can also be a kind of strength.</p>",
+          notes: [
+            { n: 1, text: "用which引导非限制性定语从句，对前面整句内容进行补充说明，使描写更细腻连贯。" },
+            { n: 2, text: "What引导主语从句作主语，谓语is，表语是that引导的表语从句，句式层层嵌套；even though引导让步状语从句，形成转折，体现较高的写作水平。" },
+            { n: 3, text: "用thanks to+名词短语作原因状语放在句首，比直接用because更正式、更书面化。" }
+          ]
+        },
+        {
+          title: "The Amazing Owl",
+          text: "Among all the animals in the world, the owl is my favourite because it is both mysterious and clever. Owls usually sleep during the day and go hunting at night, which is quite different from most birds around us. They have large round eyes that can see clearly in the dark, and their soft feathers allow them to fly without making any sound. What impresses me most is that an owl can turn its head almost all the way around to look behind it. Although owls look calm and quiet, they are actually excellent hunters that catch mice and insects to help farmers protect their crops. In many old stories, owls are seen as a symbol of wisdom, and that is exactly how I see them too. I hope more people will learn about these amazing night birds and stop disturbing the forests where they live, so that owls can continue to fly freely under the stars.",
+          cn: "在世界上所有的动物中，猫头鹰是我最喜欢的，因为它既神秘又聪明。猫头鹰通常白天睡觉，夜晚出去捕猎，这和我们身边大多数鸟类都很不一样。它们有一双能在黑暗中看清事物的大圆眼睛，柔软的羽毛让它们飞行时不会发出任何声音。最让我印象深刻的是，猫头鹰能把头几乎转一整圈来看身后的东西。尽管猫头鹰看起来安静又沉稳，它们其实是出色的猎手，会捕食老鼠和昆虫来帮助农民保护庄稼。在许多古老的故事里，猫头鹰被视为智慧的象征，而我也正是这样看待它们的。我希望更多人能了解这些神奇的夜行鸟类，不再打扰它们栖息的森林，这样猫头鹰就能继续在星空下自由飞翔。",
+          html: "<p>Among all the animals in the world, the owl is my favourite because it is both mysterious and clever. <mark data-n=\"1\">Owls usually sleep during the day and go hunting at night, which is quite different from most birds around us.</mark> They have large round eyes that can see clearly in the dark, and their soft feathers allow them to fly without making any sound. <mark data-n=\"2\">What impresses me most is that an owl can turn its head almost all the way around to look behind it.</mark> <mark data-n=\"3\">Although owls look calm and quiet, they are actually excellent hunters that catch mice and insects to help farmers protect their crops.</mark> In many old stories, owls are seen as a symbol of wisdom, and that is exactly how I see them too. I hope more people will learn about these amazing night birds and stop disturbing the forests where they live, so that owls can continue to fly freely under the stars.</p>",
+          notes: [
+            { n: 1, text: "用which引导非限制性定语从句，对前一分句整体进行补充说明，让描写自然过渡。" },
+            { n: 2, text: "What引导主语从句，谓语后接that引导的表语从句，句式层层嵌套，比简单句更有层次感。" },
+            { n: 3, text: "although引导让步状语从句，形成\"尽管……其实……\"的转折；that引导定语从句修饰hunters。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "My Pet Dog",
+          en: "I have a lovely dog called Lucky. He is small and white, with two big brown eyes and a short tail that never stops wagging. Lucky usually eats dog food, but sometimes I give him a little chicken as a treat. Every morning, he waits for me at the door and jumps happily when he sees me coming home from school. He likes playing with a ball in the yard, and he always brings it back to me when I throw it. At night, Lucky sleeps next to my bed and makes me feel safe. Although he cannot talk, I always feel that he understands my feelings. Lucky is not just a pet to me; he is also my best friend. I will take good care of him for his whole life.",
+          cn: "我有一只可爱的狗，名叫Lucky。它个子小小的，全身白色，有一双棕色的大眼睛和一条从不停止摇摆的短尾巴。Lucky平时吃狗粮，但我有时会给它一点鸡肉作为奖励。每天早上，它都在门口等我，看到我放学回家就高兴地跳起来。它喜欢在院子里玩球，每次我扔球它都会把球叼回来给我。晚上，Lucky睡在我床边，让我感到很安心。虽然它不会说话，但我总觉得它能理解我的心情。对我来说，Lucky不仅仅是一只宠物，更是我最好的朋友。我会一辈子好好照顾它。"
+        },
+        {
+          title: "A Visit to the Zoo",
+          en: "Last Sunday, I went to the zoo with my classmates. We saw many interesting animals there, such as monkeys, tigers and giraffes. The monkeys were the most active animals in the zoo. They jumped from tree to tree and sometimes even stole food from each other. The tigers looked strong and lazy at the same time, sleeping under the trees most of the time. What surprised me the most was the giraffe, because its neck was much longer than I had expected. Our teacher told us that giraffes use their long necks to eat leaves from tall trees. We also learned that many wild animals are losing their homes because of pollution and hunting. After this trip, I decided to learn more about animal protection and tell my friends to love and respect all living things.",
+          cn: "上周日，我和同学们一起去了动物园。我们在那里看到了许多有趣的动物，比如猴子、老虎和长颈鹿。猴子是动物园里最活跃的动物，它们在树与树之间跳来跳去，有时甚至互相抢对方的食物。老虎看起来又强壮又懒散，大部分时间都在树下睡觉。最让我惊讶的是长颈鹿，因为它的脖子比我想象的长得多。老师告诉我们，长颈鹿用长长的脖子来吃高大树上的叶子。我们还了解到，由于污染和捕猎，许多野生动物正在失去它们的家园。这次旅行之后，我决定更多地去了解动物保护，并告诉我的朋友们要热爱和尊重所有的生命。"
+        }
+          ]
+    },
     vocab: [
       { word: "penguin", pos: "n.", phonetic: "/ˈpɛŋɡwɪn/", meaning: "企鹅", example: "Peter: The penguin is my favourite animal.", exampleCn: "企鹅是我最喜欢的动物。" },
       { word: "favourite", pos: "adj.", phonetic: "/ˈfeɪv.ɹɪt/", meaning: "最喜欢的", example: "Peter: The penguin is my favourite animal.", exampleCn: "企鹅是我最喜欢的动物。" },
@@ -358,6 +406,54 @@
     id: 2,
     title: "Unit 2 No Rules, No Order",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "There are many rules in my school, such as ___.", cn: "我的学校里有很多规则，比如___。" },
+        { en: "We must ___ before ___.", cn: "我们必须在___之前___。" },
+        { en: "We are not allowed to ___ in class.", cn: "我们在课堂上不允许___。" },
+        { en: "Some students think the rule about ___ is too strict.", cn: "一些学生认为关于___的规定太严格了。" },
+        { en: "However, I believe this rule is necessary because ___.", cn: "然而，我认为这条规则是必要的，因为___。" },
+        { en: "If everyone broke the rules, ___.", cn: "如果每个人都违反规则，___。" },
+        { en: "Rules not only keep order but also ___.", cn: "规则不仅能维持秩序，还能___。" },
+        { en: "I will always try my best to follow the rules at ___.", cn: "我会一直努力在___遵守规则。" }
+          ],
+          groupA: [
+        {
+          title: "Rules in My School",
+          text: "There are many rules in my school, such as wearing a uniform, being quiet in the library and not using mobile phones in class. We must arrive at school before eight o'clock every morning and hand in our homework on time. We are not allowed to eat snacks in class, which helps us stay focused on learning instead of getting distracted. Some students think the rule about wearing a uniform every day is too strict, because they want to show their own style. However, I believe this rule is necessary, for it builds a strong sense of school spirit and makes everyone feel equal. If everyone broke the rules whenever they wanted, our classroom would soon become noisy and disorganized, and no one could study well. Rules not only keep order in our school life but also teach us how to respect others and manage our own time. I will always try my best to follow the rules at school, because I know they are made to help us grow, not to limit us.",
+          cn: "我的学校里有很多规则，比如要穿校服、在图书馆要保持安静，以及上课不能使用手机。我们必须每天早上八点前到校，并按时交作业。我们在课堂上不允许吃零食，这能帮助我们保持专注，而不是分心。一些学生认为每天都要穿校服这条规定太严格了，因为他们想展示自己的风格。然而，我认为这条规则是必要的，因为它能培养强烈的集体荣誉感，让每个人都感到平等。如果每个人都随心所欲地违反规则，我们的教室很快就会变得吵闹无序，没有人能好好学习。规则不仅能维持我们校园生活的秩序，还能教会我们如何尊重他人、管理自己的时间。我会一直努力在学校遵守规则，因为我知道这些规则是为了帮助我们成长，而不是限制我们。",
+          html: "<p>There are many rules in my school, such as wearing a uniform, being quiet in the library and not using mobile phones in class. We must arrive at school before eight o'clock every morning and hand in our homework on time. <mark data-n=\"1\">We are not allowed to eat snacks in class, which helps us stay focused on learning instead of getting distracted.</mark> Some students think the rule about wearing a uniform every day is too strict, because they want to show their own style. <mark data-n=\"2\">However, I believe this rule is necessary, for it builds a strong sense of school spirit and makes everyone feel equal.</mark> <mark data-n=\"3\">If everyone broke the rules whenever they wanted, our classroom would soon become noisy and disorganized, and no one could study well.</mark> Rules not only keep order in our school life but also teach us how to respect others and manage our own time. I will always try my best to follow the rules at school, because I know they are made to help us grow, not to limit us.</p>",
+          notes: [
+            { n: 1, text: "用which引导非限制性定语从句，补充说明前面整个分句带来的好处。" },
+            { n: 2, text: "for在此作连词，引导原因状语从句，比because更书面正式，常用于较正式的写作。" },
+            { n: 3, text: "if引导虚拟条件句，whenever引导时间状语从句嵌套其中，描述假设的后果。" }
+          ]
+        },
+        {
+          title: "Why Rules Matter",
+          text: "No rules, no order — this old saying is still true today. Imagine a classroom where students can talk, eat or leave at any time they like; such a place would quickly turn into chaos. That is why every school sets rules about uniforms, punctuality and good manners. Although some rules, like practising the piano every evening, may seem boring to children, they actually help build good habits that last a lifetime. Without traffic rules, cars and bicycles on the road would crash into each other within minutes. It is the same with school rules: they protect everyone's safety and give students a fair environment to learn in. Of course, rules should be reasonable and explained clearly, so that students understand why they exist instead of just obeying blindly. Once we truly understand the reasons behind the rules, we will follow them naturally and happily, not out of fear but out of respect.",
+          cn: "没有规矩，不成方圆——这句古老的谚语在今天依然适用。想象一下，如果一个教室里学生可以随心所欲地说话、吃东西或者离开，这样的地方很快就会变得一片混乱。这就是为什么每所学校都会制定关于校服、守时和礼貌的规则。虽然有些规则，比如每天晚上练钢琴，对孩子们来说可能显得枯燥，但它们其实有助于培养受益终生的好习惯。没有交通规则，道路上的汽车和自行车几分钟内就会相撞。校规也是一样：它们保护每个人的安全，为学生提供公平的学习环境。当然，规则应该合理，并被清楚地解释，这样学生才能理解它们存在的原因，而不是盲目服从。一旦我们真正理解了规则背后的原因，我们就会自然而愉快地遵守它们，这不是出于恐惧，而是出于尊重。",
+          html: "<p>No rules, no order — this old saying is still true today. <mark data-n=\"1\">Imagine a classroom where students can talk, eat or leave at any time they like; such a place would quickly turn into chaos.</mark> That is why every school sets rules about uniforms, punctuality and good manners. <mark data-n=\"2\">Although some rules, like practising the piano every evening, may seem boring to children, they actually help build good habits that last a lifetime.</mark> Without traffic rules, cars and bicycles on the road would crash into each other within minutes. It is the same with school rules: they protect everyone's safety and give students a fair environment to learn in. Of course, rules should be reasonable and explained clearly, so that students understand why they exist instead of just obeying blindly. <mark data-n=\"3\">Once we truly understand the reasons behind the rules, we will follow them naturally and happily, not out of fear but out of respect.</mark></p>",
+          notes: [
+            { n: 1, text: "where引导定语从句修饰classroom，并用虚拟语气would描述假设的结果，增强说理效果。" },
+            { n: 2, text: "although引导让步状语从句，that引导定语从句修饰habits，形成\"虽然……但其实……\"的转折结构。" },
+            { n: 3, text: "once引导时间状语从句，句末用not...but...并列结构强调对比，使论述更有力。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "A Rule I Don't Like",
+          en: "In my family, there is a rule that I have to finish my homework before watching TV. At first, I did not like this rule at all, because I always wanted to relax right after school. My parents explained that if I watched TV first, I would feel too tired to study later. After following the rule for several months, I found that I could finish my homework faster and still have enough time to watch my favourite shows. Now I understand that this rule is not meant to control me, but to help me manage my time better. I have slowly learned to accept it and even feel thankful for it.",
+          cn: "在我家，有一条规定是必须先完成作业才能看电视。起初，我一点也不喜欢这条规定，因为我总想放学后立刻放松一下。父母向我解释说，如果我先看电视，之后就会太累而无法专心学习。遵守这条规则几个月后，我发现自己能更快地完成作业，还有足够的时间看喜欢的节目。现在我明白了，这条规则不是为了控制我，而是为了帮助我更好地管理时间。我已经慢慢学会接受它，甚至还很感激它。"
+        },
+        {
+          title: "Rules at the Museum",
+          en: "Last month, our class visited a history museum. Before we went in, our teacher told us about some important rules there. We could not use flash photography near the exhibits, because the bright light might damage the old paintings. We also had to keep quiet and could not run or push other visitors. At first, I thought these rules were a little annoying, but soon I realized that they kept the museum peaceful and protected the precious objects inside. Everyone followed the rules happily, and we had a wonderful and meaningful afternoon learning about history together.",
+          cn: "上个月，我们班参观了一座历史博物馆。进去之前，老师告诉了我们那里一些重要的规定。我们不能在展品附近使用闪光灯拍照，因为强光可能会损坏那些古老的画作。我们还必须保持安静，不能奔跑或推挤其他参观者。起初，我觉得这些规定有点烦人，但很快我就意识到，它们能让博物馆保持安宁，并保护里面珍贵的展品。大家都愉快地遵守了规定，我们度过了一个愉快而有意义的下午，一起学习历史知识。"
+        }
+          ]
+    },
     vocab: [
       { word: "name", pos: "n.", phonetic: "/neɪm/", meaning: "名字", example: "Anne: What's your name?", exampleCn: "你叫什么名字？" },
       { word: "meet", pos: "v.", phonetic: "/miːt/", meaning: "遇见；认识", example: "Anne: It's nice to meet you, Tom!", exampleCn: "很高兴认识你，汤姆！" },
@@ -791,6 +887,54 @@
     id: 3,
     title: "Unit 3 Keep Fit",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "To keep fit, I usually ___ every day.", cn: "为了保持健康，我每天通常___。" },
+        { en: "I try to eat more ___ and less ___.", cn: "我尽量多吃___，少吃___。" },
+        { en: "Exercise such as ___ can make us stronger and healthier.", cn: "像___这样的运动能让我们更强壮、更健康。" },
+        { en: "It is important to get enough ___ every night.", cn: "每晚获得足够的___很重要。" },
+        { en: "Without regular exercise, people may ___.", cn: "没有规律的运动，人们可能会___。" },
+        { en: "I also try to avoid ___ because it is bad for my health.", cn: "我也尽量避免___，因为它对健康不好。" },
+        { en: "Keeping fit not only makes my body strong but also ___.", cn: "保持健康不仅让我的身体强壮，还能___。" },
+        { en: "From now on, I will ___ to live a healthier life.", cn: "从现在起，我会___以过上更健康的生活。" }
+          ],
+          groupA: [
+        {
+          title: "How I Keep Fit",
+          text: "To keep fit, I usually do thirty minutes of exercise every day, such as running, skipping rope or playing basketball with my friends. I try to eat more vegetables and fruit and less fried food, because healthy food gives my body the energy it needs to grow. Exercise such as swimming and cycling can make us stronger and healthier, as it helps our heart and lungs work better. It is also important to get enough sleep every night, for our body repairs itself while we are sleeping. Without regular exercise, people may easily become tired, overweight or even get sick more often. I also try to avoid staying up late or sitting in front of a screen for too long, because it is bad for both my eyes and my mind. Keeping fit not only makes my body strong but also helps me concentrate better in class and feel happier every day. From now on, I will keep this healthy lifestyle so that I can grow up strong and full of energy.",
+          cn: "为了保持健康，我每天通常会锻炼三十分钟，比如跑步、跳绳或和朋友一起打篮球。我尽量多吃蔬菜和水果，少吃油炸食品，因为健康的食物能给我的身体提供成长所需的能量。像游泳和骑自行车这样的运动能让我们更强壮、更健康，因为它能帮助我们的心脏和肺功能更好地工作。每晚获得足够的睡眠也很重要，因为我们的身体会在睡眠时自我修复。没有规律的运动，人们可能很容易感到疲惫、变得超重，甚至更容易生病。我也尽量避免熬夜或长时间盯着屏幕，因为这对我的眼睛和精神都不好。保持健康不仅让我的身体强壮，还能帮助我在课堂上更专注，每天更开心。从现在起，我会坚持这种健康的生活方式，这样我就能健康茁壮、充满活力地成长。",
+          html: "<p>To keep fit, I usually do thirty minutes of exercise every day, such as running, skipping rope or playing basketball with my friends. I try to eat more vegetables and fruit and less fried food, because healthy food gives my body the energy it needs to grow. <mark data-n=\"1\">Exercise such as swimming and cycling can make us stronger and healthier, as it helps our heart and lungs work better.</mark> It is also important to get enough sleep every night, for our body repairs itself while we are sleeping. <mark data-n=\"2\">Without regular exercise, people may easily become tired, overweight or even get sick more often.</mark> I also try to avoid staying up late or sitting in front of a screen for too long, because it is bad for both my eyes and my mind. <mark data-n=\"3\">Keeping fit not only makes my body strong but also helps me concentrate better in class and feel happier every day.</mark> From now on, I will keep this healthy lifestyle so that I can grow up strong and full of energy.</p>",
+          notes: [
+            { n: 1, text: "as在此引导原因状语从句，说明游泳和骑自行车有益健康的原因，使说理更充分。" },
+            { n: 2, text: "用without+名词短语代替if条件句，表达更加简洁、书面化。" },
+            { n: 3, text: "not only...but also...连接两个并列谓语，使句子内容更丰富，逻辑更紧密。" }
+          ]
+        },
+        {
+          title: "The Secret to Staying Healthy",
+          text: "Many people wonder what the secret to staying healthy really is, but in fact, it is quite simple: eat well, move often and rest enough. A balanced diet full of vegetables, fruit, grains and protein gives our bodies all the nutrients they need every day. Besides eating well, doing some kind of exercise, whether it is jogging, dancing or playing football, keeps our muscles and bones strong. What many students forget is that getting enough sleep is just as important as eating and exercising, because tired bodies cannot learn or grow properly. Some of my classmates stay up late playing video games, which makes them feel sleepy and unfocused the next day. If we want to keep fit for a long time, we must build these good habits step by step instead of trying to change everything at once. In the end, a healthy body gives us the energy to study hard and enjoy every part of our lives.",
+          cn: "许多人想知道保持健康的秘诀究竟是什么，但事实上非常简单：好好吃饭、常常运动、充分休息。富含蔬菜、水果、谷物和蛋白质的均衡饮食，能为我们的身体提供每天所需的全部营养。除了好好吃饭之外，进行一些运动——无论是慢跑、跳舞还是踢足球——都能让我们的肌肉和骨骼保持强健。许多学生忘记的是，获得充足的睡眠和吃饭、运动一样重要，因为疲惫的身体无法正常学习或成长。我的一些同学熬夜打电子游戏，这使他们第二天感到困倦、难以集中注意力。如果我们想长期保持健康，就必须一步一步地养成这些好习惯，而不是试图一下子改变一切。最终，健康的身体会给我们带来努力学习、享受生活每一部分的能量。",
+          html: "<p><mark data-n=\"1\">Many people wonder what the secret to staying healthy really is, but in fact, it is quite simple: eat well, move often and rest enough.</mark> A balanced diet full of vegetables, fruit, grains and protein gives our bodies all the nutrients they need every day. Besides eating well, doing some kind of exercise, whether it is jogging, dancing or playing football, keeps our muscles and bones strong. <mark data-n=\"2\">What many students forget is that getting enough sleep is just as important as eating and exercising, because tired bodies cannot learn or grow properly.</mark> <mark data-n=\"3\">Some of my classmates stay up late playing video games, which makes them feel sleepy and unfocused the next day.</mark> If we want to keep fit for a long time, we must build these good habits step by step instead of trying to change everything at once. In the end, a healthy body gives us the energy to study hard and enjoy every part of our lives.</p>",
+          notes: [
+            { n: 1, text: "what引导宾语从句作wonder的宾语，使句子信息更自然地展开，避免直接提问显得生硬。" },
+            { n: 2, text: "what引导主语从句，that引导表语从句，并用as...as同级比较，结构紧凑且有逻辑性。" },
+            { n: 3, text: "which引导非限制性定语从句，对前面整个分句的结果加以补充说明。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "My Exercise Plan",
+          en: "Every morning before breakfast, I go for a short run around the park near my home. After school, I like to play badminton with my brother for about half an hour. On weekends, I often go swimming with my family, which I enjoy the most. I also drink plenty of water during the day and try not to eat too much junk food. Since I started this plan three months ago, I have felt much more energetic and I can concentrate better during lessons. My mother says I look healthier and happier than before. I plan to keep this exercise plan for a long time because it really makes a big difference in my life.",
+          cn: "每天早餐前，我都会绕着家附近的公园慢跑一会儿。放学后，我喜欢和弟弟打大约半个小时的羽毛球。周末，我常常和家人一起去游泳，这是我最喜欢的活动。我白天也会喝足够的水，尽量不吃太多垃圾食品。自从三个月前开始这个计划，我感觉精力充沛多了，上课时也能更专注。妈妈说我看起来比以前更健康、更开心了。我打算长期坚持这个锻炼计划，因为它真的给我的生活带来了很大的改变。"
+        },
+        {
+          title: "A Healthy Weekend",
+          en: "Last weekend, my family and I decided to spend some time keeping fit together. On Saturday morning, we rode our bikes along the river and enjoyed the fresh air. In the afternoon, we played badminton in the park for almost an hour. On Sunday, we cooked a healthy lunch together, using lots of vegetables and fish instead of fried meat. After lunch, we went for a long walk and talked about our week. By the end of the weekend, I felt relaxed and full of energy. I think spending time exercising with family is one of the best ways to keep fit and stay close to each other.",
+          cn: "上周末，我和家人决定一起花些时间保持健康。周六早上，我们沿着河边骑自行车，享受新鲜的空气。下午，我们在公园里打了将近一个小时的羽毛球。周日，我们一起做了一顿健康的午餐，用了很多蔬菜和鱼，而不是油炸肉类。午饭后，我们去散了很长时间的步，聊了聊这一周的事情。周末结束时，我感到既放松又充满活力。我认为和家人一起锻炼是保持健康、增进彼此感情的最好方式之一。"
+        }
+          ]
+    },
     vocab: [
       { word: "skateboarding", pos: "n.", phonetic: "/ˈskeɪtbɔːrdɪŋ/", meaning: "滑板运动", example: "I like skateboarding very much.", exampleCn: "我非常喜欢滑板运动。" },
       { word: "practise", pos: "v.", phonetic: "/ˈpɹæktɪs/", meaning: "练习", example: "My friends and I practise at a special park twice a week.", exampleCn: "我和朋友们每周在一个特别的公园练习两次。" },
@@ -1122,6 +1266,54 @@
     id: 4,
     title: "Unit 4 Eat Well",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "A healthy diet should include enough ___.", cn: "健康饮食应该包含足够的___。" },
+        { en: "I usually have ___ for breakfast because it gives me energy.", cn: "我早餐通常吃___，因为它能给我提供能量。" },
+        { en: "Too much ___ can be bad for our health.", cn: "过多的___对我们的健康有害。" },
+        { en: "We should eat ___ instead of ___.", cn: "我们应该吃___而不是___。" },
+        { en: "Eating too fast can make it harder for us to ___.", cn: "吃得太快会让我们更难___。" },
+        { en: "Skipping breakfast may cause ___.", cn: "不吃早餐可能会导致___。" },
+        { en: "It is also important to eat ___ at regular times every day.", cn: "每天按时吃___也很重要。" },
+        { en: "By eating well, I feel more ___ and ___.", cn: "通过健康饮食，我感觉更___和___。" }
+          ],
+          groupA: [
+        {
+          title: "Eating Well, Living Well",
+          text: "A healthy diet should include enough fruit, vegetables, grains and protein, so that our bodies can get all the nutrients they need. I usually have eggs, milk and whole-grain bread for breakfast, because it gives me enough energy to focus in the morning classes. Too much sugar and fried food can be bad for our health, as they may lead to weight problems and even heart disease later in life. We should eat more fresh vegetables instead of fast food, no matter how convenient the fast food seems. Skipping breakfast may cause us to feel tired and unable to concentrate, which is why many doctors say breakfast is the most important meal of the day. It is also important to eat our meals at regular times every day, since an irregular diet can hurt our stomach over time. By eating well, I feel more active and cheerful, and I rarely get sick compared to before. I believe that good eating habits are the foundation of a healthy and happy life.",
+          cn: "健康饮食应该包含足够的水果、蔬菜、谷物和蛋白质，这样我们的身体才能获得所需的全部营养。我早餐通常吃鸡蛋、牛奶和全麦面包，因为这能给我提供足够的能量，让我在上午的课堂上保持专注。过多的糖分和油炸食品对我们的健康有害，因为它们可能导致体重问题，甚至在以后的生活中引发心脏病。无论快餐看起来多么方便，我们都应该多吃新鲜蔬菜，而不是吃快餐。不吃早餐可能会让我们感到疲惫、无法集中注意力，这就是为什么许多医生说早餐是一天中最重要的一餐。每天按时吃饭也很重要，因为不规律的饮食会随着时间推移损害我们的胃。通过健康饮食，我感觉更有活力、更开心，也比以前更少生病。我相信良好的饮食习惯是健康快乐生活的基础。",
+          html: "<p>A healthy diet should include enough fruit, vegetables, grains and protein, so that our bodies can get all the nutrients they need. I usually have eggs, milk and whole-grain bread for breakfast, because it gives me enough energy to focus in the morning classes. <mark data-n=\"1\">Too much sugar and fried food can be bad for our health, as they may lead to weight problems and even heart disease later in life.</mark> <mark data-n=\"2\">We should eat more fresh vegetables instead of fast food, no matter how convenient the fast food seems.</mark> <mark data-n=\"3\">Skipping breakfast may cause us to feel tired and unable to concentrate, which is why many doctors say breakfast is the most important meal of the day.</mark> It is also important to eat our meals at regular times every day, since an irregular diet can hurt our stomach over time. By eating well, I feel more active and cheerful, and I rarely get sick compared to before. I believe that good eating habits are the foundation of a healthy and happy life.</p>",
+          notes: [
+            { n: 1, text: "as引导原因状语从句，说明糖分和油炸食品有害健康的原因，比简单because更书面。" },
+            { n: 2, text: "no matter how引导让步状语从句，表示\"无论……多么\"，加强说理的说服力。" },
+            { n: 3, text: "which引导非限制性定语从句，并嵌套why表语从句，使句子信息更丰富、更连贯。" }
+          ]
+        },
+        {
+          title: "The Importance of a Balanced Diet",
+          text: "Nowadays, many students love eating hamburgers, fried chicken and sweet drinks, but few of them realize how unhealthy these foods can be if eaten too often. A balanced diet means eating a variety of foods in the right amount, rather than choosing only what tastes delicious. For example, vegetables and fruit provide vitamins that keep our skin and eyes healthy, while protein from eggs, fish and beans helps our muscles grow strong. What surprises many people is that drinking too much sugary juice can be just as harmful as eating candy, because both contain a large amount of sugar. Besides choosing the right food, we should also avoid eating too quickly, since eating too fast can make it harder for us to feel full and may lead to overeating. Once we form the habit of eating well, we will naturally become more energetic, both in our studies and in our daily life. Good eating habits, after all, are a gift we give to our future selves.",
+          cn: "如今，许多学生喜欢吃汉堡包、炸鸡和甜饮料，但很少有人意识到如果经常吃这些食物会多么不健康。均衡饮食意味着适量地吃各种各样的食物，而不是只挑选味道好吃的食物。例如，蔬菜和水果提供维生素，有助于保持皮肤和眼睛健康，而鸡蛋、鱼和豆类中的蛋白质则能帮助肌肉变得强壮。令很多人感到惊讶的是，喝太多含糖果汁可能和吃糖果一样有害，因为两者都含有大量的糖分。除了选择合适的食物外，我们还应该避免吃得太快，因为吃得太快会让我们更难感到饱，还可能导致吃得过多。一旦我们养成了健康饮食的习惯，我们在学习和日常生活中都会自然而然地变得更有活力。良好的饮食习惯，归根结底，是我们送给未来自己的一份礼物。",
+          html: "<p>Nowadays, many students love eating hamburgers, fried chicken and sweet drinks, but few of them realize how unhealthy these foods can be if eaten too often. <mark data-n=\"1\">A balanced diet means eating a variety of foods in the right amount, rather than choosing only what tastes delicious.</mark> For example, vegetables and fruit provide vitamins that keep our skin and eyes healthy, while protein from eggs, fish and beans helps our muscles grow strong. <mark data-n=\"2\">What surprises many people is that drinking too much sugary juice can be just as harmful as eating candy, because both contain a large amount of sugar.</mark> Besides choosing the right food, we should also avoid eating too quickly, since eating too fast can make it harder for us to feel full and may lead to overeating. <mark data-n=\"3\">Once we form the habit of eating well, we will naturally become more energetic, both in our studies and in our daily life.</mark> Good eating habits, after all, are a gift we give to our future selves.</p>",
+          notes: [
+            { n: 1, text: "rather than后接动名词短语，表示对比和选择，比simply not更加正式、有书面感。" },
+            { n: 2, text: "what引导主语从句，that引导表语从句，并用as...as同级比较结构，论证更有力。" },
+            { n: 3, text: "once引导时间状语从句，句末用both...and...强调并列范围，增强表达效果。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "My Favourite Healthy Meal",
+          en: "My favourite healthy meal is a bowl of rice with grilled fish, steamed broccoli and a boiled egg. I like this meal because it is not only delicious but also full of nutrients that my body needs. My mother often cooks it for dinner, and I always feel full of energy after eating it. Compared with fried food, this kind of meal is lighter and easier for my stomach to digest. Since I started eating this way more often, I have noticed that I get tired less easily during sports class. I hope more of my classmates can try eating healthier meals like this one instead of always choosing fast food.",
+          cn: "我最喜欢的健康餐是一碗米饭配烤鱼、清蒸西兰花和一个水煮蛋。我喜欢这顿饭，因为它不仅美味，还富含我身体所需的营养。妈妈经常在晚餐时做这道菜，每次吃完我都感觉精力充沛。和油炸食品相比，这种餐食更清淡，也更容易被我的肠胃消化。自从我开始更常这样吃以后，我发现自己在体育课上不容易感到疲劳。我希望更多的同学能尝试吃这样更健康的食物，而不是总是选择快餐。"
+        },
+        {
+          title: "Why I Stopped Drinking Sugary Drinks",
+          en: "I used to drink a can of soda almost every day after school, because I thought it tasted refreshing and sweet. However, my teacher once told our class that too much sugar could harm our teeth and make us gain weight easily. At first, I did not really believe her, but after reading more about it, I decided to try drinking water or milk instead. In the beginning, it was hard to give up the sweet taste, but after a few weeks, I got used to it and even felt healthier. Now I drink water most of the time and only have sugary drinks on special occasions. This small change has made a big difference to my health.",
+          cn: "我以前几乎每天放学后都要喝一罐汽水，因为我觉得它喝起来既清爽又甜美。然而，老师有一次告诉我们全班，太多的糖分会损害我们的牙齿，还容易使我们发胖。起初我并不太相信她，但在阅读了更多相关资料后，我决定尝试改喝水或牛奶。刚开始放弃甜味很难，但几周之后，我就习惯了，甚至感觉更健康了。现在我大部分时间都喝水，只有在特殊场合才喝含糖饮料。这个小小的改变给我的健康带来了很大的不同。"
+        }
+          ]
+    },
     vocab: [
       { word: "waiter", pos: "n.", phonetic: "/ˈweɪtə/", meaning: "服务员", example: "Waiter: Hello! What would you like to order?", exampleCn: "你好！你想点什么？" },
       { word: "order", pos: "v.", phonetic: "/ˈɔːdə/", meaning: "点餐；订购", example: "Waiter: Hello! What would you like to order?", exampleCn: "你好！你想点什么？" },
@@ -1523,6 +1715,54 @@
     id: 5,
     title: "Unit 5 Here and Now",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "Right now, I am ___ in ___.", cn: "此刻，我正在___在___。" },
+        { en: "Many students are ___ in the classroom.", cn: "许多学生正在教室里___。" },
+        { en: "Meanwhile, some of my classmates are ___.", cn: "与此同时，我的一些同学正在___。" },
+        { en: "Outside the window, people are ___.", cn: "窗外，人们正在___。" },
+        { en: "I can hear ___ and smell ___.", cn: "我能听到___，闻到___。" },
+        { en: "This moment makes me feel ___.", cn: "这一刻让我感觉___。" },
+        { en: "Even though it is just an ordinary afternoon, ___.", cn: "尽管这只是一个普通的下午，___。" },
+        { en: "I want to remember this moment because ___.", cn: "我想记住这一刻，因为___。" }
+          ],
+          groupA: [
+        {
+          title: "A Busy Afternoon in My Classroom",
+          text: "Right now, I am sitting by the window in my classroom, enjoying the warm afternoon sunlight. Many students around me are reading quietly, while a few are discussing their maths homework in low voices. Meanwhile, some of my classmates are drawing pictures for the art competition that is coming up next week. Outside the window, people are walking across the playground, and a group of younger students are playing basketball happily. I can hear the soft sound of pages turning and smell the fresh flowers that our teacher placed on her desk this morning. This moment makes me feel calm and content, as if time has slowed down just a little. Even though it is just an ordinary afternoon, I find something beautiful in watching everyone quietly doing what they love. I want to remember this moment because it reminds me that happiness often hides in small, simple things that we usually overlook.",
+          cn: "此刻，我正坐在教室的窗边，享受着温暖的午后阳光。周围许多同学正安静地看书，还有几个同学正低声讨论数学作业。与此同时，我的一些同学正在为下周的美术比赛画画。窗外，人们正走过操场，一群低年级的学生正开心地打篮球。我能听到轻轻翻书的声音，闻到老师今天早上放在桌上的鲜花的香味。这一刻让我感到平静而满足，仿佛时间都慢了下来。尽管这只是一个普通的下午，我却在看着大家静静地做自己喜欢的事情中发现了一种美。我想记住这一刻，因为它提醒我，幸福往往藏在我们平时容易忽视的那些微小而简单的事物里。",
+          html: "<p>Right now, I am sitting by the window in my classroom, enjoying the warm afternoon sunlight. <mark data-n=\"1\">Many students around me are reading quietly, while a few are discussing their maths homework in low voices.</mark> Meanwhile, some of my classmates are drawing pictures for the art competition that is coming up next week. Outside the window, people are walking across the playground, and a group of younger students are playing basketball happily. I can hear the soft sound of pages turning and smell the fresh flowers that our teacher placed on her desk this morning. <mark data-n=\"2\">This moment makes me feel calm and content, as if time has slowed down just a little.</mark> <mark data-n=\"3\">Even though it is just an ordinary afternoon, I find something beautiful in watching everyone quietly doing what they love.</mark> I want to remember this moment because it reminds me that happiness often hides in small, simple things that we usually overlook.</p>",
+          notes: [
+            { n: 1, text: "while连接两个现在进行时分句，形成对比，描绘出同一时刻不同的画面。" },
+            { n: 2, text: "as if引导方式状语从句，表示想象或虚拟的情景，使描写更生动。" },
+            { n: 3, text: "even though引导让步状语从句，what引导宾语从句嵌套其中，结构层层递进。" }
+          ]
+        },
+        {
+          title: "Right Now in My Neighbourhood",
+          text: "At this very moment, something interesting is happening almost everywhere in my neighbourhood. An old man is practising tai chi slowly in the small garden, while his dog is lying quietly beside him in the morning sun. A few streets away, workers are building a new park where children will play in the future. In the market, sellers are calling out loudly to attract customers, and the smell of fresh bread is spreading through the air. What I enjoy most about watching this scene is realizing how many different lives are moving forward at the very same time, each with its own story. Although none of these people know each other well, they are all part of the same busy, living community. Taking a moment to notice what is happening right now, instead of always rushing to the next thing, has taught me to appreciate ordinary life a little more.",
+          cn: "就在此刻，我家附近几乎到处都在发生着有趣的事情。一位老爷爷正在小花园里慢慢地打太极拳，他的狗安静地躺在他身边享受着晨光。几条街以外，工人们正在建一个新公园，将来孩子们会在那里玩耍。在市场上，商贩们正大声吆喝来吸引顾客，新鲜面包的香味弥漫在空气中。观察这幅场景时我最喜欢的，是意识到有这么多不同的生活正在同一时刻向前推进，每一个都有自己的故事。尽管这些人彼此并不十分熟悉，他们却都是这个繁忙而充满生机的社区的一部分。花点时间留意此刻正在发生的事情，而不是总是匆匆赶往下一件事，这教会了我更懂得欣赏平凡的生活。",
+          html: "<p>At this very moment, something interesting is happening almost everywhere in my neighbourhood. An old man is practising tai chi slowly in the small garden, while his dog is lying quietly beside him in the morning sun. <mark data-n=\"1\">A few streets away, workers are building a new park where children will play in the future.</mark> In the market, sellers are calling out loudly to attract customers, and the smell of fresh bread is spreading through the air. <mark data-n=\"2\">What I enjoy most about watching this scene is realizing how many different lives are moving forward at the very same time, each with its own story.</mark> <mark data-n=\"3\">Although none of these people know each other well, they are all part of the same busy, living community.</mark> Taking a moment to notice what is happening right now, instead of always rushing to the next thing, has taught me to appreciate ordinary life a little more.</p>",
+          notes: [
+            { n: 1, text: "where引导定语从句修饰park，说明这个新公园未来的用途。" },
+            { n: 2, text: "what引导主语从句，how引导宾语从句嵌套其中，句式复杂而不混乱，体现较高写作水平。" },
+            { n: 3, text: "although引导让步状语从句，形成\"尽管……却……\"的转折，增强说理深度。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "What Is Happening in My House Now",
+          en: "Right now, my little sister is playing with her toys on the living room floor, laughing happily at her own games. My mother is cooking dinner in the kitchen, and I can already smell the delicious soup she is making. My father is sitting on the sofa, reading today's newspaper after a long day at work. Our cat is sleeping quietly on the windowsill, enjoying the last sunlight of the day. I am sitting at my desk, finishing my homework before dinner is ready. Although we are all doing different things, I can feel that our home is full of warmth and peace at this moment.",
+          cn: "此刻，我的小妹妹正在客厅地板上玩玩具，为自己的游戏开心地笑着。妈妈正在厨房做晚饭，我已经能闻到她做的美味汤的香味。爸爸辛苦工作了一天后，正坐在沙发上看今天的报纸。我家的猫正安静地躺在窗台上，享受着这一天最后的阳光。我正坐在书桌前，在晚饭准备好之前完成作业。尽管我们都在做着不同的事情，但我能感觉到此刻我们的家里充满了温暖与宁静。"
+        },
+        {
+          title: "A Moment at the Park",
+          en: "This afternoon, I am sitting on a bench in the park near my home, watching the world go by. Some children are flying kites in the open field, and their laughter fills the air. An old couple is walking their dog slowly along the path, enjoying the cool breeze. A group of teenagers is playing basketball on the court nearby, shouting with excitement whenever someone scores. I am simply enjoying this peaceful afternoon, doing nothing special but feeling completely relaxed. Sometimes, just sitting here and now, without worrying about yesterday or tomorrow, is the best way to rest.",
+          cn: "今天下午，我正坐在家附近公园的长椅上，看着周围的世界。几个孩子正在空地上放风筝，他们的笑声充满了空气。一对老夫妇正牵着狗沿小路慢慢散步，享受着凉爽的微风。附近球场上一群青少年正在打篮球，每次有人得分都兴奋地大喊。我只是单纯地享受这个宁静的下午，没有做什么特别的事，却感觉完全放松。有时候，不去担心昨天或明天，只是此时此刻地坐着，就是最好的休息方式。"
+        }
+          ]
+    },
     vocab: [
       { word: "happen", pos: "v.", phonetic: "/ˈhæpən/", meaning: "发生", example: "What is happening in different time zones around the world right now!", exampleCn: "此时此刻，世界上不同的时区正在发生什么！" },
       { word: "time zone", pos: "n.", phonetic: "/tɑem/", meaning: "时区", example: "What is happening in different time zones around the world right now!", exampleCn: "此时此刻，世界上不同的时区正在发生什么！" },
@@ -1896,6 +2136,54 @@
     id: 6,
     title: "Unit 6 Rain or Shine",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "No matter what the weather is like, I always ___.", cn: "无论天气如何，我总是___。" },
+        { en: "If it rains, we usually ___ instead.", cn: "如果下雨，我们通常会改为___。" },
+        { en: "On sunny days, I like to ___.", cn: "在晴天，我喜欢___。" },
+        { en: "The weather forecast says it will be ___ tomorrow.", cn: "天气预报说明天将会___。" },
+        { en: "We should bring ___ in case the weather changes.", cn: "我们应该带上___以防天气变化。" },
+        { en: "Even in bad weather, ___ can still be fun.", cn: "即使天气不好，___仍然可以很有趣。" },
+        { en: "I don't mind ___ weather as long as I am with my friends.", cn: "只要和朋友在一起，我不介意___的天气。" },
+        { en: "Rain or shine, I will always ___.", cn: "无论下雨还是晴天，我都会一直___。" }
+          ],
+          groupA: [
+        {
+          title: "Our Rain-or-Shine Picnic",
+          text: "No matter what the weather is like, my family always goes on a picnic every Saturday, because we believe that time together is more important than sunshine. Last weekend, the weather forecast said it would rain in the afternoon, so we brought an umbrella and a waterproof mat in case the weather changed suddenly. On sunny days, we usually sit under a big tree and enjoy sandwiches while watching clouds drift slowly across the sky. However, as soon as we finished lunch that day, dark clouds covered the sun and rain started to fall. Instead of rushing home, we moved under a small shelter and continued playing cards, laughing at how silly we looked trying to protect our food from the wind. Even in bad weather, a picnic can still be fun if everyone keeps a positive attitude. I don't mind rainy or windy weather as long as I am surrounded by the people I love. Rain or shine, I will always treasure these simple family moments.",
+          cn: "无论天气如何，我家每个周六都会去野餐，因为我们相信在一起的时光比阳光更重要。上周末，天气预报说下午会下雨，所以我们带了一把伞和一块防水垫，以防天气突然变化。在晴天，我们通常坐在一棵大树下，一边吃三明治一边看云朵慢慢飘过天空。然而，那天我们刚吃完午饭，乌云就遮住了太阳，开始下起雨来。我们没有急着回家，而是躲到一个小棚子下继续打牌，还笑着说我们为保护食物不被风吹走而手忙脚乱的样子有多滑稽。即使天气不好，只要大家都保持积极的态度，野餐仍然可以很有趣。只要和我爱的人在一起，我不介意刮风下雨的天气。无论下雨还是晴天，我都会一直珍惜这些简单的家庭时光。",
+          html: "<p>No matter what the weather is like, my family always goes on a picnic every Saturday, because we believe that time together is more important than sunshine. <mark data-n=\"1\">Last weekend, the weather forecast said it would rain in the afternoon, so we brought an umbrella and a waterproof mat in case the weather changed suddenly.</mark> On sunny days, we usually sit under a big tree and enjoy sandwiches while watching clouds drift slowly across the sky. <mark data-n=\"2\">However, as soon as we finished lunch that day, dark clouds covered the sun and rain started to fall.</mark> Instead of rushing home, we moved under a small shelter and continued playing cards, laughing at how silly we looked trying to protect our food from the wind. <mark data-n=\"3\">Even in bad weather, a picnic can still be fun if everyone keeps a positive attitude.</mark> I don't mind rainy or windy weather as long as I am surrounded by the people I love. Rain or shine, I will always treasure these simple family moments.</p>",
+          notes: [
+            { n: 1, text: "in case引导目的状语从句，表示\"以防……\"，体现做事前周密的考虑。" },
+            { n: 2, text: "as soon as引导时间状语从句，表示\"一……就……\"，使情节转折更加紧凑自然。" },
+            { n: 3, text: "even+介词短语表让步，if引导条件状语从句，两者结合使说理更有逻辑性。" }
+          ]
+        },
+        {
+          title: "A Lesson from a Rainy Sports Day",
+          text: "Our school sports day was supposed to be held on a sunny Friday morning, but to everyone's disappointment, it started raining heavily just before the opening ceremony. At first, many students complained, worrying that all their training would be wasted if the event got cancelled. Fortunately, our teachers decided that, rather than giving up, we should simply move some events indoors and continue others once the rain became lighter. Although the track was slippery and our shoes got wet, nobody wanted to stop running, because we had all been waiting for this day for weeks. What impressed me most was watching how everyone cheered just as loudly in the rain as they would have done under clear skies. By the end of the afternoon, when the rain finally stopped and a rainbow appeared above the field, we realized that the weather had actually made the day more memorable, not less. Since then, I have learned that a good attitude can turn even the worst weather into a great memory.",
+          cn: "我们学校的运动会本应在一个晴朗的周五上午举行，但令所有人失望的是，开幕式前不久就下起了大雨。起初，许多学生都在抱怨，担心如果活动被取消，自己之前的训练就都白费了。幸运的是，老师们决定与其放弃，不如把一些项目转移到室内，等雨小一些后再继续其他项目。尽管跑道很滑，我们的鞋子也湿透了，但没有人想停止比赛，因为我们都为这一天期待了好几个星期。给我印象最深的是，看到大家在雨中欢呼的声音和晴天时一样响亮。到了下午快结束的时候，雨终于停了，一道彩虹出现在赛场上空，我们意识到这样的天气反而让这一天更加难忘，而不是逊色了。从那以后，我明白了一个好的心态能把即使是最糟糕的天气也变成一段美好的回忆。",
+          html: "<p>Our school sports day was supposed to be held on a sunny Friday morning, but to everyone's disappointment, it started raining heavily just before the opening ceremony. At first, many students complained, worrying that all their training would be wasted if the event got cancelled. <mark data-n=\"1\">Fortunately, our teachers decided that, rather than giving up, we should simply move some events indoors and continue others once the rain became lighter.</mark> Although the track was slippery and our shoes got wet, nobody wanted to stop running, because we had all been waiting for this day for weeks. <mark data-n=\"2\">What impressed me most was watching how everyone cheered just as loudly in the rain as they would have done under clear skies.</mark> <mark data-n=\"3\">By the end of the afternoon, when the rain finally stopped and a rainbow appeared above the field, we realized that the weather had actually made the day more memorable, not less.</mark> Since then, I have learned that a good attitude can turn even the worst weather into a great memory.</p>",
+          notes: [
+            { n: 1, text: "rather than后接动名词短语作插入语，once引导时间状语从句，表达决策过程更细致。" },
+            { n: 2, text: "what引导主语从句，how引导宾语从句，并用as...as同级比较加虚拟语气，表达更细腻。" },
+            { n: 3, text: "when引导时间状语从句，that引导宾语从句，句末not less与more memorable形成对比强调。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "My Rainy Day Routine",
+          en: "Whenever it rains outside, I like to stay at home and do quiet activities instead of going out to play. I usually read a good book by the window, listening to the sound of raindrops falling on the glass. Sometimes I help my mother bake cookies, and the warm smell fills the whole kitchen. If my friends are free, we play board games together and often end up laughing loudly over silly mistakes. Although I enjoy sunny days for sports and outdoor trips, I also love the peaceful feeling that rainy days bring. To me, every kind of weather has something special to offer.",
+          cn: "每当外面下雨的时候，我都喜欢待在家里做一些安静的活动，而不是出去玩。我通常会坐在窗边读一本好书，听着雨滴落在玻璃上的声音。有时我会帮妈妈烤饼干，温暖的香味弥漫整个厨房。如果朋友们有空，我们会一起玩桌游，常常因为一些愚蠢的失误而放声大笑。虽然我喜欢晴天去运动和户外旅行，但我也喜欢雨天带来的那种宁静的感觉。对我来说，每一种天气都有它独特的美好之处。"
+        },
+        {
+          title: "Camping Rain or Shine",
+          en: "Last summer, my family planned a camping trip, but the weather forecast warned of possible rain during the whole weekend. Instead of cancelling our plan, we decided to bring extra raincoats and a stronger tent, just in case. On the first day, the sun was shining brightly, so we went hiking and swimming in the nearby river. On the second day, it rained as predicted, but we simply sat inside our tent, telling stories and playing cards by candlelight. Surprisingly, the rainy evening became one of our favourite parts of the whole trip. This experience taught me that a good plan can make any weather enjoyable.",
+          cn: "去年夏天，我家计划了一次露营旅行，但天气预报警告说整个周末都可能下雨。我们没有取消计划，而是决定多带几件雨衣和一顶更结实的帐篷，以防万一。第一天，阳光明媚，我们去附近的河边徒步和游泳。第二天，雨果然如预报所说下了起来，但我们只是坐在帐篷里，借着烛光讲故事、打牌。令人惊讶的是，那个下雨的夜晚竟成了整个旅程中我们最喜欢的部分之一。这次经历教会了我，一个好的计划能让任何天气都变得令人愉快。"
+        }
+          ]
+    },
     vocab: [
       { word: "mount", pos: "n.", phonetic: "/maʊnt/", meaning: "山（常用于地名）", example: "We're here at Mount Huangshan!", exampleCn: "我们到黄山啦！" },
       { word: "cloud", pos: "n.", phonetic: "/klaʊd/", meaning: "云", example: "The clouds look amazing.", exampleCn: "云朵看起来令人惊叹。" },
@@ -2208,6 +2496,54 @@
     id: 7,
     title: "Unit 7 A Day to Remember",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "Last ___, something unforgettable happened to me.", cn: "上个___，我身上发生了一件难忘的事。" },
+        { en: "In the morning, I ___.", cn: "早上，我___。" },
+        { en: "Suddenly, ___ happened, which surprised everyone.", cn: "突然，发生了___，这让所有人都很惊讶。" },
+        { en: "At that moment, I felt extremely ___.", cn: "那一刻，我感到极其___。" },
+        { en: "After that, we decided to ___.", cn: "在那之后，我们决定___。" },
+        { en: "It was the first time that I had ever ___.", cn: "这是我第一次___。" },
+        { en: "Although it was ___, I still enjoyed every minute of it.", cn: "尽管那天___，我仍然享受了每一分钟。" },
+        { en: "I will never forget this special day because ___.", cn: "我永远不会忘记这个特别的日子，因为___。" }
+          ],
+          groupA: [
+        {
+          title: "The Day I Won the Speech Contest",
+          text: "Last Friday, something unforgettable happened to me that I will remember for a long time. In the morning, I was so nervous about the school speech contest that I could barely eat my breakfast. When it was finally my turn to speak, my hands were shaking, but I took a deep breath and reminded myself how much I had practised. Suddenly, halfway through my speech, I forgot the next line completely, which surprised everyone in the hall, including myself. Instead of panicking, I paused, smiled and continued speaking in my own words, which actually made my speech sound more natural. At that moment, I felt extremely nervous yet strangely confident at the same time. After I finished, the audience clapped loudly, and I later learned that I had won first prize. It was the first time that I had ever won a contest in front of so many people. Although the experience was stressful, I still enjoyed every minute of it, because it taught me that mistakes do not always ruin success.",
+          cn: "上周五，我身上发生了一件我会记很久的难忘的事。早上，我因为紧张学校的演讲比赛，几乎吃不下早餐。终于轮到我上台演讲时，我的手在发抖，但我深吸一口气，提醒自己已经练习了很久。突然，在演讲进行到一半时，我完全忘了下一句，这让全场所有人，包括我自己，都大吃一惊。我没有惊慌失措，而是停顿了一下，微笑着用自己的话继续讲下去，这反而让我的演讲听起来更自然。那一刻，我感到极度紧张，却又出奇地自信。讲完之后，观众热烈鼓掌，后来我才知道自己获得了第一名。这是我第一次在这么多人面前赢得比赛。尽管这次经历充满压力，我仍然享受了其中的每一分钟，因为它让我明白了失误并不总是会毁掉成功。",
+          html: "<p>Last Friday, something unforgettable happened to me that I will remember for a long time. In the morning, I was so nervous about the school speech contest that I could barely eat my breakfast. When it was finally my turn to speak, my hands were shaking, but I took a deep breath and reminded myself how much I had practised. <mark data-n=\"1\">Suddenly, halfway through my speech, I forgot the next line completely, which surprised everyone in the hall, including myself.</mark> <mark data-n=\"2\">Instead of panicking, I paused, smiled and continued speaking in my own words, which actually made my speech sound more natural.</mark> At that moment, I felt extremely nervous yet strangely confident at the same time. After I finished, the audience clapped loudly, and I later learned that I had won first prize. <mark data-n=\"3\">It was the first time that I had ever won a contest in front of so many people.</mark> Although the experience was stressful, I still enjoyed every minute of it, because it taught me that mistakes do not always ruin success.</p>",
+          notes: [
+            { n: 1, text: "which引导非限制性定语从句，补充说明前面整件事带来的结果，让叙述更连贯。" },
+            { n: 2, text: "instead of+动名词短语表选择，which再次引导非限制性定从，连用增强层次感。" },
+            { n: 3, text: "It was the first time that+过去完成时是强调\"第一次经历\"的固定句型，提升语言的地道性。" }
+          ]
+        },
+        {
+          title: "A Day I Will Always Remember",
+          text: "Among all the days in my life, there is one that stands out clearly in my memory: the day my grandmother came to live with us. Early that morning, my whole family cleaned the house together and prepared her favourite dishes, hoping to make her feel welcome. When her train finally arrived at noon, I ran to the station so fast that I almost tripped over my own feet. As soon as I saw her familiar smile, I could not stop myself from hugging her tightly. That evening, we all sat around the table, sharing old stories and laughing until it got dark outside. What made the day truly special was not the delicious food, but the warm feeling of the whole family being together again. Although it was just an ordinary Saturday for most people, for my family it became a day full of love and laughter. I will never forget this special day, because it reminded me how precious our time with family really is.",
+          cn: "在我生命中所有的日子里，有一天在我记忆中格外清晰：那就是奶奶搬来和我们一起住的那一天。那天早上，全家人一起打扫房子，准备她最喜欢的菜，希望能让她感到受欢迎。当她的火车终于在中午到达时，我跑向车站的速度快得差点被自己的脚绊倒。我一看到她熟悉的笑容，就情不自禁地紧紧抱住了她。那天晚上，我们全家围坐在桌边，分享着往事，笑到外面天都黑了。这一天真正特别之处，不是美味的食物，而是全家人再次团聚的那种温暖感觉。虽然对大多数人来说那只是一个普通的周六，但对我家来说，那一天却充满了爱与欢笑。我永远不会忘记这个特别的日子，因为它让我明白了和家人在一起的时光是多么珍贵。",
+          html: "<p>Among all the days in my life, there is one that stands out clearly in my memory: the day my grandmother came to live with us. Early that morning, my whole family cleaned the house together and prepared her favourite dishes, hoping to make her feel welcome. When her train finally arrived at noon, I ran to the station so fast that I almost tripped over my own feet. <mark data-n=\"1\">As soon as I saw her familiar smile, I could not stop myself from hugging her tightly.</mark> That evening, we all sat around the table, sharing old stories and laughing until it got dark outside. <mark data-n=\"2\">What made the day truly special was not the delicious food, but the warm feeling of the whole family being together again.</mark> <mark data-n=\"3\">Although it was just an ordinary Saturday for most people, for my family it became a day full of love and laughter.</mark> I will never forget this special day, because it reminded me how precious our time with family really is.</p>",
+          notes: [
+            { n: 1, text: "as soon as引导时间状语从句，表示\"一……就……\"，使动作衔接自然流畅。" },
+            { n: 2, text: "what引导主语从句，句末用not...but...强调对比，突出情感的重点。" },
+            { n: 3, text: "although引导让步状语从句，形成\"对别人平常，对我们特别\"的鲜明对比，增强感染力。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "The Day I Learned to Ride a Bike",
+          en: "Last summer, my father decided to teach me how to ride a bike in the park near our home. At first, I kept losing my balance and fell down several times, which made me want to give up. However, my father patiently held the back of my bike and encouraged me to keep trying. After almost an hour of practice, I suddenly realized that he had let go of the bike, and I was riding all by myself! I was so excited that I shouted with joy and almost forgot to use the brake. From that day on, I have loved riding my bike every weekend. I will always remember that afternoon as the day I learned a new skill and felt truly proud of myself.",
+          cn: "去年夏天，爸爸决定在我们家附近的公园教我骑自行车。一开始，我一直摇摇晃晃，摔倒了好几次，这让我想要放弃。然而，爸爸耐心地扶着我车子的后座，鼓励我继续尝试。练习了将近一个小时后，我突然意识到他早已松开了手，而我正独自骑着车！我兴奋极了，高兴地大喊起来，差点忘了刹车。从那天起，我每个周末都喜欢骑自行车。我会永远记得那个下午，那是我学会一项新技能、真正为自己感到骄傲的日子。"
+        },
+        {
+          title: "An Unforgettable School Trip",
+          en: "Two months ago, our class went on a school trip to a science museum, and it turned out to be a day I will never forget. We saw many amazing exhibits, including a huge model of the solar system and a real rocket engine. During the trip, I accidentally got separated from my group while looking at a dinosaur exhibit, and for a few minutes I felt quite worried. Luckily, my teacher found me near the entrance and we were soon reunited with the rest of the class. Although that moment was a little frightening, the rest of the day was full of fun and new discoveries. This trip taught me to always stay close to my group, and it remains one of the most exciting days of my school life.",
+          cn: "两个月前，我们班去了一所科学博物馆进行校外活动，结果那成了我永远不会忘记的一天。我们看到了许多令人惊叹的展品，包括一个巨大的太阳系模型和一台真正的火箭发动机。旅行中，我在看恐龙展品时不小心和队伍走散了，有几分钟我感到非常担心。幸运的是，老师在入口附近找到了我，我们很快就和班里其他同学重新会合了。虽然那一刻有点吓人，但那天剩下的时间里充满了乐趣和新的发现。这次旅行教会了我要一直跟紧队伍，它仍然是我学校生活中最令人兴奋的日子之一。"
+        }
+          ]
+    },
     vocab: [
       { word: "diary", pos: "n.", phonetic: "/ˈdaɪəɹi/", meaning: "日记", example: "", exampleCn: "" },
       { word: "trip", pos: "n.", phonetic: "/tɹɪp/", meaning: "旅行；旅行活动", example: "Today we went on a school trip to a farm!", exampleCn: "今天我们参加了学校组织的农场之旅！" },
@@ -2480,6 +2816,54 @@
     id: 8,
     title: "Unit 8 Once upon a Time",
     status: "ready",
+    writing: {
+          patterns: [
+        { en: "Once upon a time, there lived a ___ who ___.", cn: "从前，有一个___，他/她___。" },
+        { en: "Every day, the ___ would ___.", cn: "每天，这个___都会___。" },
+        { en: "One day, something surprising happened: ___.", cn: "有一天，发生了一件令人惊讶的事：___。" },
+        { en: "The ___ decided to ___ in order to ___.", cn: "这个___决定___以便___。" },
+        { en: "After a long journey, ___ finally ___.", cn: "经过长途旅行，___终于___。" },
+        { en: "In the end, ___ learned that ___.", cn: "最后，___明白了___。" },
+        { en: "From then on, ___ always ___.", cn: "从那以后，___总是___。" },
+        { en: "And they all lived happily ever after.", cn: "从此他们过上了幸福的生活。" }
+          ],
+          groupA: [
+        {
+          title: "The Clever Rabbit and the Lazy Fox",
+          text: "Once upon a time, there lived a clever little rabbit who loved to help other animals in the forest. Every day, the rabbit would walk through the woods, sharing fresh vegetables with anyone who was hungry. One day, something surprising happened: a lazy fox, who had never worked hard in his life, tried to trick the rabbit into giving him all his food for free. The rabbit, who had noticed the fox's tricky smile, decided to teach him a lesson instead of simply refusing him. She told the fox that if he helped her plant vegetables for a week, he could share the harvest with everyone in the forest. Reluctantly, the fox agreed, and after a long week of hard work, he finally understood how tiring but rewarding honest labour could be. In the end, the fox learned that laziness brings nothing but hunger, while kindness and effort bring true happiness. From then on, the fox always worked together with the other animals instead of trying to cheat them. And they all lived happily ever after in the peaceful forest.",
+          cn: "从前，有一只聪明的小兔子，它喜欢帮助森林里的其他动物。每天，这只兔子都会走过树林，把新鲜的蔬菜分给任何饥饿的动物。有一天，发生了一件令人惊讶的事：一只从未努力工作过的懒狐狸，想骗这只兔子白白把所有食物都给它。兔子注意到了狐狸狡猾的笑容，决定给它一个教训，而不是直接拒绝它。她告诉狐狸，如果它能帮她种一个星期的菜，就可以和森林里的大家分享收获。狐狸不情愿地答应了，经过辛苦工作的一周后，它终于明白了诚实劳动虽然辛苦却很有价值。最后，狐狸明白了懒惰只会带来饥饿，而善良和努力才能带来真正的幸福。从那以后，狐狸总是和其他动物一起合作，而不再想着欺骗它们。从此他们都在这片宁静的森林里过上了幸福的生活。",
+          html: "<p>Once upon a time, there lived a clever little rabbit who loved to help other animals in the forest. Every day, the rabbit would walk through the woods, sharing fresh vegetables with anyone who was hungry. <mark data-n=\"1\">One day, something surprising happened: a lazy fox, who had never worked hard in his life, tried to trick the rabbit into giving him all his food for free.</mark> <mark data-n=\"2\">The rabbit, who had noticed the fox's tricky smile, decided to teach him a lesson instead of simply refusing him.</mark> She told the fox that if he helped her plant vegetables for a week, he could share the harvest with everyone in the forest. Reluctantly, the fox agreed, and after a long week of hard work, he finally understood how tiring but rewarding honest labour could be. <mark data-n=\"3\">In the end, the fox learned that laziness brings nothing but hunger, while kindness and effort bring true happiness.</mark> From then on, the fox always worked together with the other animals instead of trying to cheat them. And they all lived happily ever after in the peaceful forest.</p>",
+          notes: [
+            { n: 1, text: "who引导非限制性定语从句修饰fox，trick sb. into doing sth.是固定搭配，表示\"骗某人做某事\"。" },
+            { n: 2, text: "who引导非限制性定语从句，instead of+动名词短语表选择对比，使句子更紧凑。" },
+            { n: 3, text: "that引导宾语从句，while引导对比状语从句，形成鲜明对照，深化故事寓意。" }
+          ]
+        },
+        {
+          title: "The Boy Who Loved the Stars",
+          text: "Once upon a time, there lived a poor boy who loved nothing more than watching the stars every night from his small window. Every night, the boy would lie on his bed, dreaming about one day travelling far beyond his tiny village. One day, an old traveller, who happened to be passing through the village, noticed the boy staring at the sky and asked him why he looked so curious. The boy explained his dream, and the traveller, instead of laughing at him, gave him an old map that supposedly led to a hidden observatory in the mountains. After a long and difficult journey full of storms and lost paths, the boy finally reached the top of the mountain and saw the stars more clearly than he had ever imagined. In the end, the boy learned that dreams are worth chasing, no matter how impossible they may seem at first. From then on, he always encouraged other children in his village to look up at the sky and believe in their own dreams, and they all lived happily, inspired by his courage, ever after.",
+          cn: "从前，有一个贫穷的男孩，他最喜欢的事莫过于每晚从自己的小窗口仰望星空。每天晚上，这个男孩都会躺在床上，梦想着有一天能去到自己小村庄以外遥远的地方。有一天，一位恰好路过村庄的老旅行者注意到男孩正盯着天空，便问他为什么看起来这么好奇。男孩说出了自己的梦想，这位旅行者没有嘲笑他，反而给了他一张据说能通往山中一座隐秘天文台的旧地图。经过一段充满风暴和迷路的艰难长途旅行，男孩终于到达了山顶，看到了比他想象中还要清晰的星空。最后，男孩明白了梦想是值得去追逐的，无论它一开始看起来多么不可能实现。从那以后，他总是鼓励村里的其他孩子仰望星空，相信自己的梦想，大家都因为他的勇气而受到鼓舞，从此过上了幸福的生活。",
+          html: "<p>Once upon a time, there lived a poor boy who loved nothing more than watching the stars every night from his small window. Every night, the boy would lie on his bed, dreaming about one day travelling far beyond his tiny village. <mark data-n=\"1\">One day, an old traveller, who happened to be passing through the village, noticed the boy staring at the sky and asked him why he looked so curious.</mark> <mark data-n=\"2\">The boy explained his dream, and the traveller, instead of laughing at him, gave him an old map that supposedly led to a hidden observatory in the mountains.</mark> After a long and difficult journey full of storms and lost paths, the boy finally reached the top of the mountain and saw the stars more clearly than he had ever imagined. <mark data-n=\"3\">In the end, the boy learned that dreams are worth chasing, no matter how impossible they may seem at first.</mark> From then on, he always encouraged other children in his village to look up at the sky and believe in their own dreams, and they all lived happily, inspired by his courage, ever after.</p>",
+          notes: [
+            { n: 1, text: "who引导非限制性定语从句修饰traveller，why引导宾语从句嵌套其中，句式丰富。" },
+            { n: 2, text: "instead of+动名词短语作插入语，that引导定语从句修饰map，使叙述更细致生动。" },
+            { n: 3, text: "that引导宾语从句，no matter how引导让步状语从句，强调追梦精神的道理。" }
+          ]
+        }
+          ],
+          groupB: [
+        {
+          title: "The Ant and the Grasshopper",
+          en: "Once upon a time, there lived an ant who worked hard all summer, collecting food for the cold winter ahead. Nearby lived a grasshopper who spent every day singing and playing instead of preparing for winter. The ant often warned the grasshopper that winter would come eventually, but the grasshopper only laughed and continued enjoying the sunshine. When winter finally arrived, the grasshopper had no food left and nearly froze from hunger and cold. Feeling sorry for him, the kind ant shared some of her food with the grasshopper and taught him how to plan ahead for the future. From then on, the grasshopper always worked hard during the warm months, remembering the lesson the ant had taught him.",
+          cn: "从前，有一只蚂蚁整个夏天都在努力工作，为即将到来的寒冬储存食物。附近住着一只蚱蜢，它每天都在唱歌玩耍，而不是为冬天做准备。蚂蚁经常提醒蚱蜢冬天终将到来，但蚱蜢只是笑笑，继续享受着阳光。当冬天终于来临时，蚱蜢已经没有食物了，差点因为饥饿和寒冷而冻僵。善良的蚂蚁心生怜悯，把自己的一些食物分给了蚱蜢，并教会它如何为未来提前做好计划。从那以后，蚱蜢总是在温暖的月份里努力工作，牢记着蚂蚁教给它的教训。"
+        },
+        {
+          title: "The Little Girl and the Magic Seed",
+          en: "Once upon a time, a little girl found a strange seed lying beside a quiet river near her village. Curious about the seed, she decided to plant it in her small garden and water it every single day. After a few weeks, the seed grew into a magical tree that could grant one small wish to anyone who was truly kind-hearted. Many greedy people from nearby villages tried to steal the tree, but the magic always disappeared whenever someone selfish touched it. Only the little girl, who had cared for it patiently without expecting anything in return, was able to make her wish come true. In the end, she wished for enough food for every hungry family in her village, and her wish was granted at last.",
+          cn: "从前，一个小女孩在村子附近一条安静的小河边发现了一颗奇怪的种子。她对这颗种子感到好奇，便决定把它种在自己的小花园里，每天都浇水。几周后，这颗种子长成了一棵神奇的树，它能为任何真正善良的人实现一个小小的愿望。附近村庄里许多贪婪的人都试图偷走这棵树，但每当有自私的人碰它时，魔法就会消失。只有这个耐心照顾它、不求回报的小女孩，才能让自己的愿望成真。最后，她许愿让村里每一个饥饿的家庭都能获得足够的食物，她的愿望终于实现了。"
+        }
+          ]
+    },
     vocab: [
       { word: "emperor", pos: "n.", phonetic: "/ˈempɘɹɘ/", meaning: "皇帝", example: "Here's The Emperor's New Clothes by Hans Christian Andersen.", exampleCn: "这是汉斯·克里斯蒂安·安徒生的《皇帝的新装》。" },
       { word: "clothes", pos: "n.", phonetic: "/kləʊ(ð)z/", meaning: "衣服", example: "Here's The Emperor's New Clothes by Hans Christian Andersen.", exampleCn: "这是汉斯·克里斯蒂安·安徒生的《皇帝的新装》。" },
