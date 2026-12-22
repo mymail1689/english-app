@@ -327,6 +327,16 @@ window.__registerAudio('g7a', {
 "And find flowers red and pink.": "s/27a7d499c5cd.mp3",
 "We will sit in the sun,": "s/d553349049fc.mp3",
 "Tell jokes and have fun.": "s/400ead61aef2.mp3",
+"Hello! My name is ___, and I'm ___ years old.": "s/e1940150f5b2.mp3",
+"I'm from ___, but now I live in ___ with my family.": "s/866756f79159.mp3",
+"There are ___ people in my family: ___.": "s/2570787a26cd.mp3",
+"My favourite subject is ___, because it's ___.": "s/8fd3e0896cfb.mp3",
+"I like ___ very much, and I'm good at it.": "s/c215ff5fe1ba.mp3",
+"After school, I often ___ with my friends.": "s/bc763dacabad.mp3",
+"I hope we can be good friends and share our stories.": "s/0b8cf906edf1.mp3",
+"Please write back soon and tell me about yourself!": "s/8d53741fdd1f.mp3",
+"Hello! My name is Zhang Wei. I'm twelve years old, and I'm from Guangzhou. There are four people in my family: my father, my mother, my brother and me. My favourite subject is maths, because it's interesting. I like playing basketball with my friends after school. I also have a pet dog. His name is Lucky. I hope we can be good friends. Please write back soon!": "s/f1400cec658a.mp3",
+"Hi! I'm Chen Jie. I'm thirteen years old, and I live in Beijing with my parents. My favourite subject is English, and my favourite sport is tennis. After school, I often read storybooks or listen to music. My best friend is Wang Fang. We are in the same class, and we always help each other. I hope you can tell me about your school and your friends too. I'm looking forward to your reply!": "s/c0eb4c8de997.mp3",
 "Chen Jie: Hello, Mr Smith!": "s/114270ad94fc.mp3",
 "Mr Smith: Hello, Chen Jie. How are you?": "s/3e2526e08c67.mp3",
 "Chen Jie: I'm good, thank you.": "s/2124d21f2407.mp3",
@@ -715,5 +725,7 @@ window.__registerAudio('g7a', {
 "You're such a beautiful and kind woman.": "s/02cca565ad6d.mp3",
 "I want to be just like you when I grow up.": "s/3e59409069b2.mp3",
 "Your loving daughter,": "s/14a8fb84d766.mp3",
-"Amy": "s/61bf74cd0115.mp3"
+"Amy": "s/61bf74cd0115.mp3",
+"Dear friend, Hello! My name is Li Hua, and I'm twelve years old. I'm from Beijing, and I live there with my parents and my little sister. Not only do I love Chinese food, but I also enjoy learning about different cultures. My favourite subject is English, because it helps me make friends all over the world. In my free time, I like playing the guitar and reading storybooks. Whenever I have free time, I try to practise a new song on my guitar. I'm a little shy at first, but I become talkative once I know someone well. I would love to know more about your country and your school life. If you write back to me, I will tell you more interesting stories about my city. I hope we can be great friends and learn from each other. Looking forward to your reply! Yours, Li Hua": "s/f9613f2d1287.mp3",
+"Dear pen friend, Hi there! I'm Wang Fang, and I'm thirteen years old. I live in Shanghai with my family of four. Although my city is big and busy, my home is always warm and quiet. I'm good at singing, and my favourite sport is swimming. What I enjoy most is listening to music after a long school day. I also play in my school band, and I'm learning the guitar now. My classmates say I'm friendly and helpful, so don't be shy to ask me anything! The more we share about our lives, the closer we will become. I really hope to hear from you soon and learn about your hobbies too. Best wishes, Wang Fang": "s/e7fef0cf1738.mp3"
 });
