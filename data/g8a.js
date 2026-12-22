@@ -4,6 +4,54 @@
     id: 1,
     title: "Unit 1 Happy Holiday",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "During the holiday, I went to ___ with my family.", cn: "假期里，我和家人去了___。" },
+        { en: "We stayed there for ___ days and had a great time.", cn: "我们在那里待了___天，玩得很开心。" },
+        { en: "The most exciting part was ___.", cn: "最令人兴奋的部分是___。" },
+        { en: "I was surprised to see ___ there.", cn: "我惊讶地在那里看到了___。" },
+        { en: "We also tasted ___, which was delicious.", cn: "我们还尝了___，非常好吃。" },
+        { en: "On the last day, we ___ before going home.", cn: "最后一天，我们在回家前___。" },
+        { en: "Although I was tired, I felt ___.", cn: "虽然我很累，但我感觉___。" },
+        { en: "I will never forget this wonderful holiday.", cn: "我永远不会忘记这个美好的假期。" }
+      ],
+      groupA: [
+        {
+          title: "A Trip to Yunnan",
+          text: "Last summer, my family and I went to Yunnan for our holiday. We stayed there for seven days and had a great time. On the first day, we visited a beautiful old town with narrow streets and colorful houses. The most exciting part was climbing a small mountain to watch the sunset. I was surprised to see so many different flowers growing along the path. We also tasted some local snacks, which was delicious, especially the rice noodles. In the evening, we sat outside and talked about our day while the stars came out one by one. On the last day, we bought some small gifts for our friends before going home. Although I was tired after the long trip, I felt very happy and relaxed. I will never forget this wonderful holiday, and I hope to visit Yunnan again someday.",
+          cn: "去年夏天，我和家人去云南度假。我们在那里待了七天，玩得很开心。第一天，我们参观了一个有着狭窄街道和彩色房屋的美丽古镇。最令人兴奋的部分是爬上一座小山去看日落。我惊讶地看到小路两旁长着这么多不同的花。我们还尝了一些当地小吃，非常好吃，尤其是米线。晚上，我们坐在外面，一边聊着这一天的经历，一边看星星一颗颗出现。最后一天，我们在回家前给朋友们买了一些小礼物。虽然经过长途旅行我很累，但我感觉非常开心和放松。我永远不会忘记这个美好的假期，并希望有一天能再去云南。",
+          html: "<p>Last summer, my family and I went to Yunnan for our holiday. We stayed there for seven days and had a great time. On the first day, we visited a beautiful old town with narrow streets and colorful houses. <mark data-n=\"1\">The most exciting part was climbing a small mountain to watch the sunset.</mark> I was surprised to see so many different flowers growing along the path. <mark data-n=\"2\">We also tasted some local snacks, which was delicious, especially the rice noodles.</mark> In the evening, we sat outside and talked about our day while the stars came out one by one. On the last day, we bought some small gifts for our friends before going home. <mark data-n=\"3\">Although I was tired after the long trip, I felt very happy and relaxed.</mark> I will never forget this wonderful holiday, and I hope to visit Yunnan again someday.</p>",
+          notes: [
+        { n: 1, text: "用“The most exciting part was...”主语+表语结构，把动名词短语作表语，描述最精彩的瞬间，比直接说“I liked...”更正式。" },
+        { n: 2, text: "用which引导非限制性定语从句补充说明，让句子信息更丰富、更连贯。" },
+        { n: 3, text: "用although引导让步状语从句，形成“虽然……但是……”的转折，使情感表达更有层次。" }
+          ]
+        },
+        {
+          title: "My Summer Holiday in the Countryside",
+          text: "This summer, I spent two weeks at my grandparents' house in the countryside. Not only did I help them pick vegetables, but I also learned how to feed the chickens. As soon as I woke up every morning, I could hear birds singing outside my window. The most exciting part was going fishing with my grandfather by the river. We caught three fish and cooked them for dinner that night. What's more, I tried making mooncakes with my grandmother, although they didn't look very nice at first. In the evening, we often sat in the yard and watched the stars together. I was surprised to see how different life is in the countryside from the city. On the last day, I felt sad to leave, but I promised to visit again next year. This holiday taught me to appreciate simple and quiet life.",
+          cn: "今年夏天，我在乡下的祖父母家住了两周。我不仅帮他们摘蔬菜，还学会了怎么喂鸡。每天早上我一醒来，就能听到窗外小鸟歌唱。最令人兴奋的部分是和爷爷去河边钓鱼。我们钓到了三条鱼，当晚就煮来吃了。此外，我还和奶奶一起尝试做月饼，虽然一开始做得不太好看。晚上，我们常常坐在院子里一起看星星。我惊讶地发现乡下的生活和城市生活多么不同。最后一天，我很舍不得离开，但我答应明年再去。这个假期教会了我珍惜简单而安静的生活。",
+          html: "<p>This summer, I spent two weeks at my grandparents' house in the countryside. <mark data-n=\"1\">Not only did I help them pick vegetables, but I also learned how to feed the chickens.</mark> <mark data-n=\"2\">As soon as I woke up every morning, I could hear birds singing outside my window.</mark> The most exciting part was going fishing with my grandfather by the river. We caught three fish and cooked them for dinner that night. <mark data-n=\"3\">What's more, I tried making mooncakes with my grandmother, although they didn't look very nice at first.</mark> In the evening, we often sat in the yard and watched the stars together. I was surprised to see how different life is in the countryside from the city. On the last day, I felt sad to leave, but I promised to visit again next year. This holiday taught me to appreciate simple and quiet life.</p>",
+          notes: [
+        { n: 1, text: "用“not only...but also...”句型，并且not only放句首时主谓部分倒装（did I help），是典型的加分句式。" },
+        { n: 2, text: "用as soon as引导时间状语从句，表示“一……就……”，让动作衔接更紧密。" },
+        { n: 3, text: "用what's more承接上文进行补充说明，并嵌套although让步状语从句，句子更有层次。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My National Day Holiday",
+          en: "During the National Day holiday, I went to Xi'an with my parents. We stayed there for five days. We visited the Terracotta Warriors, and I was amazed by how huge and real they looked. We also walked on the old city wall and rode bikes there, which was great fun. In the evening, we ate some local noodles, and they tasted really good. On the third day, it rained, so we visited a museum instead and learned a lot about history. I bought a small gift for my best friend before coming home. Although the trip was short, I had a fantastic time and took many photos. I will remember this holiday for a long time.",
+          cn: "国庆假期，我和父母去了西安。我们在那里待了五天。我们参观了兵马俑，它们的巨大和逼真让我感到惊叹。我们还在古城墙上骑了自行车，非常好玩。晚上，我们吃了当地的面条，味道真的很棒。第三天下雨了，我们便改去参观了一个博物馆，学到了很多历史知识。我在回家前给我最好的朋友买了一个小礼物。虽然这次旅行很短，但我玩得非常开心，拍了很多照片。我会记住这个假期很长时间。"
+        },
+        {
+          title: "A Rainy but Happy Holiday",
+          en: "Last winter holiday, it rained almost every day, so my family decided to stay at home. At first, I felt a little bored, but then we found many fun things to do together. My father taught me how to cook fried rice, and it turned out quite tasty. My mother and I made a photo album of our old family pictures. In the afternoon, we played chess and watched a funny movie. Although we couldn't go outside much, I felt closer to my family than before. On the last day, the sun finally came out, so we took a short walk in the park. This simple holiday showed me that happiness doesn't always need a big trip.",
+          cn: "去年寒假几乎天天下雨，所以我们一家决定待在家里。一开始我觉得有点无聊，但后来我们一起找到了很多有趣的事情做。爸爸教我做炒饭，味道还挺不错。妈妈和我把家里的老照片做成了一本相册。下午，我们下棋并看了一部有趣的电影。虽然我们不能经常出门，但我感觉和家人比以前更亲近了。最后一天，太阳终于出来了，我们便去公园散了一小会儿步。这个简单的假期让我明白，幸福不一定需要一次盛大的旅行。"
+        }
+      ]
+    },
     vocab: [
       { word: "holiday", pos: "n.", phonetic: "/ˈhɑːlədeɪ/", meaning: "假期", example: "Adam: How was your holiday?", exampleCn: "你的假期怎么样？" },
       { word: "fantastic", pos: "adj.", phonetic: "/fænˈtæstɪk/", meaning: "极好的；了不起的", example: "Peter: It was fantastic.", exampleCn: "棒极了。" },
@@ -344,6 +392,54 @@
     id: 2,
     title: "Unit 2 Home Sweet Home",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "I live in a ___ with my family.", cn: "我和家人住在一个___。" },
+        { en: "My favourite room in the house is ___, because ___.", cn: "我家里我最喜欢的房间是___，因为___。" },
+        { en: "There is a ___ next to my bedroom.", cn: "我卧室旁边有一个___。" },
+        { en: "In my ideal home, I would like to have ___.", cn: "在我理想的家里，我想拥有___。" },
+        { en: "The best thing about my home is ___.", cn: "我家最好的地方是___。" },
+        { en: "If I could change one thing, I would ___.", cn: "如果我能改变一件事，我会___。" },
+        { en: "No matter where I go, my home always makes me feel ___.", cn: "无论我去哪里，我的家总让我感到___。" },
+        { en: "Home is not just a house, but a place full of ___.", cn: "家不仅仅是一栋房子，而是一个充满___的地方。" }
+      ],
+      groupA: [
+        {
+          title: "My Home in the City",
+          text: "I live in a small flat on the tenth floor with my parents and my little brother. Although our flat is not very big, it is cosy and full of love. My favourite room is the living room, because it has a large window that lets in plenty of sunlight. There is a small balcony next to the living room, where my mother grows flowers and vegetables. The best thing about my home is that my family always gathers there to have dinner and chat about our day. Whenever I come back from school, the smell of my mother's cooking makes me feel relaxed immediately. If I could change one thing, I would add a bigger bookshelf for my growing collection of books. No matter where I go, my home always makes me feel safe and warm. To me, home is not just a house, but a place full of laughter and care.",
+          cn: "我和父母以及弟弟住在十楼的一套小公寓里。虽然我们的公寓不大，但很温馨，充满了爱。我最喜欢的房间是客厅，因为它有一扇能照进充足阳光的大窗户。客厅旁边有一个小阳台，妈妈在那里种花种菜。我家最好的地方是，一家人总会在那里一起吃晚饭，聊聊这一天的事情。每当我放学回家，妈妈做饭的香味总能让我立刻放松下来。如果我能改变一件事，我会为我不断增加的藏书添置一个更大的书架。无论我去哪里，家总能让我感到安全和温暖。对我来说，家不仅仅是一栋房子，而是一个充满欢笑和关爱的地方。",
+          html: "<p>I live in a small flat on the tenth floor with my parents and my little brother. <mark data-n=\"1\">Although our flat is not very big, it is cosy and full of love.</mark> My favourite room is the living room, because it has a large window that lets in plenty of sunlight. There is a small balcony next to the living room, where my mother grows flowers and vegetables. The best thing about my home is that my family always gathers there to have dinner and chat about our day. <mark data-n=\"2\">Whenever I come back from school, the smell of my mother's cooking makes me feel relaxed immediately.</mark> If I could change one thing, I would add a bigger bookshelf for my growing collection of books. No matter where I go, my home always makes me feel safe and warm. <mark data-n=\"3\">To me, home is not just a house, but a place full of laughter and care.</mark></p>",
+          notes: [
+        { n: 1, text: "用although引导让步状语从句，先让步后转折，让描述更客观、更有说服力。" },
+        { n: 2, text: "用whenever引导时间状语从句，并用“make sb feel...”结构，表达“每当……就……”的生活细节。" },
+        { n: 3, text: "用“not just...but...”句型升华主题，把“家”从物理空间提升到情感层面，是很好的结尾句式。" }
+          ]
+        },
+        {
+          title: "My Dream Home in the Future",
+          text: "In the future, I hope to have a house near the sea with a garden full of flowers. There will be a big window in my bedroom, so that I can watch the sunrise every morning. My favourite room will be the study, because I plan to fill it with books and plants. There will also be a swimming pool behind the house, where my friends and I can swim in summer. The more comfortable the house is, the happier my family will feel living there. If I could design it myself, I would choose warm colours like yellow and orange for the walls. No matter how busy life becomes, I believe such a home will always bring peace to my heart. For me, a dream home is not about being luxurious, but about being warm and welcoming.",
+          cn: "未来，我希望能有一栋靠近大海、花园里开满鲜花的房子。我的卧室会有一扇大窗户，这样我每天早上都能看到日出。我最喜欢的房间会是书房，因为我打算在那里摆满书籍和植物。房子后面还会有一个游泳池，夏天我和朋友们可以在那里游泳。房子越舒适，家人住在那里就会越开心。如果能让我自己设计，我会选择黄色和橙色这样温暖的颜色来装饰墙壁。无论生活变得多忙碌，我相信这样一个家总能给我内心带来平静。对我来说，梦想中的家不在于奢华，而在于温暖和令人感到欢迎。",
+          html: "<p>In the future, I hope to have a house near the sea with a garden full of flowers. <mark data-n=\"1\">There will be a big window in my bedroom, so that I can watch the sunrise every morning.</mark> My favourite room will be the study, because I plan to fill it with books and plants. There will also be a swimming pool behind the house, where my friends and I can swim in summer. <mark data-n=\"2\">The more comfortable the house is, the happier my family will feel living there.</mark> If I could design it myself, I would choose warm colours like yellow and orange for the walls. No matter how busy life becomes, I believe such a home will always bring peace to my heart. <mark data-n=\"3\">For me, a dream home is not about being luxurious, but about being warm and welcoming.</mark></p>",
+          notes: [
+        { n: 1, text: "用so that引导目的状语从句，说明设计背后的用意，使句子逻辑更清晰。" },
+        { n: 2, text: "用“the more..., the more...”句型表达“越……越……”的递进关系，是非常典型的加分句式。" },
+        { n: 3, text: "用“not about...but about...”结构对比两种理解，结尾升华主题，立意更深刻。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Grandparents' House",
+          en: "My grandparents live in a small house in the countryside. There is a big tree in front of the house, and my grandfather built a wooden chair under it. My favourite room is the kitchen, because it always smells like fresh bread. There is a garden behind the house, where my grandmother grows vegetables every spring. The best thing about this house is the quiet and peaceful feeling it gives me. Whenever I visit, I like sitting under the tree and reading books with my grandfather. I hope this lovely house stays the same for many more years.",
+          cn: "我的祖父母住在乡下的一所小房子里。房子前面有一棵大树，爷爷在树下做了一把木椅子。我最喜欢的房间是厨房，因为那里总是飘着新鲜面包的香味。房子后面有一个花园，奶奶每年春天都在那里种蔬菜。这所房子最好的地方是它给我带来的那种安静祥和的感觉。每次去拜访，我都喜欢坐在树下和爷爷一起读书。我希望这所可爱的房子能这样保持很多年。"
+        },
+        {
+          title: "A Comfortable Home for Everyone",
+          en: "I live in a two-storey house with my parents, my sister and our dog. My favourite room is my bedroom, because it has a soft bed and a desk by the window. There is a small garden in front of our house, where we often have barbecues in summer. The best thing about my home is that everyone shares housework happily together. If I could change one thing, I would make my bedroom a little bigger. Home is not just a house, but a place where my family laughs and grows together every day.",
+          cn: "我和父母、姐姐还有我们的狗住在一栋两层楼的房子里。我最喜欢的房间是我的卧室，因为它有一张柔软的床和一张靠窗的书桌。房子前面有一个小花园，夏天我们常在那里烧烤。我家最好的地方是，每个人都愉快地一起分担家务。如果我能改变一件事，我会把卧室变大一点。家不仅仅是一栋房子，而是一个一家人每天一起欢笑、一起成长的地方。"
+        }
+      ]
+    },
     vocab: [
       { word: "guess", pos: "v.", phonetic: "/ɡɛs/", meaning: "猜；猜测", example: "Dad: Guess what! Grandpa and Grandma are visiting us this weekend!", exampleCn: "猜猜看！爷爷奶奶这个周末要来看我们了！" },
       { word: "visit", pos: "v.", phonetic: "/ˈvɪzɪt/", meaning: "拜访；参观", example: "Dad: Guess what! Grandpa and Grandma are visiting us this weekend!", exampleCn: "猜猜看！爷爷奶奶这个周末要来看我们了！" },
@@ -679,6 +775,54 @@
     id: 3,
     title: "Unit 3 Same or Different?",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "___ is similar to ___ in some ways.", cn: "___在某些方面和___很相似。" },
+        { en: "However, there are also some differences between them.", cn: "然而，它们之间也有一些不同之处。" },
+        { en: "___ is more ___ than ___.", cn: "___比___更___。" },
+        { en: "Of the two, I prefer ___, because ___.", cn: "两者之中，我更喜欢___，因为___。" },
+        { en: "Both of them are good at ___.", cn: "它们两个都擅长___。" },
+        { en: "Unlike ___, ___ usually ___.", cn: "和___不同，___通常___。" },
+        { en: "In my opinion, the biggest difference is ___.", cn: "在我看来，最大的不同是___。" },
+        { en: "No matter which one you choose, you can learn something useful.", cn: "无论你选择哪一个，你都能学到有用的东西。" }
+      ],
+      groupA: [
+        {
+          title: "My Two Best Friends",
+          text: "I have two best friends, Chen Jie and Wang Fang, and they are similar in some ways but also quite different. Chen Jie is more outgoing than Wang Fang, and she loves talking to new people at school. Wang Fang, however, is quieter, and she prefers reading books alone in the library. Both of them are good at English, but Chen Jie is better at speaking while Wang Fang writes more carefully. Unlike Chen Jie, who enjoys sports such as basketball, Wang Fang usually spends her free time painting pictures. The more time I spend with them, the more I realize how differently people can express friendship. Of the two, I don't love one more than the other, because each of them makes my life colorful in her own way. In my opinion, the biggest difference between them is their way of relaxing, but their kindness is exactly the same.",
+          cn: "我有两个最好的朋友，陈杰和王芳，她们在某些方面相似，但也有很多不同。陈杰比王芳更外向，她喜欢在学校和新朋友聊天。而王芳则更安静，她更喜欢独自在图书馆看书。她们两个英语都很好，但陈杰更擅长口语，而王芳写作更细心。和喜欢篮球等运动的陈杰不同，王芳通常把空闲时间花在画画上。我和她们相处的时间越多，就越能体会到人们表达友谊的方式有多么不同。两者之中，我并没有更爱哪一个，因为她们每个人都以自己的方式让我的生活变得丰富多彩。在我看来，她们最大的不同是放松方式，但她们的善良是完全一样的。",
+          html: "<p>I have two best friends, Chen Jie and Wang Fang, and they are similar in some ways but also quite different. <mark data-n=\"1\">Chen Jie is more outgoing than Wang Fang, and she loves talking to new people at school.</mark> Wang Fang, however, is quieter, and she prefers reading books alone in the library. Both of them are good at English, but Chen Jie is better at speaking while Wang Fang writes more carefully. <mark data-n=\"2\">Unlike Chen Jie, who enjoys sports such as basketball, Wang Fang usually spends her free time painting pictures.</mark> <mark data-n=\"3\">The more time I spend with them, the more I realize how differently people can express friendship.</mark> Of the two, I don't love one more than the other, because each of them makes my life colorful in her own way. In my opinion, the biggest difference between them is their way of relaxing, but their kindness is exactly the same.</p>",
+          notes: [
+        { n: 1, text: "用形容词比较级more outgoing than进行直接对比，是比较类作文最基础也最实用的句型。" },
+        { n: 2, text: "用unlike开头进行对比，并嵌套who引导的非限制性定语从句补充说明，句子信息更紧凑。" },
+        { n: 3, text: "用“the more..., the more...”句型表达“越……就越……”，让对比上升为感悟，是很好的加分句。" }
+          ]
+        },
+        {
+          title: "City Life or Country Life?",
+          text: "City life and country life are different in many ways, although both have their own charm. Life in the city is usually more convenient than life in the countryside, because there are more shops, hospitals and buses. However, the air in the countryside is often fresher, and the pace of life there is much slower. In the city, people are busier and sometimes feel more stressed, while country people seem more relaxed and friendly. Of the two, I prefer living in the city, because I enjoy going to museums and cinemas with my friends. Still, I love visiting the countryside during holidays, since it gives me a chance to rest completely. No matter which place you choose, you can find something to enjoy if you keep an open mind. In my opinion, the biggest difference is not the environment but the speed at which people live their lives.",
+          cn: "城市生活和乡村生活在很多方面都不同，尽管两者都有各自的魅力。城市生活通常比乡村生活更方便，因为那里有更多商店、医院和公交车。然而，乡村的空气往往更新鲜，生活节奏也慢得多。在城市里，人们更忙碌，有时压力也更大，而乡下的人似乎更放松、更友好。两者之中，我更喜欢住在城市，因为我喜欢和朋友们一起去博物馆和电影院。不过，我也喜欢假期去乡下，因为那能让我彻底放松。无论你选择哪个地方，只要保持开放的心态，都能找到值得享受的东西。在我看来，最大的不同不是环境，而是人们生活的速度。",
+          html: "<p>City life and country life are different in many ways, although both have their own charm. <mark data-n=\"1\">Life in the city is usually more convenient than life in the countryside, because there are more shops, hospitals and buses.</mark> However, the air in the countryside is often fresher, and the pace of life there is much slower. <mark data-n=\"2\">In the city, people are busier and sometimes feel more stressed, while country people seem more relaxed and friendly.</mark> Of the two, I prefer living in the city, because I enjoy going to museums and cinemas with my friends. Still, I love visiting the countryside during holidays, since it gives me a chance to rest completely. No matter which place you choose, you can find something to enjoy if you keep an open mind. <mark data-n=\"3\">In my opinion, the biggest difference is not the environment but the speed at which people live their lives.</mark></p>",
+          notes: [
+        { n: 1, text: "用比较级more convenient than加because原因状语从句，论证更有说服力。" },
+        { n: 2, text: "用while连接两个分句表示对比，“一边……而另一边……”，结构工整。" },
+        { n: 3, text: "用“not...but...”强调句式并嵌入at which引导的定语从句，是很高级的结尾句式。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "Two Subjects I Study",
+          en: "I study many subjects at school, but maths and English are the two I think about most. Maths is more logical than English, and it often has only one correct answer. English, however, is more flexible, because there are many ways to express the same idea. Both subjects need a lot of practice, but I find English homework more interesting than maths homework. Unlike maths, which sometimes makes me feel nervous during tests, English always makes me feel confident and relaxed. In my opinion, the biggest difference is how each subject makes me feel, not how difficult it is. I hope to do well in both subjects in the future.",
+          cn: "我在学校学习很多科目，但数学和英语是我想得最多的两科。数学比英语更有逻辑性，通常只有一个正确答案。而英语更灵活，因为同一个意思可以有很多种表达方式。这两科都需要大量练习，但我觉得英语作业比数学作业更有趣。和有时会让我在考试中感到紧张的数学不同，英语总是让我感到自信和放松。在我看来，最大的不同在于每门学科带给我的感受，而不是它们的难度。我希望未来这两科都能学好。"
+        },
+        {
+          title: "My Two Favourite Seasons",
+          en: "Spring and autumn are my two favourite seasons, and they are both beautiful but quite different. Spring is warmer than autumn, and flowers start to bloom everywhere in the park. Autumn, however, brings cooler weather and colourful leaves that fall slowly from the trees. Both seasons make me want to go outside and take photos with my family. Of the two, I prefer autumn a little more, because I enjoy the smell of fallen leaves in the air. No matter which season it is, I always find something new and interesting to enjoy outdoors.",
+          cn: "春天和秋天是我最喜欢的两个季节，它们都很美，但又各不相同。春天比秋天暖和，公园里到处都开始开花。而秋天带来了更凉爽的天气，树叶也会五彩斑斓地慢慢飘落。这两个季节都让我想出去和家人一起拍照。两者之中，我更喜欢秋天一点，因为我喜欢空气中落叶的味道。无论是哪个季节，我总能在户外找到新鲜有趣的事物去享受。"
+        }
+      ]
+    },
     vocab: [
       { word: "prize", pos: "n.", phonetic: "/pɹaɪz/", meaning: "奖；奖品", example: "Han Lin: Congratulations on winning the prize at the school music festival!", exampleCn: "恭喜你们在学校音乐节上获奖！" },
       { word: "festival", pos: "n.", phonetic: "/ˈfɛstəvəl/", meaning: "节日；音乐节", example: "Han Lin: Congratulations on winning the prize at the school music festival!", exampleCn: "恭喜你们在学校音乐节上获奖！" },
@@ -1028,6 +1172,54 @@
     id: 4,
     title: "Unit 4 Amazing Plants and Animals",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "___ is an amazing animal/plant that lives in ___.", cn: "___是一种生活在___的神奇动物/植物。" },
+        { en: "It has ___, which helps it ___.", cn: "它有___，这能帮助它___。" },
+        { en: "Unlike most other animals, it can ___.", cn: "和大多数其他动物不同，它能___。" },
+        { en: "Scientists have found that it is able to ___.", cn: "科学家们发现它能够___。" },
+        { en: "What makes it special is that ___.", cn: "让它与众不同的是___。" },
+        { en: "Sadly, this kind of ___ is becoming rarer because of ___.", cn: "遗憾的是，这种___正因为___而变得越来越稀少。" },
+        { en: "We should take action to protect ___.", cn: "我们应该采取行动保护___。" },
+        { en: "If we don't act now, we may never see ___ again.", cn: "如果我们现在不采取行动，我们可能再也看不到___了。" }
+      ],
+      groupA: [
+        {
+          title: "The Amazing Venus Flytrap",
+          text: "The Venus flytrap is an amazing plant that lives in wet areas of the southeastern United States. It has special leaves shaped like small traps, which helps it catch insects for food. Unlike most other plants, it can move quickly when something touches the tiny hairs inside its leaves. What makes it special is that it can tell the difference between a raindrop and a real insect, so it only closes when necessary. Scientists have found that it takes about ten days for the plant to fully digest an insect before opening again. Sadly, this kind of plant is becoming rarer in the wild because of habitat loss and over-collection by humans. People sometimes take it from nature to keep as a pet plant, which harms the wild population. We should take action to protect its natural home, such as wetlands and forests. If we don't act now, we may never see this fascinating plant growing freely in nature again.",
+          cn: "捕蝇草是一种生长在美国东南部潮湿地区的神奇植物。它有形状像小陷阱一样的特殊叶片，这能帮助它捕捉昆虫作为食物。和大多数其他植物不同，当有东西触碰到叶片内的细小绒毛时，它能迅速合拢。让它与众不同的是，它能分辨出雨滴和真正的昆虫，所以只在必要时才闭合。科学家们发现，这种植物大约需要十天才能完全消化一只昆虫，然后再次打开。遗憾的是，这种植物正因为栖息地丧失和人类的过度采集而在野外变得越来越稀少。人们有时会把它从自然中带走当作宠物植物来养，这伤害了野生种群。我们应该采取行动保护它的自然栖息地，比如湿地和森林。如果我们现在不采取行动，我们可能再也看不到这种迷人的植物在大自然中自由生长了。",
+          html: "<p>The Venus flytrap is an amazing plant that lives in wet areas of the southeastern United States. It has special leaves shaped like small traps, which helps it catch insects for food. <mark data-n=\"1\">Unlike most other plants, it can move quickly when something touches the tiny hairs inside its leaves.</mark> <mark data-n=\"2\">What makes it special is that it can tell the difference between a raindrop and a real insect, so it only closes when necessary.</mark> Scientists have found that it takes about ten days for the plant to fully digest an insect before opening again. <mark data-n=\"3\">Sadly, this kind of plant is becoming rarer in the wild because of habitat loss and over-collection by humans.</mark> People sometimes take it from nature to keep as a pet plant, which harms the wild population. We should take action to protect its natural home, such as wetlands and forests. If we don't act now, we may never see this fascinating plant growing freely in nature again.</p>",
+          notes: [
+        { n: 1, text: "用unlike开头进行对比，并嵌套when引导的时间状语从句，突出该植物的独特反应能力。" },
+        { n: 2, text: "用“What makes it special is that...”主语从句句型，是说明文中非常实用的“突出特点”的句式。" },
+        { n: 3, text: "用“becoming + 比较级”加because of短语说明原因，是环保类作文表达“越来越……”的典型句式。" }
+          ]
+        },
+        {
+          title: "The Clever Octopus",
+          text: "The octopus is an amazing animal that lives in oceans all around the world. It has eight arms covered with suckers, which helps it hold onto rocks and catch food easily. Unlike most other sea animals, it can change the colour of its skin within seconds to hide from danger. What makes it special is that it is believed to be one of the most intelligent animals in the sea, able to solve simple puzzles and open jars to find food. Scientists have found that some octopuses can even use tools, such as shells, to protect themselves. Sadly, many octopuses are facing danger because of pollution and the warming of ocean water. If people keep throwing rubbish into the sea, their living environment will become more and more difficult. We should take action to protect the oceans by reducing plastic waste. If we don't act now, we may never understand the full wonder of this clever creature.",
+          cn: "章鱼是一种生活在世界各大洋中的神奇动物。它有八条布满吸盘的腕足，这能帮助它抓住岩石并轻松捕食。和大多数其他海洋动物不同，它能在几秒钟内改变皮肤的颜色以躲避危险。让它与众不同的是，人们相信它是海洋中最聪明的动物之一，能够解决简单的谜题并打开罐子找食物。科学家们发现，一些章鱼甚至会使用贝壳等工具来保护自己。遗憾的是，许多章鱼正因为污染和海水变暖而面临危险。如果人们继续往海里扔垃圾，它们的生存环境将变得越来越艰难。我们应该通过减少塑料垃圾来采取行动保护海洋。如果我们现在不采取行动，我们可能永远无法真正了解这种聪明生物的奇妙之处。",
+          html: "<p>The octopus is an amazing animal that lives in oceans all around the world. <mark data-n=\"1\">It has eight arms covered with suckers, which helps it hold onto rocks and catch food easily.</mark> Unlike most other sea animals, it can change the colour of its skin within seconds to hide from danger. <mark data-n=\"2\">What makes it special is that it is believed to be one of the most intelligent animals in the sea, able to solve simple puzzles and open jars to find food.</mark> Scientists have found that some octopuses can even use tools, such as shells, to protect themselves. Sadly, many octopuses are facing danger because of pollution and the warming of ocean water. <mark data-n=\"3\">If people keep throwing rubbish into the sea, their living environment will become more and more difficult.</mark> We should take action to protect the oceans by reducing plastic waste. If we don't act now, we may never understand the full wonder of this clever creature.</p>",
+          notes: [
+        { n: 1, text: "用which引导非限制性定语从句补充说明身体结构的作用，信息更紧凑。" },
+        { n: 2, text: "用“is believed to be + 最高级”被动语态结构，表达客观、委婉的看法，是说明文的常用句式。" },
+        { n: 3, text: "用if条件状语从句加“more and more + 形容词”，表达环境持续恶化的趋势，呼应环保主题。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "The Giant Panda",
+          en: "The giant panda is an amazing animal that lives in the mountain forests of China. It has black and white fur, which helps it hide among the rocks and snow. Pandas mainly eat bamboo, and they can eat for almost twelve hours every day. Unlike most other bears, pandas move slowly and spend most of their time resting or eating. Sadly, giant pandas became rare in the past because of the loss of bamboo forests. Luckily, thanks to years of hard work, there are now more pandas living safely in nature reserves. We should keep protecting their forests so that future generations can also see these lovely animals.",
+          cn: "大熊猫是一种生活在中国山区森林中的神奇动物。它有黑白相间的皮毛，这能帮助它在岩石和雪地中隐藏自己。熊猫主要吃竹子，它们每天差不多要吃十二个小时。和大多数其他熊不同，熊猫行动缓慢，大部分时间都在休息或进食。遗憾的是，由于竹林的减少，大熊猫过去曾一度变得十分稀少。幸运的是，经过多年的努力，现在有更多熊猫安全地生活在自然保护区里。我们应该继续保护它们的森林，这样未来的人们也能看到这些可爱的动物。"
+        },
+        {
+          title: "The Sunflower",
+          en: "The sunflower is an amazing plant that grows in many parts of the world. It has a large yellow head, which turns slowly to follow the sun across the sky every day. This movement helps the flower get enough sunlight to grow strong and healthy. What makes it special is that its seeds can be used for cooking oil and food. Farmers often plant sunflowers because they are useful as well as beautiful. Every summer, fields full of sunflowers attract many visitors who come to take photos. I think this bright, cheerful plant always brings a smile to people's faces.",
+          cn: "向日葵是一种在世界许多地方生长的神奇植物。它有一个大大的黄色花盘，每天会缓慢转动以跟随太阳在天空中移动。这种运动能帮助这种花获得足够的阳光，长得健壮又健康。让它与众不同的是，它的种子可以用来榨油和做食物。农民们常常种植向日葵，因为它们既有用又美丽。每年夏天，开满向日葵的田野都会吸引许多游客前来拍照。我觉得这种明亮而充满活力的植物总能给人们带来微笑。"
+        }
+      ]
+    },
     vocab: [
       { word: "fan", pos: "n.", phonetic: "/fæn/", meaning: "扇子", example: "Chen Jie: Thanks. It's a folding fan.", exampleCn: "谢谢。这是一把折扇。" },
       { word: "bamboo", pos: "n.", phonetic: "/bæmˈbu/", meaning: "竹子", example: "Ella: Oh! It has a painting of bamboo on it.", exampleCn: "哦！上面有一幅竹子的画。" },
@@ -1380,6 +1572,54 @@
     id: 5,
     title: "Unit 5 What a Delicious Meal!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Last ___, I had a wonderful meal at ___.", cn: "上个___，我在___吃了一顿美妙的饭。" },
+        { en: "The restaurant was famous for its ___.", cn: "这家餐厅以其___而闻名。" },
+        { en: "As soon as the food arrived, I could smell ___.", cn: "食物一上桌，我就能闻到___。" },
+        { en: "The ___ tasted so delicious that I couldn't stop eating.", cn: "___太好吃了，我停不下来。" },
+        { en: "It was the best ___ I had ever had.", cn: "这是我吃过最好吃的___。" },
+        { en: "Not only was the food delicious, but the service was also ___.", cn: "不仅食物好吃，服务也___。" },
+        { en: "We ordered ___ as well, which turned out to be a great choice.", cn: "我们还点了___，结果证明是个很棒的选择。" },
+        { en: "I will definitely go back to try more dishes there.", cn: "我一定会再回去尝试更多菜品。" }
+      ],
+      groupA: [
+        {
+          title: "A Family Dinner for Grandma's Birthday",
+          text: "Last Sunday, I had a wonderful meal at a restaurant near my home to celebrate my grandmother's birthday. The restaurant was famous for its traditional dishes, especially its steamed fish and sweet and sour pork. As soon as the food arrived, I could smell the delicious aroma filling the whole table, and everyone's eyes lit up. The steamed fish tasted so delicious that I couldn't stop eating, even though I was already quite full. Not only was the food delicious, but the service was also warm and friendly, which made the evening even more special. We ordered a birthday cake as well, which turned out to be a perfect ending to the meal. While we were eating, my grandmother told funny stories about her childhood, and we all laughed together. It was the best birthday dinner I had ever attended, full of laughter, love and amazing food. I will definitely go back to that restaurant to celebrate other happy moments with my family.",
+          cn: "上周日，我在家附近的一家餐厅吃了一顿美妙的饭，庆祝奶奶的生日。这家餐厅以其传统菜肴而闻名，尤其是清蒸鱼和糖醋里脊。食物一上桌，我就能闻到满桌飘香的味道，每个人的眼睛都亮了起来。清蒸鱼太好吃了，尽管我已经很饱了，还是停不下来。不仅食物好吃，服务也热情友好，这让这个夜晚更加特别。我们还点了一个生日蛋糕，结果证明是这顿饭完美的收尾。吃饭的时候，奶奶讲了她小时候的有趣故事，我们都一起笑了起来。这是我参加过最好的生日晚宴，充满了欢笑、爱意和美味的食物。我一定会再回到那家餐厅，和家人庆祝其他快乐的时刻。",
+          html: "<p>Last Sunday, I had a wonderful meal at a restaurant near my home to celebrate my grandmother's birthday. The restaurant was famous for its traditional dishes, especially its steamed fish and sweet and sour pork. <mark data-n=\"1\">As soon as the food arrived, I could smell the delicious aroma filling the whole table, and everyone's eyes lit up.</mark> The steamed fish tasted so delicious that I couldn't stop eating, even though I was already quite full. <mark data-n=\"2\">Not only was the food delicious, but the service was also warm and friendly, which made the evening even more special.</mark> We ordered a birthday cake as well, which turned out to be a perfect ending to the meal. While we were eating, my grandmother told funny stories about her childhood, and we all laughed together. <mark data-n=\"3\">It was the best birthday dinner I had ever attended, full of laughter, love and amazing food.</mark> I will definitely go back to that restaurant to celebrate other happy moments with my family.</p>",
+          notes: [
+        { n: 1, text: "用as soon as引导时间状语从句，突出动作发生的瞬间，增强现场感。" },
+        { n: 2, text: "用“not only...but also...”倒装句型（not only后部分倒装was the food），是书面语中的加分亮点。" },
+        { n: 3, text: "用最高级the best加had ever attended（过去完成时），强调这是迄今为止最难忘的经历。" }
+          ]
+        },
+        {
+          title: "An Unforgettable Hot Pot Night",
+          text: "Last winter, my friends and I had a wonderful meal at a hot pot restaurant downtown. The restaurant was famous for its spicy soup base, which many young people in our city love. As soon as the pot started boiling, I could smell the mix of chili and herbs floating through the air. The beef and mushrooms tasted so delicious that we kept ordering more plates without noticing the time passing. Not only was the food tasty, but the atmosphere was also lively, with laughter and chatting at every table around us. We ordered some iced drinks as well, which helped cool down our mouths after the spicy soup. Although it was freezing outside, the hot pot made us feel warm from head to toe. It was the most enjoyable dinner I had had with my friends in a long time. I will definitely organize another hot pot night before the next winter comes.",
+          cn: "去年冬天，我和朋友们在市中心的一家火锅店吃了一顿美妙的饭。这家餐厅以其辣味汤底而闻名，我们城市里很多年轻人都喜欢。锅一开始煮沸，我就能闻到辣椒和香料混合在空气中飘散的味道。牛肉和蘑菇太好吃了，我们不停地加菜，都没注意到时间的流逝。不仅食物好吃，气氛也很热闹，周围每张桌子都充满了笑声和谈话声。我们还点了一些冰饮，这帮助我们在吃完辣汤后降降温。虽然外面天寒地冻，但火锅让我们从头到脚都感到温暖。这是我和朋友们很长时间以来吃过最愉快的一顿饭。我一定会在明年冬天来临之前再组织一次火锅之夜。",
+          html: "<p>Last winter, my friends and I had a wonderful meal at a hot pot restaurant downtown. <mark data-n=\"1\">The restaurant was famous for its spicy soup base, which many young people in our city love.</mark> As soon as the pot started boiling, I could smell the mix of chili and herbs floating through the air. The beef and mushrooms tasted so delicious that we kept ordering more plates without noticing the time passing. <mark data-n=\"2\">Not only was the food tasty, but the atmosphere was also lively, with laughter and chatting at every table around us.</mark> We ordered some iced drinks as well, which helped cool down our mouths after the spicy soup. <mark data-n=\"3\">Although it was freezing outside, the hot pot made us feel warm from head to toe.</mark> It was the most enjoyable dinner I had had with my friends in a long time. I will definitely organize another hot pot night before the next winter comes.</p>",
+          notes: [
+        { n: 1, text: "用which引导非限制性定语从句补充说明，使描述更具体、更有说服力。" },
+        { n: 2, text: "再次使用not only...but also...倒装句型，强调食物和氛围两方面都很出色。" },
+        { n: 3, text: "用although引导让步状语从句，与后面的温暖形成鲜明对比，情感表达更有张力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Delicious Breakfast",
+          en: "Last weekend, I had a wonderful meal at a small breakfast shop near my school. The shop was famous for its steamed buns and hot soy milk. As soon as the buns arrived, I could smell the fresh smell of meat and vegetables inside. The soup dumplings tasted so delicious that I ordered a second plate right away. The owner was friendly and even gave me a free boiled egg because it was my birthday. It was the best breakfast I had eaten in weeks, and it made my whole morning feel happier. I will definitely visit that shop again next weekend.",
+          cn: "上周末，我在学校附近的一家小早餐店吃了一顿美妙的早餐。这家店以包子和热豆浆而闻名。包子一上桌，我就能闻到里面肉和蔬菜的新鲜香味。灌汤包太好吃了，我立刻又点了一份。老板很友好，因为那天是我的生日，还送了我一个免费的水煮蛋。这是我几周以来吃过最好的早餐，让我整个早上都感到更开心。我一定会下个周末再去那家店。"
+        },
+        {
+          title: "A Picnic Lunch in the Park",
+          en: "Last Saturday, my family had a lovely picnic lunch in the park near the lake. My mother made sandwiches and fruit salad, while my father brought some homemade juice. As soon as we spread out the blanket, my little brother started asking for food because it smelled so good. The sandwiches tasted so delicious that we finished them all in just a few minutes. We also brought some cookies, which turned out to be a great choice for dessert. While we were eating, we watched people riding boats on the lake and enjoyed the gentle breeze. It was one of the happiest meals I have had this year, surrounded by nature and family.",
+          cn: "上周六，我们一家在湖边公园吃了一顿愉快的野餐午餐。妈妈做了三明治和水果沙拉，爸爸则带了一些自制果汁。我们刚铺好毯子，弟弟就因为食物太香而开始要求吃东西。三明治太好吃了，我们几分钟内就全部吃光了。我们还带了一些饼干，结果证明是餐后甜点的绝佳选择。吃饭的时候，我们看着人们在湖上划船，享受着微风。这是我今年吃过最开心的一顿饭之一，身边有大自然，也有家人。"
+        }
+      ]
+    },
     vocab: [
       { word: "dish", pos: "n.", phonetic: "/dɪʃ/", meaning: "菜肴；一道菜", example: "Peter: Hey Teng Fei, can you teach me how to cook a popular Chinese dish?", exampleCn: "嘿，腾飞，你能教我怎么做一道受欢迎的中国菜吗？" },
       { word: "popular", pos: "adj.", phonetic: "/ˈpɒpjʊlə/", meaning: "受欢迎的；流行的", example: "Peter: Hey Teng Fei, can you teach me how to cook a popular Chinese dish?", exampleCn: "嘿，腾飞，你能教我怎么做一道受欢迎的中国菜吗？" },
@@ -1725,6 +1965,54 @@
     id: 6,
     title: "Unit 6 Plan for Yourself",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "In the new year, I am going to ___.", cn: "新的一年，我打算___。" },
+        { en: "First of all, I plan to ___ in order to ___.", cn: "首先，我计划___以便___。" },
+        { en: "I will also try my best to ___.", cn: "我还会尽力___。" },
+        { en: "If I keep working hard, I believe I will ___.", cn: "如果我继续努力，我相信我会___。" },
+        { en: "By the end of this year, I hope to have ___.", cn: "到今年年底，我希望已经___。" },
+        { en: "To make my plan work, I need to ___ every day.", cn: "为了让我的计划奏效，我需要每天___。" },
+        { en: "I know it won't be easy, but I am determined to ___.", cn: "我知道这不容易，但我决心___。" },
+        { en: "I am looking forward to seeing the new me next year.", cn: "我期待着明年看到一个全新的自己。" }
+      ],
+      groupA: [
+        {
+          title: "My Plan for Next Year",
+          text: "In the new year, I am going to make several changes to become a better version of myself. First of all, I plan to get up earlier every morning in order to have more time for breakfast and exercise. I will also try my best to read at least two books every month, since reading always helps me learn new things. If I keep working hard on my English, I believe I will be able to speak more confidently by the summer. To make my plan work, I need to practise speaking English for twenty minutes every day without giving up. By the end of this year, I hope to have joined the school basketball team and made more friends there. I know it won't be easy to change my old habits, but I am determined to stick to my plan no matter what happens. Whenever I feel like giving up, I will remember why I started in the first place. I am looking forward to seeing the new me next year.",
+          cn: "新的一年，我打算做出一些改变，成为更好的自己。首先，我计划每天早上早起，以便有更多时间吃早餐和锻炼身体。我还会尽力每个月至少读两本书，因为阅读总能帮助我学到新东西。如果我在英语上继续努力，我相信到夏天我能说得更自信。为了让我的计划奏效，我需要每天坚持练习说英语二十分钟，绝不放弃。到今年年底，我希望已经加入了学校篮球队，并在那里交到更多朋友。我知道改变旧习惯并不容易，但我决心无论发生什么都坚持我的计划。每当我想放弃的时候，我都会想起自己当初为什么开始。我期待着明年看到一个全新的自己。",
+          html: "<p>In the new year, I am going to make several changes to become a better version of myself. <mark data-n=\"1\">First of all, I plan to get up earlier every morning in order to have more time for breakfast and exercise.</mark> I will also try my best to read at least two books every month, since reading always helps me learn new things. <mark data-n=\"2\">If I keep working hard on my English, I believe I will be able to speak more confidently by the summer.</mark> To make my plan work, I need to practise speaking English for twenty minutes every day without giving up. <mark data-n=\"3\">By the end of this year, I hope to have joined the school basketball team and made more friends there.</mark> I know it won't be easy to change my old habits, but I am determined to stick to my plan no matter what happens. Whenever I feel like giving up, I will remember why I started in the first place. I am looking forward to seeing the new me next year.</p>",
+          notes: [
+        { n: 1, text: "用in order to引导目的状语，清楚说明计划背后的原因，逻辑更严密。" },
+        { n: 2, text: "用if条件状语从句加will构成一般将来时，表达“如果……我相信会……”的自信态度。" },
+        { n: 3, text: "用“hope to have done”完成式不定式，表示到未来某个时间点“希望已经完成”的状态，是很地道的高级句式。" }
+          ]
+        },
+        {
+          title: "Becoming a Better Student",
+          text: "In the new year, I am going to focus more on improving my study habits. First of all, I plan to make a clear study schedule in order to use my time more wisely every week. I will also try my best to ask my teachers questions whenever I don't understand something, instead of staying silent. If I keep reviewing my lessons every night, I believe I will remember what I learn much better than before. To make my plan work, I need to turn off my phone while doing homework every evening. By the end of this year, I hope to have improved my grades in maths and science. I know it won't be easy, but I am determined to work step by step instead of giving up halfway. The more effort I put in now, the more confident I will feel during exams. I am looking forward to seeing the new me next year, full of knowledge and confidence.",
+          cn: "新的一年，我打算更专注于改善我的学习习惯。首先，我计划制定一个清晰的学习计划表，以便每周更明智地利用时间。我还会尽力在不懂的时候主动问老师问题，而不是保持沉默。如果我每晚坚持复习功课，我相信我对所学知识的记忆会比以前好得多。为了让我的计划奏效，我需要每天晚上做作业时关掉手机。到今年年底，我希望已经提高了数学和科学的成绩。我知道这不容易，但我决心一步一步地努力，而不是半途而废。我现在付出的努力越多，考试时我就会感到越自信。我期待着明年看到一个充满知识和自信的全新的自己。",
+          html: "<p>In the new year, I am going to focus more on improving my study habits. First of all, I plan to make a clear study schedule in order to use my time more wisely every week. <mark data-n=\"1\">I will also try my best to ask my teachers questions whenever I don't understand something, instead of staying silent.</mark> If I keep reviewing my lessons every night, I believe I will remember what I learn much better than before. <mark data-n=\"2\">To make my plan work, I need to turn off my phone while doing homework every evening.</mark> By the end of this year, I hope to have improved my grades in maths and science. I know it won't be easy, but I am determined to work step by step instead of giving up halfway. <mark data-n=\"3\">The more effort I put in now, the more confident I will feel during exams.</mark> I am looking forward to seeing the new me next year, full of knowledge and confidence.</p>",
+          notes: [
+        { n: 1, text: "用whenever引导时间状语从句，加instead of doing表达“而不是……”的对比，态度更积极主动。" },
+        { n: 2, text: "用while doing表示伴随的时间状语，描述计划执行的具体场景，更真实具体。" },
+        { n: 3, text: "再次用“the more..., the more...”句型表达努力与自信之间的递进关系，收尾很有力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Health Plan",
+          en: "In the new year, I am going to take better care of my health. First of all, I plan to go to bed earlier in order to get enough sleep every night. I will also try my best to eat more vegetables and less fast food. If I keep exercising three times a week, I believe I will become stronger and healthier. By the end of this year, I hope to have learned how to swim well. I know it won't be easy to change my habits, but I am determined to keep trying. I am looking forward to becoming a healthier and happier person.",
+          cn: "新的一年，我打算更好地照顾自己的健康。首先，我计划早点睡觉，以便每晚获得足够的睡眠。我还会尽力多吃蔬菜、少吃快餐。如果我坚持每周锻炼三次，我相信我会变得更强壮、更健康。到今年年底，我希望已经学会了游泳。我知道改变习惯不容易，但我决心一直坚持下去。我期待着成为一个更健康、更快乐的人。"
+        },
+        {
+          title: "Learning a New Skill",
+          en: "In the new year, I am going to learn how to play the guitar. First of all, I plan to practise for thirty minutes every day in order to improve quickly. I will also try my best to learn one new song every month. If I keep practising patiently, I believe I will be able to play for my family by summer. To make my plan work, I need to save some money to buy a better guitar. I know it won't be easy at the beginning, but I am determined to never give up. I am looking forward to seeing how much progress I can make this year.",
+          cn: "新的一年，我打算学习弹吉他。首先，我计划每天练习三十分钟，以便能更快地进步。我还会尽力每个月学会一首新歌。如果我坚持耐心练习，我相信到夏天我就能弹给家人听了。为了让我的计划奏效，我需要攒钱买一把更好的吉他。我知道一开始不会容易，但我决心绝不放弃。我期待着看看今年我能取得多大的进步。"
+        }
+      ]
+    },
     vocab: [
       { word: "essay", pos: "n.", phonetic: "/ˈɛˌseɪ/", meaning: "散文；文章", example: "Fu Xing: It's a book of essays by a famous Chinese writer.", exampleCn: "是一本著名中国作家的散文集。" },
       { word: "famous", pos: "adj.", phonetic: "/ˈfeɪməs/", meaning: "著名的", example: "Fu Xing: It's a book of essays by a famous Chinese writer.", exampleCn: "是一本著名中国作家的散文集。" },
@@ -2083,6 +2371,54 @@
     id: 7,
     title: "Unit 7 When Tomorrow Comes",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "In the future, people will probably ___.", cn: "未来，人们可能会___。" },
+        { en: "I believe that by 2050, ___ will have changed a lot.", cn: "我相信到2050年，___会发生很大变化。" },
+        { en: "There might be more ___ than there are today.", cn: "可能会有比现在更多的___。" },
+        { en: "Some people think ___, while others believe ___.", cn: "有些人认为___，而另一些人相信___。" },
+        { en: "If technology keeps developing so fast, we may ___.", cn: "如果科技继续发展得这么快，我们可能会___。" },
+        { en: "However, not everything will change for the better.", cn: "然而，并不是所有事情都会变得更好。" },
+        { en: "We should prepare ourselves for these possible changes.", cn: "我们应该为这些可能的变化做好准备。" },
+        { en: "No one knows exactly what tomorrow will bring, but I feel hopeful.", cn: "没有人确切知道明天会带来什么，但我感到充满希望。" }
+      ],
+      groupA: [
+        {
+          title: "Life in the Future City",
+          text: "In the future, people will probably live in smarter cities full of advanced technology. I believe that by 2050, transportation will have changed a lot, with flying cars and self-driving buses becoming common on the streets. There might be more green parks and solar-powered buildings than there are today, since people will care more about protecting the environment. Some people think robots will do most of the housework, while others believe humans will still prefer doing some tasks themselves. If technology keeps developing so fast, we may even communicate with friends through holograms instead of phones. However, not everything will change for the better, because problems such as pollution and inequality might still exist if we don't work hard to solve them. We should prepare ourselves for these possible changes by learning new skills and staying open-minded. No one knows exactly what tomorrow will bring, but I feel hopeful that the future city will be a cleaner, smarter and more convenient place to live.",
+          cn: "未来，人们可能会生活在充满先进科技的智慧城市里。我相信到2050年，交通方式会发生很大变化，飞行汽车和自动驾驶公交车将在街道上变得常见。可能会有比现在更多的绿色公园和太阳能建筑，因为人们会更加关心环境保护。有些人认为机器人会完成大部分家务，而另一些人相信人类仍然更愿意自己做一些事情。如果科技继续发展得这么快，我们甚至可能通过全息影像而不是手机与朋友交流。然而，并不是所有事情都会变得更好，因为如果我们不努力解决，污染和不平等等问题可能仍然存在。我们应该通过学习新技能和保持开放的心态，为这些可能的变化做好准备。没有人确切知道明天会带来什么，但我感到充满希望，相信未来的城市会是一个更干净、更智能、更便利的居住之地。",
+          html: "<p>In the future, people will probably live in smarter cities full of advanced technology. <mark data-n=\"1\">I believe that by 2050, transportation will have changed a lot, with flying cars and self-driving buses becoming common on the streets.</mark> There might be more green parks and solar-powered buildings than there are today, since people will care more about protecting the environment. <mark data-n=\"2\">Some people think robots will do most of the housework, while others believe humans will still prefer doing some tasks themselves.</mark> If technology keeps developing so fast, we may even communicate with friends through holograms instead of phones. <mark data-n=\"3\">However, not everything will change for the better, because problems such as pollution and inequality might still exist if we don't work hard to solve them.</mark> We should prepare ourselves for these possible changes by learning new skills and staying open-minded. No one knows exactly what tomorrow will bring, but I feel hopeful that the future city will be a cleaner, smarter and more convenient place to live.</p>",
+          notes: [
+        { n: 1, text: "用将来完成时will have changed，表示到将来某个时间点之前已经完成的变化，是预测类作文的高级句式。" },
+        { n: 2, text: "用“some people think..., while others believe...”对比两种观点，使论述更全面、更客观。" },
+        { n: 3, text: "用否定词not everything开头，加because原因状语从句和if条件状语从句，使转折更有深度。" }
+          ]
+        },
+        {
+          title: "Will Robots Take Our Jobs?",
+          text: "In the future, people will probably work together with robots in many kinds of jobs. I believe that by 2050, factories will have changed a lot, with most heavy work being done by machines instead of humans. There might be more robot helpers in hospitals and schools than there are today, assisting doctors and teachers with simple tasks. Some people think robots will take away many jobs, while others believe new jobs will appear that we cannot even imagine now. If technology keeps developing so fast, we may need to learn completely new skills to stay useful in the workplace. However, not everything will change for the better, since some workers might lose their jobs before they learn new ones. We should prepare ourselves for these possible changes by studying hard and being willing to learn throughout our lives. No one knows exactly what tomorrow will bring, but I feel hopeful that humans and robots can work together peacefully.",
+          cn: "未来，人们可能会在许多工作中与机器人一起协作。我相信到2050年，工厂会发生很大变化，大部分繁重的工作将由机器而不是人类来完成。可能会有比现在更多的机器人助手出现在医院和学校里，协助医生和老师完成简单的任务。有些人认为机器人会抢走许多工作岗位，而另一些人相信会出现我们现在甚至无法想象的新工作。如果科技继续发展得这么快，我们可能需要学习全新的技能才能在职场上保持价值。然而，并不是所有事情都会变得更好，因为一些工人可能在学会新技能之前就失去了工作。我们应该通过努力学习、愿意终身学习，为这些可能的变化做好准备。没有人确切知道明天会带来什么，但我感到充满希望，相信人类和机器人能够和平地合作共事。",
+          html: "<p>In the future, people will probably work together with robots in many kinds of jobs. I believe that by 2050, factories will have changed a lot, with most heavy work being done by machines instead of humans. <mark data-n=\"1\">There might be more robot helpers in hospitals and schools than there are today, assisting doctors and teachers with simple tasks.</mark> Some people think robots will take away many jobs, while others believe new jobs will appear that we cannot even imagine now. <mark data-n=\"2\">If technology keeps developing so fast, we may need to learn completely new skills to stay useful in the workplace.</mark> However, not everything will change for the better, since some workers might lose their jobs before they learn new ones. <mark data-n=\"3\">We should prepare ourselves for these possible changes by studying hard and being willing to learn throughout our lives.</mark> No one knows exactly what tomorrow will bring, but I feel hopeful that humans and robots can work together peacefully.</p>",
+          notes: [
+        { n: 1, text: "用比较级more...than there are today加现在分词短语作伴随状语，补充说明机器人的具体作用。" },
+        { n: 2, text: "用if条件状语从句加情态动词may，表达对未来需求的合理推测。" },
+        { n: 3, text: "用by doing方式状语说明如何应对变化，使建议部分更具体、更可操作。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Future Home",
+          en: "In the future, people will probably live in smarter homes controlled by computers. I believe that by 2040, my house will have changed a lot, with robots helping to clean and cook every day. There might be more solar panels on roofs than there are today, which will help save energy. Some people think smart homes will make life easier, while others worry that we might depend on machines too much. If technology keeps developing so fast, we may even talk to our houses and ask them to do things for us. I feel hopeful that my future home will be comfortable, safe and good for the environment.",
+          cn: "未来，人们可能会生活在由电脑控制的智能住宅里。我相信到2040年，我的房子会发生很大变化，机器人会每天帮忙打扫和做饭。可能会有比现在更多的屋顶太阳能板，这将有助于节约能源。有些人认为智能家居会让生活更轻松，而另一些人则担心我们可能会过度依赖机器。如果科技继续发展得这么快，我们甚至可能会对着房子说话，让它帮我们做事。我感到充满希望，相信未来的家会既舒适又安全，并且对环境有益。"
+        },
+        {
+          title: "Future Transportation",
+          en: "In the future, people will probably travel in much faster and cleaner ways. I believe that by 2050, cars will have changed a lot, running on electricity or solar power instead of petrol. There might be more high-speed trains connecting cities than there are today, making long trips much shorter. Some people think flying cars will become common, while others believe public transport will remain the most popular choice. If technology keeps developing so fast, we may travel between cities in less than an hour. No one knows exactly what tomorrow will bring, but I feel excited about these possible changes.",
+          cn: "未来，人们可能会以更快、更环保的方式出行。我相信到2050年，汽车会发生很大变化，用电力或太阳能而不是汽油驱动。可能会有比现在更多连接城市的高铁，使长途旅行的时间大大缩短。有些人认为飞行汽车会变得普遍，而另一些人相信公共交通仍将是最受欢迎的选择。如果科技继续发展得这么快，我们可能在不到一个小时内就能往返城市之间。没有人确切知道明天会带来什么，但我对这些可能的变化感到十分兴奋。"
+        }
+      ]
+    },
     vocab: [
       { word: "prediction", pos: "n.", phonetic: "/pɹɪˈdɪkʃn/", meaning: "预测；预言", example: "Jennifer: Oh, hi, Helen. I'm watching a video about future predictions.", exampleCn: "哦，嗨，海伦。我在看一个关于未来预测的视频。" },
       { word: "video", pos: "n.", phonetic: "/ˈvɪ.di.əʊ/", meaning: "视频", example: "Jennifer: Oh, hi, Helen. I'm watching a video about future predictions.", exampleCn: "哦，嗨，海伦。我在看一个关于未来预测的视频。" },
@@ -2416,6 +2752,54 @@
     id: 8,
     title: "Unit 8 Let's Communicate!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "There are many ways to communicate with others, such as ___.", cn: "有很多方式可以和别人交流，比如___。" },
+        { en: "I prefer ___ because it allows me to ___.", cn: "我更喜欢___，因为它能让我___。" },
+        { en: "Compared with ___, ___ is quicker and more convenient.", cn: "和___相比，___更快更方便。" },
+        { en: "However, talking face to face makes people feel ___.", cn: "然而，面对面交谈能让人感到___。" },
+        { en: "Whenever I have something important to say, I usually ___.", cn: "每当我有重要的事情要说时，我通常会___。" },
+        { en: "Good communication helps us ___ and avoid misunderstandings.", cn: "良好的沟通能帮助我们___并避免误解。" },
+        { en: "Although technology makes communication easier, we should still ___.", cn: "虽然科技让沟通变得更容易，但我们仍然应该___。" },
+        { en: "In my opinion, the best way to communicate depends on ___.", cn: "在我看来，最好的沟通方式取决于___。" }
+      ],
+      groupA: [
+        {
+          title: "How I Communicate with My Friends",
+          text: "There are many ways to communicate with others, such as calling, texting and chatting face to face. I prefer sending messages because it allows me to think carefully before I say something, especially when I feel nervous. Compared with writing letters, texting is quicker and more convenient, since my friends can reply within seconds. However, talking face to face makes people feel closer and warmer, because they can see each other's smiles and expressions. Whenever I have something important to say, I usually choose to talk to my friend in person instead of sending a long message. Good communication helps us understand each other better and avoid misunderstandings that might hurt a friendship. Although technology makes communication easier, we should still spend time talking with family and friends without looking at our phones. In my opinion, the best way to communicate depends on the situation, but nothing can truly replace a warm smile and a listening ear.",
+          cn: "有很多方式可以和别人交流，比如打电话、发短信和面对面聊天。我更喜欢发消息，因为它能让我在说话之前仔细思考，尤其是当我感到紧张的时候。和写信相比，发短信更快更方便，因为我的朋友能在几秒钟内回复。然而，面对面交谈能让人感到更亲近、更温暖，因为他们能看到彼此的笑容和表情。每当我有重要的事情要说时，我通常会选择当面和朋友谈，而不是发一条长消息。良好的沟通能帮助我们更好地理解彼此，并避免可能伤害友谊的误解。虽然科技让沟通变得更容易，但我们仍然应该花时间和家人朋友交谈，而不是只盯着手机。在我看来，最好的沟通方式取决于具体情况，但没有什么能真正代替一个温暖的微笑和一双倾听的耳朵。",
+          html: "<p>There are many ways to communicate with others, such as calling, texting and chatting face to face. <mark data-n=\"1\">I prefer sending messages because it allows me to think carefully before I say something, especially when I feel nervous.</mark> Compared with writing letters, texting is quicker and more convenient, since my friends can reply within seconds. <mark data-n=\"2\">However, talking face to face makes people feel closer and warmer, because they can see each other's smiles and expressions.</mark> Whenever I have something important to say, I usually choose to talk to my friend in person instead of sending a long message. Good communication helps us understand each other better and avoid misunderstandings that might hurt a friendship. <mark data-n=\"3\">Although technology makes communication easier, we should still spend time talking with family and friends without looking at our phones.</mark> In my opinion, the best way to communicate depends on the situation, but nothing can truly replace a warm smile and a listening ear.</p>",
+          notes: [
+        { n: 1, text: "用“allow sb to do sth”结构说明原因，比直接说“I like...”更具体、更有逻辑。" },
+        { n: 2, text: "用使役动词make加宾语补足语（make people feel...），并用because补充原因，描述感受更自然。" },
+        { n: 3, text: "用although引导让步状语从句，加without doing表伴随状语，强调在科技便利下仍要坚持的价值。" }
+          ]
+        },
+        {
+          title: "The Power of a Simple Conversation",
+          text: "There are many ways to communicate with others, but I believe a simple face-to-face conversation can be more powerful than any message. I prefer talking directly to my classmates because it allows me to notice their feelings through their tone and expression. Compared with a quick text, a real conversation is slower, but it often helps us understand each other more deeply. However, talking on the phone makes people feel connected even when they live far apart from each other. Whenever my grandmother calls me, I usually stop whatever I am doing to listen carefully to her stories. Good communication helps us build trust and avoid misunderstandings that silence or short messages sometimes cause. Although technology makes communication easier than ever before, we should still learn to listen patiently instead of just replying quickly. In my opinion, the best way to communicate depends on who we are talking to, but kindness always matters the most.",
+          cn: "有很多方式可以和别人交流，但我相信一次简单的面对面谈话可能比任何消息都更有力量。我更喜欢直接和同学交谈，因为这能让我通过语气和表情察觉他们的感受。和快速发短信相比，真正的交谈更慢，但它往往能帮助我们更深入地理解彼此。然而，打电话能让人即使相隔很远也感到彼此的联系。每当奶奶给我打电话，我通常会放下手头正在做的一切，认真听她讲故事。良好的沟通能帮助我们建立信任，并避免有时沉默或简短消息造成的误解。虽然科技让沟通比以往任何时候都更容易，但我们仍然应该学会耐心倾听，而不是只是匆匆回复。在我看来，最好的沟通方式取决于我们在和谁交流，但善意永远是最重要的。",
+          html: "<p>There are many ways to communicate with others, but I believe a simple face-to-face conversation can be more powerful than any message. I prefer talking directly to my classmates because it allows me to notice their feelings through their tone and expression. <mark data-n=\"1\">Compared with a quick text, a real conversation is slower, but it often helps us understand each other more deeply.</mark> However, talking on the phone makes people feel connected even when they live far apart from each other. <mark data-n=\"2\">Whenever my grandmother calls me, I usually stop whatever I am doing to listen carefully to her stories.</mark> Good communication helps us build trust and avoid misunderstandings that silence or short messages sometimes cause. <mark data-n=\"3\">Although technology makes communication easier than ever before, we should still learn to listen patiently instead of just replying quickly.</mark> In my opinion, the best way to communicate depends on who we are talking to, but kindness always matters the most.</p>",
+          notes: [
+        { n: 1, text: "用“compared with...”进行对比开头，是比较类句子常用且地道的表达方式。" },
+        { n: 2, text: "用whenever和whatever两个从句叠加使用，句子结构紧凑而丰富，是很高级的加分句式。" },
+        { n: 3, text: "用than ever before强调程度加深，并用instead of doing对比两种做法，结尾很有说服力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "Letters versus Phone Calls",
+          en: "There are many ways to communicate with others, such as writing letters and making phone calls. I prefer writing letters sometimes because it allows me to express my feelings more carefully and slowly. Compared with letters, phone calls are quicker and more convenient, especially when I need an answer right away. However, talking on the phone makes people feel closer, since they can hear each other's voice and tone. Whenever my cousin moves to a new city, we usually keep in touch through video calls every weekend. Good communication helps us stay close to our family even when we are far apart. In my opinion, the best way to communicate depends on how much time we have and how important the message is.",
+          cn: "有很多方式可以和别人交流，比如写信和打电话。我有时更喜欢写信，因为它能让我更细心、更缓慢地表达自己的感受。和写信相比，打电话更快更方便，尤其是当我需要立刻得到答案时。然而，打电话能让人感到更亲近，因为他们能听到彼此的声音和语气。每当表哥搬到一个新城市，我们通常每个周末都通过视频通话保持联系。良好的沟通能帮助我们即使相隔很远也能和家人保持亲密。在我看来，最好的沟通方式取决于我们有多少时间以及消息有多重要。"
+        },
+        {
+          title: "Communicating Through Social Media",
+          en: "There are many ways to communicate with others nowadays, and social media has become one of the most popular choices. I prefer using social media because it allows me to share photos and news with many friends at the same time. Compared with phone calls, social media is quicker when I only need to share small updates. However, talking face to face still makes people feel more sincere and warm than any online chat. Whenever I meet my friends after school, we usually talk in person instead of just sending messages. Although technology makes communication easier, we should still remember to spend real time with the people we care about.",
+          cn: "如今有很多方式可以和别人交流，社交媒体已经成为最受欢迎的方式之一。我更喜欢使用社交媒体，因为它能让我同时和很多朋友分享照片和消息。和打电话相比，当我只需要分享一些小更新时，社交媒体更快捷。然而，面对面交谈仍然比任何网上聊天都更能让人感到真诚和温暖。每当放学后见到朋友，我们通常会当面交谈，而不是只发消息。虽然科技让沟通变得更容易，但我们仍然应该记得花真正的时间陪伴我们在乎的人。"
+        }
+      ]
+    },
     vocab: [
       { word: "professor", pos: "n.", phonetic: "/pɹəˈfɛsə/", meaning: "教授", example: "Jason: Professor, thanks for the helpful speech on communication. I have a question. Sometimes my friends and I argue but don't know how to make up. What's the best way to communicate in this situation?", exampleCn: "教授，谢谢您关于沟通的有益演讲。我有个问题。有时我和朋友们会争吵，却不知道怎么和好。在这种情况下，最好的沟通方式是什么？" },
       { word: "speech", pos: "n.", phonetic: "/ˈspiːtʃ/", meaning: "演讲；讲话", example: "Jason: Professor, thanks for the helpful speech on communication. I have a question. Sometimes my friends and I argue but don't know how to make up. What's the best way to communicate in this situation?", exampleCn: "教授，谢谢您关于沟通的有益演讲。我有个问题。有时我和朋友们会争吵，却不知道怎么和好。在这种情况下，最好的沟通方式是什么？" },

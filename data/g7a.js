@@ -4,6 +4,54 @@
     id: "s1",
     title: "Starter Unit 1 Hello!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Hello! My name is ___.", cn: "你好！我的名字是___。" },
+        { en: "Hi! I'm ___. Nice to meet you.", cn: "嗨！我是___。很高兴认识你。" },
+        { en: "I am ___ years old.", cn: "我今年___岁。" },
+        { en: "This is my new friend, ___.", cn: "这是我的新朋友，___。" },
+        { en: "Can you spell your name, please? It's ___.", cn: "你能拼一下你的名字吗？是___。" },
+        { en: "You can call me ___.", cn: "你可以叫我___。" },
+        { en: "I'm fine, thank you. And you, ___?", cn: "我很好，谢谢。你呢，___？" },
+        { en: "Good morning, ___! Nice to see you again.", cn: "早上好，___！很高兴再次见到你。" }
+      ],
+      groupA: [
+        {
+          title: "A New Friend at School",
+          text: "Hello! My name is Li Hua. I am twelve years old. Today is my first day at a new school, and I am a little nervous. In the morning, I meet a friendly boy at the school gate. He says, \"Hi! My name is Chen Jie. Nice to meet you.\" I say, \"Nice to meet you too, Chen Jie.\" Then he asks, \"How do you spell your name?\" I say, \"L-I, Li, H-U-A, Hua.\" Chen Jie smiles and says, \"That's easy to remember.\" He takes me to our classroom and says, \"This is my good friend, Wang Fang.\" Wang Fang waves and says, \"Hello, Li Hua! Welcome to our class.\" I feel happy and say, \"Thank you! I'm glad to meet you both.\" By lunchtime, I already have two new friends. I think this school is going to be great.",
+          cn: "你好！我的名字是李华。我今年十二岁。今天是我在新学校的第一天，我有点紧张。早上，我在校门口遇到一个友好的男孩。他说：“嗨！我叫陈杰，很高兴认识你。”我说：“我也很高兴认识你，陈杰。”接着他问：“你的名字怎么拼？”我说：“L-I，李，H-U-A，华。”陈杰笑着说：“这个很好记。”他带我去教室，说：“这是我的好朋友王芳。”王芳挥挥手说：“你好，李华！欢迎来到我们班。”我很开心，说：“谢谢！很高兴认识你们俩。”到午饭时间，我已经交到了两个新朋友。我觉得这所学校会很棒。",
+          html: "<p>Hello! My name is Li Hua. I am twelve years old. Today is my first day at a new school, and I am a little nervous.</p><p>In the morning, I meet a friendly boy at the school gate. He says, \"Hi! My name is Chen Jie. Nice to meet you.\" I say, \"Nice to meet you too, Chen Jie.\" <mark data-n=\"1\">Then he asks, \"How do you spell your name?\"</mark> I say, \"L-I, Li, H-U-A, Hua.\" Chen Jie smiles and says, \"That's easy to remember.\"</p><p>He takes me to our classroom and says, <mark data-n=\"2\">\"This is my good friend, Wang Fang.\"</mark> Wang Fang waves and says, \"Hello, Li Hua! Welcome to our class.\" <mark data-n=\"3\">I feel happy and say, \"Thank you! I'm glad to meet you both.\"</mark></p><p>By lunchtime, I already have two new friends. I think this school is going to be great.</p>",
+          notes: [
+            { n: 1, text: "用一般现在时描述动作并直接引用对话内容（间接转为直接引语的写法），使叙述更生动、更真实。" },
+            { n: 2, text: "This is my good friend, ___. 是介绍他人的经典句型，可直接套用在自我介绍类作文中。" },
+            { n: 3, text: "两个简单句用 and 连接，表达情绪和致谢，是初一写作中最常用、最安全的并列句结构。" }
+          ]
+        },
+        {
+          title: "Saying Hello to Peter",
+          text: "Hi there! I'm Wang Fang, and I'm thirteen years old. This morning, a new student named Peter comes to our classroom. He looks shy, so I walk up to him and say, \"Hello! My name is Wang Fang. What's your name?\" He says, \"Hi, I'm Peter.\" I ask, \"Can you spell your name, please?\" He says, \"P-E-T-E-R, Peter.\" I say, \"Nice name! You can call me Fang.\" Peter smiles for the first time. Then our teacher comes in and says, \"Good morning, class!\" We all say, \"Good morning!\" After class, I ask Peter, \"How are you feeling now?\" He says, \"I'm fine, thank you. I feel much better.\" I am happy that a simple hello can make a new friend feel welcome. I hope Peter and I can be close friends this year.",
+          cn: "嗨！我是王芳，今年十三岁。今天早上，一个叫彼得的新同学来到我们班。他看起来有点害羞，所以我走过去对他说：“你好！我叫王芳，你叫什么名字？”他说：“嗨，我是彼得。”我问：“你能拼一下你的名字吗？”他说：“P-E-T-E-R，彼得。”我说：“名字真好听！你可以叫我芳。”彼得第一次露出了笑容。接着老师走进来说：“同学们早上好！”我们都说：“老师早上好！”下课后，我问彼得：“你现在感觉怎么样？”他说：“我很好，谢谢，感觉好多了。”我很开心，一句简单的问候能让新朋友感到被欢迎。我希望彼得和我今年能成为好朋友。",
+          html: "<p>Hi there! I'm Wang Fang, and I'm thirteen years old. This morning, a new student named Peter comes to our classroom. He looks shy, so I walk up to him and say, \"Hello! My name is Wang Fang. What's your name?\" He says, \"Hi, I'm Peter.\"</p><p><mark data-n=\"1\">I ask, \"Can you spell your name, please?\"</mark> He says, \"P-E-T-E-R, Peter.\" I say, \"Nice name! You can call me Fang.\" Peter smiles for the first time.</p><p>Then our teacher comes in and says, \"Good morning, class!\" We all say, \"Good morning!\" <mark data-n=\"2\">After class, I ask Peter, \"How are you feeling now?\"</mark> He says, \"I'm fine, thank you. I feel much better.\"</p><p><mark data-n=\"3\">I am happy that a simple hello can make a new friend feel welcome.</mark> I hope Peter and I can be close friends this year.</p>",
+          notes: [
+            { n: 1, text: "Can you ...? 句型表示礼貌请求，比直接命令更有礼貌，适合用在与新朋友的对话中。" },
+            { n: 2, text: "用 After class 作时间状语开头，交代动作发生的时间顺序，使记叙更有条理。" },
+            { n: 3, text: "that 引导宾语从句，表达自己的感受和看法，是提升句子层次的常用写法。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My First Week at School",
+          en: "Hello! My name is Chen Jie. I am twelve years old. I am a student at No. 1 Middle School. This is my first week here, and I am meeting many new classmates every day. Yesterday, I met a boy named Tony. He said, \"Hi! Nice to meet you.\" I said, \"Nice to meet you too.\" Then he asked me how to spell my name, and I told him C-H-E-N, Chen, J-I-E, Jie. He told me his name too, and we talked about our hobbies and our families. We both laughed a lot and became friends very quickly. I think saying hello with a smile is the easiest way to make new friends at a new school.",
+          cn: "你好！我叫陈杰，今年十二岁。我是一中的学生。这是我来这里的第一周，我每天都在认识许多新同学。昨天，我认识了一个叫托尼的男孩。他说：“嗨！很高兴认识你。”我说：“我也很高兴认识你。”接着他问我名字怎么拼，我告诉他C-H-E-N，陈，J-I-E，杰。他也告诉了我他的名字，我们聊了彼此的爱好和家人。我们俩都笑了很多次，很快就成了朋友。我觉得带着微笑说你好，是在新学校交新朋友最简单的方法。"
+        },
+        {
+          title: "Say Hello First!",
+          en: "Hi! I'm Helen. I'm thirteen years old, and I study in Class Two at a new middle school. Every morning, I say, \"Good morning!\" to my classmates and teachers, and most of them say it back with a smile. On my first day, Yaming said, \"Hi, Helen. How are you?\" I said, \"I'm fine, thank you. And you?\" He said, \"I'm great, thanks!\" Then we talked about our favourite subjects and sports, and soon we became best friends. Now I always remind new students, \"Don't be shy. Just say hello first, and you will make a friend in no time!\"",
+          cn: "嗨！我是海伦。我十三岁，在一所新中学的二班学习。每天早上，我都会对同学和老师说：“早上好！”他们中大多数人也会微笑着回应我。在我第一天来的时候，亚明说：“嗨，海伦，你好吗？”我说：“我很好，谢谢，你呢？”他说：“我很好，谢谢！”接着我们聊了各自最喜欢的科目和运动，很快就成了最好的朋友。现在我总是提醒新同学：“别害羞，先打个招呼，你很快就会交到朋友！”"
+        }
+      ]
+    },
     vocab: [
       { word: "morning", pos: "n.", phonetic: "/ˈmɔːnɪŋ/", meaning: "早晨；上午", example: "Teng Fei: Good morning.", exampleCn: "早上好。" },
       { word: "name", pos: "n.", phonetic: "/neɪm/", meaning: "名字", example: "Teng Fei: May I have your name?", exampleCn: "请问你叫什么名字？" },
@@ -215,6 +263,54 @@
     id: "s2",
     title: "Starter Unit 2 Keep Tidy!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Look at my ___. It's ___ (colour).", cn: "看我的___。它是___色的。" },
+        { en: "Where is my ___? Is it on the ___?", cn: "我的___在哪里？它在___上面吗？" },
+        { en: "Please keep your room tidy and put your ___ away.", cn: "请保持房间整洁，把你的___收好。" },
+        { en: "My ___ is red, and my ___ is blue.", cn: "我的___是红色的，我的___是蓝色的。" },
+        { en: "I can't find my ___. Can you help me look for it?", cn: "我找不到我的___了。你能帮我找找吗？" },
+        { en: "Every evening, I put my things in the right place.", cn: "每天晚上，我都把东西放在正确的位置。" },
+        { en: "A tidy room makes me feel happy and relaxed.", cn: "整洁的房间让我感到开心和放松。" },
+        { en: "From now on, I will keep my things in good order.", cn: "从现在起，我会把我的东西整理得井井有条。" }
+      ],
+      groupA: [
+        {
+          title: "How I Learned to Keep My Room Tidy",
+          text: "Last Sunday, my room was very messy. My books, my pens, and my bags were everywhere. I could not find my green schoolbag, and I was late for school. My mother said, \"Please keep your room tidy.\" I felt a little sad, so I decided to make a change. First, I put my black pens and my blue ruler into a small box. Then I put my red notebook and my yellow schoolbag on the shelf. Next, I put my white shoes under the bed in a neat row. It took me thirty minutes, but my room looked much better after that. Now every evening before I go to bed, I spend five minutes putting things back in the right place. My mother says my room is tidy now, and I feel proud of myself. I never lose my things anymore, and I am never late for school again.",
+          cn: "上周日，我的房间非常乱。我的书、笔和书包到处都是。我找不到我的绿色书包，上学迟到了。妈妈说：“请把房间整理整洁。”我感到有点难过，于是决定做出改变。首先，我把黑色的笔和蓝色的尺子放进一个小盒子里。然后我把红色笔记本和黄色书包放在架子上。接着，我把白色的鞋子整齐地放在床底下排成一排。虽然花了三十分钟，但之后我的房间看起来好多了。现在每天晚上睡觉前，我都会花五分钟把东西放回原处。妈妈说我的房间现在整洁了，我为自己感到骄傲。我再也不会丢东西了，也再也没有上学迟到过。",
+          html: "<p>Last Sunday, my room was very messy. My books, my pens, and my bags were everywhere. I could not find my green schoolbag, and I was late for school. My mother said, \"Please keep your room tidy.\" I felt a little sad, so I decided to make a change.</p><p>First, I put my black pens and my blue ruler into a small box. Then I put my red notebook and my yellow schoolbag on the shelf. <mark data-n=\"1\">Next, I put my white shoes under the bed in a neat row.</mark> It took me thirty minutes, but my room looked much better after that.</p><p><mark data-n=\"2\">Now every evening before I go to bed, I spend five minutes putting things back in the right place.</mark> My mother says my room is tidy now, and I feel proud of myself.</p><p><mark data-n=\"3\">I never lose my things anymore, and I am never late for school again.</mark></p>",
+          notes: [
+            { n: 1, text: "用 next 连接动作顺序，把整理房间的几个步骤有条理地呈现，是说明文常用的衔接词。" },
+            { n: 2, text: "before 引导时间状语从句，说明动作发生的具体时间点，句子更完整、更具体。" },
+            { n: 3, text: "两个由 and 连接的否定句并列，强调改变带来的两个好结果，结构工整。" }
+          ]
+        },
+        {
+          title: "A Plan for My Tidy Desk",
+          text: "My desk used to be a big problem for me. There were orange pencils, a purple eraser, and many pieces of paper all mixed together on it. One day, I could not find my black pen before an English test, and I felt very worried. After that day, I made a simple plan to keep my desk tidy. Every morning, I put my pens and pencils in a small box on the left side of the desk. I put my books in a pile on the right side, from big to small. I also clean my desk every Friday afternoon after class. With this plan, I can always find my things quickly, and I never worry about being late again. My classmates often say that my desk looks the neatest in the whole class, and I am always happy to hear that.",
+          cn: "我的书桌以前一直是个大问题。上面混着橙色的铅笔、紫色的橡皮和许多张纸。有一天，英语考试前我找不到我的黑色钢笔，感到非常担心。那天以后，我制定了一个简单的计划来保持书桌整洁。每天早上，我把钢笔和铅笔放进书桌左边的一个小盒子里。我把书从大到小摞在右边。我还会在每周五放学后打扫一次书桌。有了这个计划，我总能很快找到东西，再也不用担心迟到了。同学们常说我的书桌是全班最整洁的，听到这话我总是很开心。",
+          html: "<p>My desk used to be a big problem for me. There were orange pencils, a purple eraser, and many pieces of paper all mixed together on it. One day, I could not find my black pen before an English test, and I felt very worried.</p><p>After that day, I made a simple plan to keep my desk tidy. <mark data-n=\"1\">Every morning, I put my pens and pencils in a small box on the left side of the desk.</mark> I put my books in a pile on the right side, from big to small. I also clean my desk every Friday afternoon after class.</p><p><mark data-n=\"2\">With this plan, I can always find my things quickly, and I never worry about being late again.</mark> <mark data-n=\"3\">My classmates often say that my desk looks the neatest in the whole class, and I am always happy to hear that.</mark></p>",
+          notes: [
+            { n: 1, text: "every morning + 动作，表示习惯性动作，用一般现在时，体现规律的整理习惯。" },
+            { n: 2, text: "with this plan 作状语开头，说明方法带来的结果；用 and 连接两个结果句，层次清楚。" },
+            { n: 3, text: "that 引导宾语从句，转述同学的评价，使表达更客观、更有说服力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Tidy School Bag",
+          en: "My name is Wu Jun, and I want to tell you how I keep my school bag tidy. In my bag, I have a blue pencil case, a green notebook, a black water bottle, and a small bag for my gym clothes. Every evening, I check my bag and take out things I do not need for tomorrow. Then I put in my homework and my books for the next day, and I check my timetable to make sure I do not forget anything important. I always put my pencil case in the front pocket, so I can find my pens quickly in class. This small habit saves me a lot of time every morning and helps me feel ready for school.",
+          cn: "我叫吴军，我想告诉你我是怎么保持书包整洁的。我的书包里有一个蓝色铅笔盒、一个绿色笔记本、一个黑色水壶，还有一个装体育服的小袋子。每天晚上，我都会检查书包，把明天不需要的东西拿出来，然后放进第二天要用的作业和书本，并且检查课程表，确保没有忘记任何重要的东西。我总是把铅笔盒放在前面的口袋里，这样我在课堂上就能很快找到我的笔。这个小习惯每天早上都能帮我节省很多时间，也让我感觉为上学做好了准备。"
+        },
+        {
+          title: "A Tidy Classroom for Everyone",
+          en: "I am Lily. My classroom used to be very untidy after lunch, with desks, chairs, and rubbish everywhere. Our teacher asked us to keep the classroom tidy, so our class made some simple rules together. We put our chairs under the desks after class, and we put rubbish in the grey bin by the door. We also take turns to clean the blackboard and water the plants every day. Boys and girls both help with the work, so no one feels tired, and our teacher is very pleased with us. Now our classroom always looks neat and comfortable, and everyone enjoys studying here every single day.",
+          cn: "我是莉莉。我们的教室以前午饭后总是很乱，桌子、椅子和垃圾到处都是。老师要求我们保持教室整洁，于是我们班一起制定了一些简单的规则。下课后，我们把椅子放回桌子下面，把垃圾放进门边的灰色垃圾桶。我们还每天轮流擦黑板和给植物浇水。男生女生都一起帮忙，所以没有人觉得累，老师也对我们感到非常满意。现在我们的教室总是看起来整洁舒适，大家每天都喜欢在这里学习。"
+        }
+      ]
+    },
     vocab: [
       { word: "cap", pos: "n.", phonetic: "/kæp/", meaning: "帽子（便帽）", example: "Ella: Mum, I can't find my new cap.", exampleCn: "妈妈，我找不到我的新帽子了。" },
       { word: "find", pos: "v.", phonetic: "/faɪnd/", meaning: "找到；发现", example: "Ella: Mum, I can't find my new cap.", exampleCn: "妈妈，我找不到我的新帽子了。" },
@@ -475,6 +571,54 @@
     id: "s3",
     title: "Starter Unit 3 Welcome!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Welcome to our school, ___!", cn: "欢迎来到我们学校，___！" },
+        { en: "There are ___ (number) students in our class.", cn: "我们班有___个学生。" },
+        { en: "Can you count from A to Z? Yes, I can.", cn: "你能从A数到Z吗？是的，我能。" },
+        { en: "My phone number is ___.", cn: "我的电话号码是___。" },
+        { en: "Let me show you around our classroom.", cn: "让我带你参观一下我们的教室。" },
+        { en: "We have ___ (number) windows and ___ (number) doors in our room.", cn: "我们教室有___扇窗户和___扇门。" },
+        { en: "If you have any questions, please ask me.", cn: "如果你有任何问题，请问我。" },
+        { en: "I am sure you will enjoy your time here.", cn: "我相信你会喜欢在这里的时光。" }
+      ],
+      groupA: [
+        {
+          title: "Welcoming Jim on His First Day",
+          text: "Today a new student named Jim comes to our class. Our teacher says, \"Welcome to our school, Jim!\" and all of us clap for him. I am chosen to help Jim, so I say, \"Hello, Jim! Let me show you around our classroom.\" First, I count the seats for him: \"There are forty-five students in our class, so we have forty-five seats.\" Then I point to the shelf and say, \"We have twenty-six books here, from A to Z, like the alphabet.\" Jim laughs and says that is easy to remember. Next, I give him my phone number and say, \"If you have any questions, please call me.\" Jim says, \"Thank you so much! You are very kind.\" At the end of the day, Jim says he already feels at home in our class. I am happy that I can help a new friend feel welcome on his very first day. If every student gets a warm welcome like this, our school will always feel like a big, friendly family.",
+          cn: "今天一个叫吉姆的新同学来到我们班。老师说：“欢迎来到我们学校，吉姆！”我们都为他鼓掌。我被选中去帮助吉姆，于是我说：“你好，吉姆！让我带你参观一下我们的教室。”首先，我为他数了数座位：“我们班有四十五个学生，所以我们有四十五个座位。”接着我指着书架说：“我们这里有二十六本书，从A到Z，就像字母表一样。”吉姆笑着说这很好记。然后，我把我的电话号码给他，说：“如果你有任何问题，请打电话给我。”吉姆说：“非常感谢！你真好。”一天结束时，吉姆说他已经感觉在我们班很自在了。我很开心能帮助一个新朋友在他的第一天就感到受欢迎。如果每个学生都能得到这样温暖的欢迎，我们的学校就会永远像一个温馨的大家庭。",
+          html: "<p>Today a new student named Jim comes to our class. Our teacher says, \"Welcome to our school, Jim!\" and all of us clap for him. I am chosen to help Jim, so I say, \"Hello, Jim! Let me show you around our classroom.\"</p><p><mark data-n=\"1\">First, I count the seats for him: \"There are forty-five students in our class, so we have forty-five seats.\"</mark> Then I point to the shelf and say, \"We have twenty-six books here, from A to Z, like the alphabet.\" Jim laughs and says that is easy to remember.</p><p>Next, I give him my phone number and say, \"If you have any questions, please call me.\" Jim says, \"Thank you so much! You are very kind.\"</p><p>At the end of the day, Jim says he already feels at home in our class. <mark data-n=\"2\">I am happy that I can help a new friend feel welcome on his very first day.</mark> <mark data-n=\"3\">If every student gets a warm welcome like this, our school will always feel like a big, friendly family.</mark></p>",
+          notes: [
+            { n: 1, text: "用冒号引出具体数字说明，再加上 so 表示结果，使信息表达清楚、有逻辑。" },
+            { n: 2, text: "that 引导宾语从句，表达自己的感受，是常见的提升句子层次的写法。" },
+            { n: 3, text: "if 引导条件状语从句，结尾用一个带比喻（like a big, friendly family）的句子总结全文，升华主题。" }
+          ]
+        },
+        {
+          title: "Showing Kate Around Our Class",
+          text: "Hello! My name is Amy, and I am the class monitor. Today I welcome a new girl called Kate to our class. I say, \"Welcome to our school, Kate! Can you count from one to ten in English?\" Kate smiles and counts quickly: \"One, two, three, four, five, six, seven, eight, nine, ten.\" I say, \"Great job! Now let me tell you some facts about our class. There are six rows of desks and thirty students in total.\" Kate asks, \"How many teachers do we have?\" I answer, \"We have twelve teachers for different subjects.\" Then I write my phone number on a piece of paper and say, \"If you have any questions, please ask me.\" Kate says, \"Thank you, Amy. I am sure I will enjoy my time here.\" By the end of the morning, Kate already knows the names of five new classmates.",
+          cn: "你好！我叫艾米，我是班长。今天我欢迎一个叫凯特的新女孩来到我们班。我说：“欢迎来到我们学校，凯特！你能用英语从一数到十吗？”凯特笑着很快数了起来：“一、二、三、四、五、六、七、八、九、十。”我说：“真棒！现在让我告诉你一些关于我们班的情况。我们有六排桌子，一共三十个学生。”凯特问：“我们有多少位老师？”我回答：“我们有十二位教不同科目的老师。”接着我把电话号码写在一张纸上，说：“如果你有任何问题，请问我。”凯特说：“谢谢你，艾米。我相信我会喜欢在这里的时光。”到上午结束时，凯特已经记住了五个新同学的名字。",
+          html: "<p>Hello! My name is Amy, and I am the class monitor. Today I welcome a new girl called Kate to our class. I say, \"Welcome to our school, Kate! Can you count from one to ten in English?\" Kate smiles and counts quickly: \"One, two, three, four, five, six, seven, eight, nine, ten.\"</p><p>I say, \"Great job! Now let me tell you some facts about our class. <mark data-n=\"1\">There are six rows of desks and thirty students in total.\"</mark> Kate asks, \"How many teachers do we have?\" I answer, \"We have twelve teachers for different subjects.\"</p><p>Then I write my phone number on a piece of paper and say, <mark data-n=\"2\">\"If you have any questions, please ask me.\"</mark> Kate says, \"Thank you, Amy. <mark data-n=\"3\">I am sure I will enjoy my time here.\"</mark></p><p>By the end of the morning, Kate already knows the names of five new classmates.</p>",
+          notes: [
+            { n: 1, text: "There be 句型并列两个数量信息（desks 和 students），用 and 连接，表达简洁清晰。" },
+            { n: 2, text: "if 引导条件状语从句，表示“如果……就……”，是提供帮助时的常用礼貌表达。" },
+            { n: 3, text: "I am sure (that) + 从句，表达确信的语气，比单纯说 I like it 更正式、更有把握。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "Welcome to Sunshine Middle School",
+          en: "Welcome to Sunshine Middle School! My name is Liu Tao, and I am happy to show you around. Our school has thirty classrooms and one big library, plus a large playground for sports. There are about twelve hundred students and ninety teachers here. Every classroom has forty-eight seats, four rows of windows, and two doors. If you want to join a club, you can ask the teachers in the office, because we have music clubs, art clubs, and sports clubs. If you have any questions about your classes, please feel free to ask me. I am sure you will enjoy your time at our school.",
+          cn: "欢迎来到阳光中学！我叫刘涛，我很乐意带你四处看看。我们学校有三十间教室和一个大图书馆，还有一个供体育活动用的大操场。这里大约有一千二百名学生和九十位老师。每间教室有四十八个座位、四排窗户和两扇门。如果你想加入社团，可以去办公室问老师，因为我们有音乐社团、美术社团和体育社团。如果你对课程有任何疑问，请随时问我。我相信你会喜欢在我们学校的时光。"
+        },
+        {
+          title: "Getting to Know Class Three",
+          en: "Hi, new friend! My name is Mei, and I want to tell you about our class. There are forty students in Class Three: twenty-two boys and eighteen girls. Our classroom has three rows of desks and one big blackboard. We also have a small bookshelf with over sixty books on it, and most of them are about science and sport. My phone number is on the card I gave you, so you can call me if you need help with your homework. Let me show you around the playground after class. I am sure you will make many friends here very soon.",
+          cn: "嗨，新朋友！我叫美，我想告诉你一些关于我们班的情况。三班有四十个学生：二十二个男生，十八个女生。我们的教室有三排桌子和一块大黑板。我们还有一个小书架，上面有六十多本书，大多是关于科学和运动的。我的电话号码在我给你的卡片上，如果你做作业需要帮助可以打给我。放学后让我带你去操场看看。我相信你很快就会在这里交到很多朋友。"
+        }
+      ]
+    },
     vocab: [
       { word: "farm", pos: "n.", phonetic: "/fɑːɹm/", meaning: "农场", example: "This is my uncle's farm.", exampleCn: "这是我叔叔的农场。" },
       { word: "uncle", pos: "n.", phonetic: "/ˈʌŋ.kəl/", meaning: "叔叔；舅舅", example: "This is my uncle's farm.", exampleCn: "这是我叔叔的农场。" },
@@ -1111,6 +1255,54 @@
     id: 2,
     title: "Unit 2 We're Family!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "This is a photo of my family. There are ___ people in it.", cn: "这是一张我家的照片。照片里有___个人。" },
+        { en: "My father's brother is my ___, and his wife is my ___.", cn: "我爸爸的兄弟是我的___，他的妻子是我的___。" },
+        { en: "These are my grandparents. They are my father's parents.", cn: "这些是我的祖父母，他们是我爸爸的父母。" },
+        { en: "Is this your ___? Yes, he/she is my ___.", cn: "这是你的___吗？是的，他/她是我的___。" },
+        { en: "I love my family because we always help each other.", cn: "我爱我的家人，因为我们总是互相帮助。" },
+        { en: "My cousin and I are the same age, and we are close friends.", cn: "我表哥（或表妹）和我同岁，我们是亲密的朋友。" },
+        { en: "On weekends, my whole family gets together for dinner.", cn: "周末，我们全家人会聚在一起吃饭。" },
+        { en: "I am proud of my family, especially my ___.", cn: "我为我的家庭感到骄傲，尤其是我的___。" }
+      ],
+      groupA: [
+        {
+          title: "My Family of Seven",
+          text: "This is a photo of my family. There are seven people in it: my grandparents, my parents, my brother, my little sister and me. My grandfather is seventy years old, but he is still very strong. He likes growing vegetables in the garden every morning. My grandmother is kind and gentle, and she always makes delicious dumplings for us on weekends. My father is a doctor, and my mother is a teacher. They work hard every day, but they always find time to talk with us after dinner. My brother is fifteen, and he is good at playing basketball. My little sister is only five, and she loves singing and dancing around the house. As for me, I enjoy reading books and helping my grandmother in the kitchen. We are not a big family, but we are a happy one, and I feel lucky to have them all.",
+          cn: "这是一张我家的照片。照片里有七个人：我的祖父母、父母、哥哥、妹妹和我。我爷爷七十岁了，但身体依然很硬朗。他喜欢每天早上在花园里种蔬菜。我奶奶和蔼可亲，周末总是给我们做美味的饺子。我爸爸是医生，我妈妈是老师。他们每天工作都很辛苦，但总会抽时间在晚饭后和我们聊天。我哥哥十五岁，擅长打篮球。我妹妹只有五岁，喜欢在家里又唱又跳。至于我，我喜欢看书，还喜欢在厨房帮奶奶的忙。我们家人不多，但我们很幸福，我觉得拥有他们所有人是一件很幸运的事。",
+          html: "<p>This is a photo of my family. There are seven people in it: my grandparents, my parents, my brother, my little sister and me.</p><p>My grandfather is seventy years old, but he is still very strong. <mark data-n=\"3\">He likes growing vegetables in the garden every morning.</mark> My grandmother is kind and gentle, and she always makes delicious dumplings for us on weekends.</p><p><mark data-n=\"1\">My father is a doctor, and my mother is a teacher.</mark> They work hard every day, but they always find time to talk with us after dinner. My brother is fifteen, and he is good at playing basketball.</p><p>My little sister is only five, and she loves singing and dancing around the house. As for me, I enjoy reading books and helping my grandmother in the kitchen. <mark data-n=\"2\">We are not a big family, but we are a happy one, and I feel lucky to have them all.</mark></p>",
+          notes: [
+            { n: 1, text: "两个简单句用 and 连接，分别介绍父母的职业，结构对称，表达简洁清楚。" },
+            { n: 2, text: "not...but... 表示转折对比，再用 and 连接一个表达感受的分句，层次丰富。" },
+            { n: 3, text: "like doing sth. 表示喜欢做某事（习惯性动作），用进行时态的动名词作宾语。" }
+          ]
+        },
+        {
+          title: "My Family and Our Story",
+          text: "Let me tell you about my family. We are a family of five: my parents, my twin brothers and me. My father works in a bank, and my mother is a nurse at the city hospital. Although they are busy, they never forget to join us for breakfast every morning. My twin brothers are only eight years old, but they already look very different: one is quiet and loves drawing, while the other is active and loves football. Sometimes they argue over small things, but they always make up before bedtime. My grandparents live in the countryside, and we visit them every summer holiday. Whenever we are all together, my grandmother tells us old stories about our family history. I love these moments the most, because they remind me how important family is to everyone.",
+          cn: "让我来告诉你关于我家的事情。我们一家五口：父母、一对双胞胎弟弟和我。我爸爸在银行工作，我妈妈是市医院的护士。虽然他们很忙，但从不会忘记每天早上和我们一起吃早饭。我的双胞胎弟弟只有八岁，但他们看起来已经很不一样了：一个安静，喜欢画画，另一个活泼，喜欢踢足球。有时他们会因为小事争吵，但睡觉前总会和好。我的祖父母住在乡下，我们每年暑假都去看望他们。每当我们全家人在一起的时候，奶奶就会给我们讲家里过去的故事。我最喜欢这些时刻，因为它们让我明白家庭对每个人来说有多重要。",
+          html: "<p>Let me tell you about my family. We are a family of five: my parents, my twin brothers and me. My father works in a bank, and my mother is a nurse at the city hospital. <mark data-n=\"1\">Although they are busy, they never forget to join us for breakfast every morning.</mark></p><p>My twin brothers are only eight years old, but they already look very different: <mark data-n=\"2\">one is quiet and loves drawing, while the other is active and loves football.</mark> Sometimes they argue over small things, but they always make up before bedtime.</p><p>My grandparents live in the countryside, and we visit them every summer holiday. Whenever we are all together, my grandmother tells us old stories about our family history. <mark data-n=\"3\">I love these moments the most, because they remind me how important family is to everyone.</mark></p>",
+          notes: [
+            { n: 1, text: "although 引导让步状语从句，表示“尽管……”，突出父母虽忙却仍重视陪伴家人。" },
+            { n: 2, text: "one...the other... 结构用来对比两个人（双胞胎），while 连接表示对比关系。" },
+            { n: 3, text: "whenever 引导时间状语从句，表示“每当……”；how 引导宾语从句，表达深刻感受。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Small but Happy Family",
+          en: "I come from a small family. There are four people in my family: my parents, my elder sister and me. My father likes playing chess, and my mother enjoys cooking Chinese food, especially noodles and dumplings. My elder sister is in high school, and she often helps me with my English homework after dinner. On weekends, we like to go for a walk in the park together, and sometimes we ride bikes along the river. My family is not rich, but we are always happy because we love and support each other. I think a happy family is the most important thing in life.",
+          cn: "我来自一个小家庭。我家有四口人：父母、姐姐和我。爸爸喜欢下棋，妈妈喜欢做中国菜，尤其是面条和饺子。我姐姐上高中，常常在晚饭后帮我做英语作业。周末，我们喜欢一起去公园散步，有时还会沿着河边骑自行车。我家不富裕，但我们总是很快乐，因为我们彼此相爱、互相支持。我认为幸福的家庭是人生中最重要的东西。"
+        },
+        {
+          title: "Our Sunday Family Time",
+          en: "My family has an interesting tradition. Every Sunday evening, all of us sit together and talk about our week. My mother shares news from her office, my father talks about his work, and my little brother always tells funny stories from school. I usually talk about my classes and my friends, and sometimes I show them my new drawings. After that, we watch a movie together as a family and share a big bowl of fruit. I think this simple tradition helps us stay close, even when we are all busy during the week. I hope we can keep this habit for many years.",
+          cn: "我家有一个有趣的传统。每个周日晚上，我们全家人都会坐在一起聊聊这一周的事情。妈妈分享她办公室的新闻，爸爸谈谈他的工作，我的小弟弟总会讲一些学校里有趣的故事。我通常会说说我的课程和朋友，有时还会给他们看我的新画作。之后，我们会一起看一部电影，还会分享一大碗水果。我觉得这个简单的传统能帮助我们保持亲密，即使我们这一周都很忙。我希望我们能把这个习惯保持很多年。"
+        }
+      ]
+    },
     vocab: [
       { word: "ping-pong bat", pos: "n.", phonetic: "/pɪŋ/", meaning: "乒乓球拍", example: "Peter: Thanks. Oh, these ping-pong bats are nice. Whose are they?", exampleCn: "谢谢。哦，这些乒乓球拍真不错。它们是谁的？" },
       { word: "whose", pos: "pron.", phonetic: "/huːz/", meaning: "谁的", example: "Peter: Thanks. Oh, these ping-pong bats are nice. Whose are they?", exampleCn: "谢谢。哦，这些乒乓球拍真不错。它们是谁的？" },
@@ -1411,6 +1603,54 @@
     id: 3,
     title: "Unit 3 My School",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Welcome to my school! It is big and beautiful.", cn: "欢迎来到我的学校！它又大又漂亮。" },
+        { en: "The library is on the ___ floor, next to the ___.", cn: "图书馆在第___层，在___旁边。" },
+        { en: "There is a playground behind our classroom building.", cn: "我们教学楼后面有一个操场。" },
+        { en: "In front of the school gate, there is a garden with many flowers.", cn: "校门前面有一个种满鲜花的花园。" },
+        { en: "My favourite place in school is the ___, because ___.", cn: "我在学校最喜欢的地方是___，因为___。" },
+        { en: "Our school has ___ (number) teaching buildings and one sports hall.", cn: "我们学校有___栋教学楼和一个体育馆。" },
+        { en: "Between the library and the canteen, there is a big tree.", cn: "图书馆和食堂之间有一棵大树。" },
+        { en: "I love my school because it is like a second home to me.", cn: "我爱我的学校，因为它就像我的第二个家。" }
+      ],
+      groupA: [
+        {
+          title: "A Tour of My School",
+          text: "Welcome to my school! It is big and beautiful, and I would like to show you around. When you walk through the school gate, you can see a garden with colourful flowers on your right. Behind the garden is our main teaching building, which has four floors. The classrooms are on the first and second floors, and the library is on the third floor, next to the computer room. There is a big, quiet reading room inside the library, and it is my favourite place in school, because I can read many interesting books there after class. Behind the teaching building, there is a large playground where we have P.E. classes and play sports games. On the left side of the playground, you can find our canteen, where we have lunch every day. I feel proud of my school, and I believe you will like it too once you see it with your own eyes.",
+          cn: "欢迎来到我的学校！它又大又漂亮，我想带你四处看看。走进校门，你能看到右边有一个开满五颜六色鲜花的花园。花园后面是我们的主教学楼，一共四层。教室在一楼和二楼，图书馆在三楼，在电脑室旁边。图书馆里有一个安静的大阅览室，是我在学校最喜欢的地方，因为我课后可以在那里读很多有趣的书。教学楼后面有一个大操场，我们在那里上体育课，也在那里做运动游戏。操场左边是我们的食堂，我们每天都在那里吃午饭。我为我的学校感到骄傲，我相信你亲眼看到它以后也会喜欢它的。",
+          html: "<p>Welcome to my school! It is big and beautiful, and I would like to show you around. When you walk through the school gate, you can see a garden with colourful flowers on your right.</p><p>Behind the garden is our main teaching building, which has four floors. <mark data-n=\"1\">The classrooms are on the first and second floors, and the library is on the third floor, next to the computer room.</mark> There is a big, quiet reading room inside the library, and it is my favourite place in school, because I can read many interesting books there after class.</p><p><mark data-n=\"2\">Behind the teaching building, there is a large playground where we have P.E. classes and play sports games.</mark> On the left side of the playground, you can find our canteen, where we have lunch every day.</p><p><mark data-n=\"3\">I feel proud of my school, and I believe you will like it too once you see it with your own eyes.</mark></p>",
+          notes: [
+            { n: 1, text: "用方位短语 on the first and second floors 并列楼层，再用 next to 具体说明图书馆的位置，信息清晰。" },
+            { n: 2, text: "there be 句型 + where 引导定语从句，描述操场的位置和用途，句子信息量大且自然。" },
+            { n: 3, text: "once 引导时间状语从句，表示“一旦……”，让结尾更有说服力。" }
+          ]
+        },
+        {
+          title: "Sunshine Middle School",
+          text: "My school is called Sunshine Middle School, and it is not far from my home. In front of the school, there is a tall gate with our school's name on it. As soon as you enter, you will see a round garden in the middle of the school with a big tree in the centre. Our teaching buildings are on both sides of the garden: Building A is for Grade Seven, and Building B is for Grade Eight and Grade Nine. The art room and the music room are on the top floor of Building A, where we have our favourite classes every week. Near the back gate, there is a sports hall, and students often play badminton or table tennis there after school. My classroom is on the second floor, between the teachers' office and the art room, so it is very convenient for me to ask teachers questions. I really enjoy studying in such a pleasant place.",
+          cn: "我的学校叫阳光中学，离我家不远。学校前面有一扇高大的校门，上面写着学校的名字。一进校门，你就会看到学校中央有一个圆形花园，花园中心有一棵大树。我们的教学楼分布在花园两侧：A楼是七年级的，B楼是八、九年级的。美术室和音乐室在A楼的顶层，我们每周都在那里上最喜欢的课。靠近后门的地方有一个体育馆，放学后同学们常常在那里打羽毛球或乒乓球。我的教室在二楼，在教师办公室和美术室之间，所以我向老师提问非常方便。我真的很喜欢在这样一个令人愉快的地方学习。",
+          html: "<p>My school is called Sunshine Middle School, and it is not far from my home. In front of the school, there is a tall gate with our school's name on it. <mark data-n=\"1\">As soon as you enter, you will see a round garden in the middle of the school with a big tree in the centre.</mark></p><p>Our teaching buildings are on both sides of the garden: Building A is for Grade Seven, and Building B is for Grade Eight and Grade Nine. <mark data-n=\"2\">The art room and the music room are on the top floor of Building A, where we have our favourite classes every week.</mark></p><p>Near the back gate, there is a sports hall, and students often play badminton or table tennis there after school. <mark data-n=\"3\">My classroom is on the second floor, between the teachers' office and the art room, so it is very convenient for me to ask teachers questions.</mark> I really enjoy studying in such a pleasant place.</p>",
+          notes: [
+            { n: 1, text: "as soon as 引导时间状语从句，表示“一……就……”，使叙述衔接更自然流畅。" },
+            { n: 2, text: "where 引导定语从句修饰 the top floor，补充说明在那里发生的活动。" },
+            { n: 3, text: "between A and B 表示方位，so 引导结果状语，说明位置带来的便利，逻辑清晰。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Comfortable School",
+          en: "My school is not very big, but it is very comfortable. There is a small garden in front of the school gate, and a tall tree stands beside it. Our teaching building has three floors. My classroom is on the second floor, next to the music room. Behind the building, there is a playground where we often play basketball after class, and some students practise running there too. The library is my favourite place because it is quiet and has many interesting books about science and history. I enjoy spending my free time there every week. On rainy days, we read books in the reading corner instead of playing outside.",
+          cn: "我的学校不是很大，但非常舒适。校门前面有一个小花园，旁边立着一棵高大的树。我们的教学楼有三层。我的教室在二楼，紧挨着音乐室。教学楼后面有一个操场，我们下课后经常在那里打篮球，也有些同学在那里练习跑步。图书馆是我最喜欢的地方，因为它很安静，有很多关于科学和历史的有趣的书。我每周都喜欢在那里度过我的空闲时间。下雨天的时候，我们会在阅读角看书，而不是在外面玩。"
+        },
+        {
+          title: "Green Hill Middle School",
+          en: "I study at Green Hill Middle School. The school has two teaching buildings, a library, and a big sports hall. My classroom is in Building One, on the first floor, next to the teachers' office. There is a lovely garden between the two buildings, and students like to sit there and chat during break time, especially on sunny days. The canteen is behind Building Two, and the food there is always delicious and cheap. I think my school is a wonderful place to learn and make friends. On weekends, some teachers even open the library for students who want extra study time.",
+          cn: "我在青山中学读书。学校有两栋教学楼、一个图书馆和一个大体育馆。我的教室在一号楼一楼，紧挨着教师办公室。两栋楼之间有一个漂亮的花园，课间休息时同学们喜欢坐在那里聊天，尤其是在晴天。食堂在二号楼后面，那里的食物总是既好吃又便宜。我觉得我的学校是一个学习和交朋友的好地方。周末的时候，有些老师甚至会为想要额外学习时间的学生开放图书馆。"
+        }
+      ]
+    },
     vocab: [
       { word: "classroom", pos: "n.", phonetic: "/ˈklɑːsɹʊm/", meaning: "教室", example: "Mum: What's your new classroom like, Peter?", exampleCn: "彼得，你的新教室是什么样的？" },
       { word: "large", pos: "adj.", phonetic: "/ˈlɑːd͡ʒ/", meaning: "大的", example: "Peter: It's large. There are 40 student desks in the room. And a teacher's desk in front of the blackboard.", exampleCn: "它很大。房间里摆着四十张学生课桌。黑板前面是一张讲台。" },
@@ -1735,6 +1975,54 @@
     id: 4,
     title: "Unit 4 My Favourite Subject",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "My favourite subject is ___, because it is ___.", cn: "我最喜欢的科目是___，因为它___。" },
+        { en: "I think ___ is more interesting than ___.", cn: "我认为___比___更有趣。" },
+        { en: "Our ___ teacher is very ___, so many students like his/her class.", cn: "我们的___老师非常___，所以很多学生都喜欢他/她的课。" },
+        { en: "On Mondays, we have ___ in the morning and ___ in the afternoon.", cn: "周一，我们上午上___课，下午上___课。" },
+        { en: "I am good at ___, but I am weak in ___.", cn: "我擅长___，但我不太擅长___。" },
+        { en: "What is your favourite subject? Why do you like it?", cn: "你最喜欢的科目是什么？你为什么喜欢它？" },
+        { en: "Studying ___ helps me understand the world better.", cn: "学习___帮助我更好地理解世界。" },
+        { en: "I hope to improve my ___ in the coming term.", cn: "我希望在接下来的学期里提高我的___。" }
+      ],
+      groupA: [
+        {
+          title: "Why I Love Science",
+          text: "My favourite subject is science, and I have liked it since I was in primary school. Our science teacher, Mr Li, is funny and patient, so almost every student enjoys his class. Every week, we have three science classes, and we often do small experiments in the lab. Last Friday, we learned how plants take in water, and I found it fascinating to watch the experiment with my own eyes. Although science can sometimes be difficult, I never give up when I meet a hard problem, because solving it makes me feel proud. Compared with other subjects, I think science is more interesting than maths, because it connects closely with our daily life. For example, we can use science to explain why the sky is blue or why ice melts. I hope I can become a scientist one day, so studying science hard now is very important for my future dream.",
+          cn: "我最喜欢的科目是科学，从小学起我就一直喜欢它。我们的科学老师李老师风趣又耐心，所以几乎每个学生都喜欢他的课。我们每周有三节科学课，还经常在实验室做小实验。上周五，我们学习了植物如何吸收水分，我亲眼看着这个实验，觉得非常神奇。虽然科学有时会很难，但我遇到难题时从不放弃，因为解决难题让我感到自豪。和其他科目相比，我认为科学比数学更有趣，因为它和我们的日常生活紧密相连。比如，我们可以用科学知识解释天空为什么是蓝色的，或者冰为什么会融化。我希望将来能成为一名科学家，所以现在努力学习科学对我未来的梦想非常重要。",
+          html: "<p>My favourite subject is science, and I have liked it since I was in primary school. Our science teacher, Mr Li, is funny and patient, so almost every student enjoys his class.</p><p>Every week, we have three science classes, and we often do small experiments in the lab. Last Friday, we learned how plants take in water, and I found it fascinating to watch the experiment with my own eyes. <mark data-n=\"1\">Although science can sometimes be difficult, I never give up when I meet a hard problem, because solving it makes me feel proud.</mark></p><p><mark data-n=\"2\">Compared with other subjects, I think science is more interesting than maths, because it connects closely with our daily life.</mark> For example, we can use science to explain why the sky is blue or why ice melts.</p><p><mark data-n=\"3\">I hope I can become a scientist one day, so studying science hard now is very important for my future dream.</mark></p>",
+          notes: [
+            { n: 1, text: "although 引导让步状语从句，再用 when 引导时间从句，because 补充原因，句子层层递进。" },
+            { n: 2, text: "比较级 more...than... 搭配 compared with 短语开头，使对比更加有力。" },
+            { n: 3, text: "so 引导结果状语从句，把梦想和现在的学习联系起来，结尾升华主题。" }
+          ]
+        },
+        {
+          title: "My Favourite Subject Is English",
+          text: "Among all the subjects, I like English the best. Our English teacher, Miss Wang, is patient and always encourages us to speak in class. We have four English classes every week: two in the morning and two in the afternoon. What I enjoy most is reading English stories and learning new words from them. Although I am weak in grammar, I never stop practising, and I believe I will improve soon. Compared with Chinese, I find English more exciting, because it opens a window to a different culture. Last term, I joined an English speech competition, and I was surprised at how much progress I had made. Studying English well not only helps me get good grades, but also helps me make friends from other countries in the future. I hope to keep working hard on my English in this coming term.",
+          cn: "在所有科目中，我最喜欢英语。我们的英语老师王老师很有耐心，总是鼓励我们在课堂上开口说英语。我们每周有四节英语课：上午两节，下午两节。我最喜欢的是阅读英语故事，并从中学习新单词。虽然我语法比较弱，但我从不停止练习，我相信自己很快会进步。和语文相比，我觉得英语更令人兴奋，因为它为我打开了了解不同文化的一扇窗。上学期，我参加了一次英语演讲比赛，我惊讶地发现自己进步了这么多。学好英语不仅能帮我取得好成绩，将来还能帮我结交来自其他国家的朋友。我希望在接下来的学期里继续努力学好英语。",
+          html: "<p>Among all the subjects, I like English the best. Our English teacher, Miss Wang, is patient and always encourages us to speak in class. We have four English classes every week: two in the morning and two in the afternoon.</p><p>What I enjoy most is reading English stories and learning new words from them. <mark data-n=\"1\">Although I am weak in grammar, I never stop practising, and I believe I will improve soon.</mark></p><p><mark data-n=\"2\">Compared with Chinese, I find English more exciting, because it opens a window to a different culture.</mark> Last term, I joined an English speech competition, and I was surprised at how much progress I had made.</p><p><mark data-n=\"3\">Studying English well not only helps me get good grades, but also helps me make friends from other countries in the future.</mark> I hope to keep working hard on my English in this coming term.</p>",
+          notes: [
+            { n: 1, text: "although 引导让步状语从句，三个并列分句用 and 连接，表达坚持努力的态度。" },
+            { n: 2, text: "compared with 短语 + find + 宾语 + 比较级形容词，表达个人感受和对比结论。" },
+            { n: 3, text: "not only...but also... 并列结构，连接两个好处，使内容更充实、更有说服力。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "Why I Like History",
+          en: "My favourite subject is history. I like it because the stories about the past are always exciting. Our history teacher, Mr Zhang, often tells us interesting facts that are not in the textbook. We have two history classes a week, usually on Tuesday and Thursday afternoons. I am good at remembering dates and events, but sometimes I find it hard to write long answers. I believe studying history helps me understand how our country has changed over time. I hope to read more history books in my free time this term.",
+          cn: "我最喜欢的科目是历史。我喜欢它，因为关于过去的故事总是很精彩。我们的历史老师张老师常常给我们讲课本上没有的有趣知识。我们每周有两节历史课，通常在周二和周四下午。我擅长记日期和事件，但有时觉得写长篇答案有点难。我相信学习历史能帮助我理解我们国家是如何随时间变化的。我希望这学期在空闲时间多读一些历史书。"
+        },
+        {
+          title: "My Favourite Subject Is Maths",
+          en: "I like maths the most among all my subjects. Our maths teacher is strict but very helpful, and she always explains difficult problems step by step. We have maths class every day, usually in the morning. I am good at solving number problems quickly, but I am still weak in geometry. My classmates and I often discuss difficult questions together after school, and this helps us all improve. I think maths trains my brain to think clearly and logically. I hope to get a higher score in the next maths exam.",
+          cn: "在我所有的科目中，我最喜欢数学。我们的数学老师很严格，但非常乐于助人，她总是一步一步地讲解难题。我们每天都有数学课，通常在上午。我擅长快速解决数字问题，但在几何方面还比较薄弱。放学后，我和同学们经常一起讨论难题，这帮助我们都有所进步。我认为数学训练了我清晰、有逻辑地思考问题的能力。我希望在下次数学考试中取得更高的分数。"
+        }
+      ]
+    },
     vocab: [
       { word: "subject", pos: "n.", phonetic: "/ˈsʌb.dʒɪkt/", meaning: "科目；学科", example: "Emma: History. It's my favourite subject.", exampleCn: "历史。这是我最喜欢的科目。" },
       { word: "history", pos: "n.", phonetic: "/ˈhɪst(ə)ɹi/", meaning: "历史；历史课", example: "Emma: History. It's my favourite subject.", exampleCn: "历史。这是我最喜欢的科目。" },
@@ -2039,6 +2327,54 @@
     id: 5,
     title: "Unit 5 Fun Clubs",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "I want to join the ___ club, because I can ___.", cn: "我想加入___社团，因为我可以___。" },
+        { en: "Can you ___? Yes, I can. / No, I can't, but I want to learn.", cn: "你会___吗？是的，我会。/不，我不会，但我想学。" },
+        { en: "Our club meets every ___ afternoon in the ___ room.", cn: "我们的社团每周___下午在___教室活动。" },
+        { en: "To join the club, you need to be good at ___ and love ___.", cn: "想加入社团，你需要擅长___并且热爱___。" },
+        { en: "In the ___ club, we learn how to ___ together.", cn: "在___社团，我们一起学习如何___。" },
+        { en: "I have been a member of the ___ club for ___ (time).", cn: "我已经加入___社团___（时间）了。" },
+        { en: "Joining a club helps me make new friends and learn new skills.", cn: "加入社团能帮助我结交新朋友、学到新技能。" },
+        { en: "If you are interested in ___, come and join us!", cn: "如果你对___感兴趣，就来加入我们吧！" }
+      ],
+      groupA: [
+        {
+          title: "Join Our Chess Club",
+          text: "Our school has many fun clubs, and I am a member of the chess club. I have been a member for one year now, and I have learned a lot. Our club meets every Wednesday afternoon in Room 305, and about twenty students come every time. Mr Chen, our club teacher, can play chess very well, and he teaches us new skills every week. To join the club, you need to be patient and love thinking carefully, because a chess game can take a long time. In the club, we learn how to plan several steps ahead and how to stay calm even when we are losing. Last month, our club took part in a city chess competition, and we won second place as a team. Joining the chess club has not only improved my thinking skills, but also helped me make many close friends. If you are interested in chess, come and join us next Wednesday!",
+          cn: "我们学校有很多有趣的社团，我是国际象棋社团的一员。我已经加入这个社团一年了，学到了很多东西。我们的社团每周三下午在305教室活动，每次大约有二十个学生来参加。我们的社团老师陈老师棋艺很好，每周都会教我们新技巧。想加入这个社团，你需要有耐心、喜欢仔细思考，因为一局棋可能要下很长时间。在社团里，我们学习如何提前规划好几步棋，也学习如何在落后时保持冷静。上个月，我们社团参加了一场市级象棋比赛，并以团体形式获得了第二名。加入国际象棋社团不仅提高了我的思维能力，还帮我交到了许多亲密的朋友。如果你对国际象棋感兴趣，下周三就来加入我们吧！",
+          html: "<p>Our school has many fun clubs, and I am a member of the chess club. I have been a member for one year now, and I have learned a lot. Our club meets every Wednesday afternoon in Room 305, and about twenty students come every time.</p><p>Mr Chen, our club teacher, can play chess very well, and he teaches us new skills every week. <mark data-n=\"1\">To join the club, you need to be patient and love thinking carefully, because a chess game can take a long time.</mark></p><p><mark data-n=\"2\">In the club, we learn how to plan several steps ahead and how to stay calm even when we are losing.</mark> Last month, our club took part in a city chess competition, and we won second place as a team.</p><p><mark data-n=\"3\">Joining the chess club has not only improved my thinking skills, but also helped me make many close friends.</mark> If you are interested in chess, come and join us next Wednesday!</p>",
+          notes: [
+            { n: 1, text: "to 不定式作目的状语（to join the club），加上 because 补充原因，表达要求和理由。" },
+            { n: 2, text: "how 引导两个并列的宾语从句（how to plan... and how to...），表达具体学到的方法。" },
+            { n: 3, text: "not only...but also... 并列结构，突出加入社团带来的两方面好处。" }
+          ]
+        },
+        {
+          title: "My Life in the Music Club",
+          text: "I love music, so I joined the school music club at the beginning of this term. Our club meets every Friday afternoon in the music room, and we practise singing and playing instruments together. I can play the violin, but I could not sing well before I joined. With the help of our club teacher, Miss Liu, I have slowly become more confident when I sing in front of others. To join the music club, you do not need to be perfect, but you do need to love music and enjoy practising. Every member chooses an instrument or decides to sing, and then we form small groups to perform together. Last week, our group performed a song at the school concert, and many students and teachers enjoyed it. I feel that the music club has given me both a useful skill and a sense of achievement. If you are interested in music, come and join us this Friday!",
+          cn: "我热爱音乐，所以在这学期开始的时候加入了学校音乐社团。我们的社团每周五下午在音乐室活动，一起练习唱歌和演奏乐器。我会拉小提琴，但在加入之前唱歌唱得并不好。在社团老师刘老师的帮助下，我在别人面前唱歌时渐渐变得更加自信了。想加入音乐社团，你不需要十全十美，但你确实需要热爱音乐并且喜欢练习。每个成员都会选择一种乐器或者决定唱歌，然后我们组成小组一起表演。上周，我们小组在学校音乐会上表演了一首歌，很多学生和老师都很喜欢。我觉得音乐社团既给了我一项有用的技能，也给了我一种成就感。如果你对音乐感兴趣，这周五就来加入我们吧！",
+          html: "<p>I love music, so I joined the school music club at the beginning of this term. Our club meets every Friday afternoon in the music room, and we practise singing and playing instruments together.</p><p>I can play the violin, but I could not sing well before I joined. <mark data-n=\"1\">With the help of our club teacher, Miss Liu, I have slowly become more confident when I sing in front of others.</mark></p><p><mark data-n=\"2\">To join the music club, you do not need to be perfect, but you do need to love music and enjoy practising.</mark> Every member chooses an instrument or decides to sing, and then we form small groups to perform together.</p><p>Last week, our group performed a song at the school concert, and many students and teachers enjoyed it. <mark data-n=\"3\">I feel that the music club has given me both a useful skill and a sense of achievement.</mark> If you are interested in music, come and join us this Friday!</p>",
+          notes: [
+            { n: 1, text: "with the help of 短语表示“在……的帮助下”，when 引导时间状语从句，句子信息完整。" },
+            { n: 2, text: "do not need...but you do need... 用助动词 do 强调对比，语气更坚定、更有说服力。" },
+            { n: 3, text: "both A and B 并列结构，强调同时获得的两样东西，用 that 引导宾语从句表达感受。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Art Club",
+          en: "I am a member of the art club at school. Our club meets every Tuesday afternoon in the art room, and about fifteen students come to draw and paint together. To join the club, you need to love drawing, but you do not need to be very good at first. Our teacher, Mr Song, gives us useful tips every week, and I have improved a lot since I joined. I have been a member of the art club for six months, and I have already made several good friends there. If you are interested in art, come and join us next Tuesday!",
+          cn: "我是学校美术社团的一员。我们的社团每周二下午在美术室活动，大约有十五个学生一起画画。想加入社团，你需要热爱画画，但一开始不需要画得很好。我们的老师宋老师每周都会给我们一些有用的建议，我加入以来进步了很多。我已经加入美术社团六个月了，已经在那里交到了几个好朋友。如果你对美术感兴趣，下周二就来加入我们吧！"
+        },
+        {
+          title: "Playing for the Basketball Club",
+          en: "Last term, I joined the basketball club because I wanted to get stronger and make new friends. Our club meets every Monday and Thursday after school on the playground. I could only shoot the ball a little at first, but now I can play much better after months of practice. Our coach always tells us that teamwork is more important than winning. We also take part in matches against other schools twice a term. I am proud to be part of this team, and I hope we can win the next competition.",
+          cn: "上学期，我加入了篮球社团，因为我想变得更强壮，也想交到新朋友。我们的社团每周一和周四放学后在操场活动。一开始我几乎投不进球，但经过几个月的练习，现在我打得好多了。我们的教练总是告诉我们团队合作比获胜更重要。我们每学期还会和其他学校进行两次比赛。能成为这支球队的一员，我感到很自豪，希望我们能赢得下一场比赛。"
+        }
+      ]
+    },
     vocab: [
       { word: "club", pos: "n.", phonetic: "/klʌb/", meaning: "社团；俱乐部", example: "Teng Fei: What club do you want to join?", exampleCn: "你想加入什么社团？" },
       { word: "join", pos: "v.", phonetic: "/ˈdʒɔɪn/", meaning: "加入；参加", example: "Teng Fei: What club do you want to join?", exampleCn: "你想加入什么社团？" },
@@ -2386,6 +2722,54 @@
     id: 6,
     title: "Unit 6 A Day in the Life",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "I usually get up at ___ every morning.", cn: "我通常每天早上___点起床。" },
+        { en: "At ___, I have breakfast with my family.", cn: "___点的时候，我和家人一起吃早饭。" },
+        { en: "From ___ to ___, I am at school having classes.", cn: "从___点到___点，我在学校上课。" },
+        { en: "After school, I first ___, and then I ___.", cn: "放学后，我先___，然后___。" },
+        { en: "Before going to bed, I usually ___.", cn: "睡觉前，我通常___。" },
+        { en: "On school days, my timetable is very full.", cn: "在上学日，我的日程安排非常满。" },
+        { en: "I spend about ___ (time) on my homework every evening.", cn: "我每天晚上大约花___（时间）做作业。" },
+        { en: "I think a healthy daily routine makes me feel energetic.", cn: "我认为健康的日常作息让我感觉充满活力。" }
+      ],
+      groupA: [
+        {
+          title: "A Normal Day in My Life",
+          text: "Let me tell you about a normal day in my life. I usually get up at six thirty every morning, and then I brush my teeth and have a quick shower. At seven o'clock, I have breakfast with my family, and we often talk about our plans for the day. From eight to twelve, I am at school having four classes in the morning, and I have lunch in the canteen at twelve thirty. In the afternoon, I have three more classes, and school finishes at four thirty. After school, I first do my homework for about an hour, and then I play basketball with my classmates on the playground. Before going to bed, I usually read a book for twenty minutes to relax my mind. Although my timetable is very full, I try to keep a balance between study and rest. I believe a healthy daily routine makes me feel energetic and ready for every new day.",
+          cn: "让我来告诉你我平常的一天是怎样的。我通常每天早上六点半起床，然后刷牙、快速洗个澡。七点的时候，我和家人一起吃早饭，我们常常聊聊这一天的计划。从八点到十二点，我在学校上午上四节课，十二点半在食堂吃午饭。下午我还有三节课，四点半放学。放学后，我先做大约一个小时的作业，然后和同学们在操场上打篮球。睡觉前，我通常会读二十分钟的书来放松心情。虽然我的日程安排很满，但我努力在学习和休息之间保持平衡。我相信健康的日常作息能让我感觉充满活力，为每一个新的一天做好准备。",
+          html: "<p>Let me tell you about a normal day in my life. I usually get up at six thirty every morning, and then I brush my teeth and have a quick shower. At seven o'clock, I have breakfast with my family, and we often talk about our plans for the day.</p><p><mark data-n=\"1\">From eight to twelve, I am at school having four classes in the morning, and I have lunch in the canteen at twelve thirty.</mark> In the afternoon, I have three more classes, and school finishes at four thirty.</p><p><mark data-n=\"2\">After school, I first do my homework for about an hour, and then I play basketball with my classmates on the playground.</mark> Before going to bed, I usually read a book for twenty minutes to relax my mind.</p><p><mark data-n=\"3\">Although my timetable is very full, I try to keep a balance between study and rest.</mark> I believe a healthy daily routine makes me feel energetic and ready for every new day.</p>",
+          notes: [
+            { n: 1, text: "from...to... 表示时间段，having 作伴随状语说明具体在做什么，and 连接另一个动作。" },
+            { n: 2, text: "first...and then... 表示动作先后顺序，是记叙一天生活常用的衔接结构。" },
+            { n: 3, text: "although 引导让步状语从句，突出虽然忙碌但仍努力保持平衡的态度，使结尾更有深度。" }
+          ]
+        },
+        {
+          title: "My Fixed School-day Routine",
+          text: "My daily life on school days follows a fixed pattern. I get up at six twenty and do some simple exercise before breakfast, because it helps me wake up quickly. At six fifty, I have a simple breakfast, usually milk and bread, and then I leave for school at seven fifteen. Classes start at eight, and I have five lessons every morning and afternoon in total. What I enjoy most is the forty-minute lunch break, when I can chat with my friends in the sunshine. After school, instead of going straight home, I often join an after-school club for an hour. Once I get home, I have dinner with my family, and then I spend about two hours on my homework. Before I go to sleep, I like to prepare my schoolbag for the next day, so that my morning will be less rushed. This simple but regular routine keeps me organised and happy every day.",
+          cn: "我在上学日的生活遵循着固定的模式。我六点二十起床，在吃早饭前做一些简单的运动，因为这能帮助我快速清醒过来。六点五十，我吃一顿简单的早饭，通常是牛奶和面包，然后在七点一刻出发去学校。课程八点开始，我上午和下午一共有五节课。我最喜欢的是四十分钟的午休时间，那时我可以在阳光下和朋友们聊天。放学后，我并不直接回家，而是经常先参加一个小时的课后社团活动。一到家，我就和家人一起吃晚饭，然后花大约两个小时做作业。睡觉前，我喜欢提前准备好第二天的书包，这样早上就不会那么匆忙。这个简单却规律的作息让我每天都井井有条、感到开心。",
+          html: "<p>My daily life on school days follows a fixed pattern. I get up at six twenty and do some simple exercise before breakfast, because it helps me wake up quickly.</p><p>At six fifty, I have a simple breakfast, usually milk and bread, and then I leave for school at seven fifteen. Classes start at eight, and I have five lessons every morning and afternoon in total. <mark data-n=\"1\">What I enjoy most is the forty-minute lunch break, when I can chat with my friends in the sunshine.</mark></p><p><mark data-n=\"2\">After school, instead of going straight home, I often join an after-school club for an hour.</mark> Once I get home, I have dinner with my family, and then I spend about two hours on my homework.</p><p><mark data-n=\"3\">Before I go to sleep, I like to prepare my schoolbag for the next day, so that my morning will be less rushed.</mark> This simple but regular routine keeps me organised and happy every day.</p>",
+          notes: [
+            { n: 1, text: "What I enjoy most is... 主语从句开头，强调最喜欢的部分；when 引导定语从句补充说明。" },
+            { n: 2, text: "instead of doing sth. 表示“不是……而是……”，突出与常规不同的安排。" },
+            { n: 3, text: "so that 引导目的状语从句，说明提前准备的原因和效果，句子逻辑严密。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My School-day Schedule",
+          en: "Every school day, I get up at six forty-five and have breakfast at seven fifteen. I leave home at seven thirty and arrive at school before eight. In the morning, I have four classes, and in the afternoon, I have three more. School ends at four, and after that I usually play table tennis with my friends for half an hour. I do my homework from six thirty to eight, and then I watch TV with my family for a while. I go to bed at ten every night, because enough sleep helps me study better the next day.",
+          cn: "每个上学日，我六点四十五起床，七点一刻吃早饭。我七点半出门，八点前到学校。上午我有四节课，下午还有三节。学校四点放学，放学后我通常和朋友们打半个小时的乒乓球。我六点半到八点做作业，然后和家人一起看一会儿电视。我每晚十点睡觉，因为充足的睡眠能帮助我第二天学习得更好。"
+        },
+        {
+          title: "A Busy but Organised Weekday",
+          en: "On weekdays, my life is quite busy but well organised. I wake up at six thirty and do morning exercises with my classmates at school. Classes run from eight to four, with a one-hour lunch break in the middle. After school, I join the reading club twice a week, and on other days I go straight home. At home, I help my mother cook dinner, and then we eat together at about six thirty. I finish my homework by nine o'clock and then relax by listening to music before going to sleep.",
+          cn: "工作日，我的生活相当忙碌但很有条理。我六点半起床，在学校和同学们一起做早操。课程从八点到四点，中间有一个小时的午休。放学后，我每周两次参加阅读俱乐部，其他时间直接回家。在家里，我帮妈妈做晚饭，然后我们大约六点半一起吃饭。我在九点前完成作业，然后在睡觉前听听音乐放松一下。"
+        }
+      ]
+    },
     vocab: [
       { word: "reporter", pos: "n.", phonetic: "/ɹɪˈpɔːtə/", meaning: "记者", example: "Lu Jiaqi: I'm Lu Jiaqi, a school reporter.", exampleCn: "我是陆佳琪，一名校园记者。" },
       { word: "school reporter", pos: "n.", phonetic: "/skuːl/", meaning: "校园记者", example: "Lu Jiaqi: I'm Lu Jiaqi, a school reporter.", exampleCn: "我是陆佳琪，一名校园记者。" },
@@ -2731,6 +3115,54 @@
     id: 7,
     title: "Unit 7 Happy Birthday!",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "My birthday is on ___ (date). I was born in ___ (year).", cn: "我的生日是___（日期）。我出生于___年。" },
+        { en: "For my birthday, I want a ___ as a present.", cn: "在我生日的时候，我想要一个___作为礼物。" },
+        { en: "We are going to have a party on ___, and everyone will ___.", cn: "我们打算在___举办一场聚会，到时候大家会___。" },
+        { en: "Can I invite ___ to my birthday party?", cn: "我可以邀请___来参加我的生日聚会吗？" },
+        { en: "On my birthday, my family usually makes/buys a big cake for me.", cn: "在我生日那天，家人通常会给我做/买一个大蛋糕。" },
+        { en: "I would like to thank everyone for the lovely presents.", cn: "我想感谢大家送我的可爱礼物。" },
+        { en: "This birthday is special to me because ___.", cn: "这个生日对我来说很特别，因为___。" },
+        { en: "I will never forget this wonderful birthday party.", cn: "我永远不会忘记这次美好的生日聚会。" }
+      ],
+      groupA: [
+        {
+          title: "My Best Birthday Party",
+          text: "My birthday is on the fifteenth of October, and this year it falls on a Saturday, so my parents decided to have a party for me. In the morning, my mother went to the shop and bought a big chocolate cake with my name written on it. In the afternoon, several of my good friends came to my home, including Chen Jie and Wang Fang. We played games together, and everyone laughed a lot during a funny game of hide and seek. When it was time to blow out the candles, everyone sang \"Happy Birthday\" to me, and I made a wish before blowing out all the candles at once. After that, I opened my presents one by one: a new storybook, a colourful scarf, and a small toy car. I would like to thank everyone for the lovely presents and for spending this special day with me. This birthday is special to me because, for the first time, all my best friends celebrated together, and I will never forget this wonderful party.",
+          cn: "我的生日是十月十五号，今年正好是星期六，所以我父母决定为我办一场聚会。早上，妈妈去商店买了一个大大的巧克力蛋糕，上面写着我的名字。下午，我的几个好朋友来到我家，包括陈杰和王芳。我们一起玩游戏，在一场有趣的捉迷藏游戏中大家都笑个不停。到了吹蜡烛的时候，大家对我唱起了《生日快乐歌》，我许了一个愿望，然后一口气吹灭了所有蜡烛。之后，我一件一件地打开礼物：一本新故事书、一条彩色围巾和一辆小玩具车。我想感谢大家送我的可爱礼物，也感谢大家陪我度过这个特别的日子。这个生日对我来说很特别，因为这是第一次我所有最好的朋友一起庆祝，我永远不会忘记这场美好的聚会。",
+          html: "<p>My birthday is on the fifteenth of October, and this year it falls on a Saturday, so my parents decided to have a party for me. In the morning, my mother went to the shop and bought a big chocolate cake with my name written on it.</p><p>In the afternoon, several of my good friends came to my home, including Chen Jie and Wang Fang. We played games together, and everyone laughed a lot during a funny game of hide and seek. <mark data-n=\"1\">When it was time to blow out the candles, everyone sang \"Happy Birthday\" to me, and I made a wish before blowing out all the candles at once.</mark></p><p><mark data-n=\"2\">After that, I opened my presents one by one: a new storybook, a colourful scarf, and a small toy car.</mark> I would like to thank everyone for the lovely presents and for spending this special day with me.</p><p><mark data-n=\"3\">This birthday is special to me because, for the first time, all my best friends celebrated together, and I will never forget this wonderful party.</mark></p>",
+          notes: [
+            { n: 1, text: "when 引导时间状语从句，再用 before 引导另一个时间状语从句，两个动作先后衔接自然。" },
+            { n: 2, text: "冒号后用三个名词短语并列举例，具体列出礼物内容，使描述更生动具体。" },
+            { n: 3, text: "because 引导原因状语从句，从句中 for the first time 插入语强调特殊之处，结尾呼应主题。" }
+          ]
+        },
+        {
+          title: "A Surprise Birthday Party",
+          text: "Last Sunday was my thirteenth birthday, and it was one of the most memorable days of my life. My parents planned a surprise party without telling me anything in advance. When I got home from school, I was amazed to see the living room decorated with colourful balloons and a banner that said \"Happy Birthday, Li Ming!\" My grandparents, my cousin and three of my classmates were all there waiting for me, and they shouted \"Surprise!\" together. We enjoyed a delicious dinner first, and then my mother brought out a beautiful strawberry cake. I closed my eyes, made a wish, and blew out all thirteen candles in one breath. My cousin gave me a new football, which I had wanted for a long time, and my grandfather gave me some money to buy books. I felt so loved and grateful that evening, and I will never forget this wonderful surprise birthday party as long as I live.",
+          cn: "上周日是我的十三岁生日，是我人生中最难忘的日子之一。我父母策划了一场惊喜派对，事先什么都没告诉我。我放学回到家时，惊讶地看到客厅装饰着五颜六色的气球，还有一条横幅写着“生日快乐，李明！”我的祖父母、表哥和三个同学都在那里等着我，大家一起喊道：“惊喜！”我们先享用了一顿美味的晚餐，然后妈妈端出了一个漂亮的草莓蛋糕。我闭上眼睛许了个愿，一口气吹灭了全部十三支蜡烛。表哥送给我一个我想要很久的新足球，爷爷给了我一些钱让我买书。那天晚上我感到无比幸福和感激，这场美好的惊喜生日聚会我这辈子都不会忘记。",
+          html: "<p>Last Sunday was my thirteenth birthday, and it was one of the most memorable days of my life. My parents planned a surprise party without telling me anything in advance.</p><p><mark data-n=\"1\">When I got home from school, I was amazed to see the living room decorated with colourful balloons and a banner that said \"Happy Birthday, Li Ming!\"</mark> My grandparents, my cousin and three of my classmates were all there waiting for me, and they shouted \"Surprise!\" together.</p><p>We enjoyed a delicious dinner first, and then my mother brought out a beautiful strawberry cake. I closed my eyes, made a wish, and blew out all thirteen candles in one breath. <mark data-n=\"2\">My cousin gave me a new football, which I had wanted for a long time, and my grandfather gave me some money to buy books.</mark></p><p><mark data-n=\"3\">I felt so loved and grateful that evening, and I will never forget this wonderful surprise birthday party as long as I live.</mark></p>",
+          notes: [
+            { n: 1, text: "that 引导定语从句修饰 a banner，be amazed to see... 表达惊讶的感受，描写生动。" },
+            { n: 2, text: "which 引导非限制性定语从句，补充说明足球的背景信息，句式更丰富。" },
+            { n: 3, text: "so...that... 结构表示“如此……以至于……”，as long as I live 强化永远不忘的语气。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "A Small Party with Friends",
+          en: "My birthday is on the second of June. This year, I invited five classmates to my home for a small party. My mother made a lemon cake, and my father helped to decorate the room with balloons. We played games, sang songs, and took lots of photos together. My best friend gave me a nice notebook, and I was very happy with all the presents I received. This birthday is special to me because all my closest friends were together, and I will remember it for a long time.",
+          cn: "我的生日是六月二号。今年，我邀请了五个同学到我家参加一个小型聚会。妈妈做了一个柠檬蛋糕，爸爸帮忙用气球装饰房间。我们玩游戏、唱歌，还一起拍了很多照片。我最好的朋友送了我一本漂亮的笔记本，我对收到的所有礼物都非常满意。这个生日对我来说很特别，因为我最亲密的朋友们都聚在了一起，我会记住它很长时间。"
+        },
+        {
+          title: "A Quiet but Meaningful Birthday",
+          en: "For my twelfth birthday, my family took me to a nice restaurant for dinner instead of having a party at home. The restaurant was beautifully decorated, and the waiters even sang a birthday song for me. My parents gave me a new bicycle, which I had been dreaming of for months. After dinner, we walked home together under the stars, talking and laughing happily. I think this quiet but meaningful birthday was even better than a big party, and I will always treasure this memory.",
+          cn: "我十二岁生日的时候，家人没有在家里举办聚会，而是带我去一家不错的餐厅吃饭。餐厅装饰得很漂亮，服务员甚至还为我唱了生日歌。父母送了我一辆新自行车，这是我盼望了好几个月的礼物。晚饭后，我们一起走在星空下回家，一路有说有笑。我觉得这个安静却有意义的生日甚至比一场盛大的聚会还要好，我会永远珍藏这段回忆。"
+        }
+      ]
+    },
     vocab: [
       { word: "birthday", pos: "n.", phonetic: "/ˈbɜːθ.deɪ/", meaning: "生日", example: "Teng Fei: It's Ella and Emma's birthday soon.", exampleCn: "埃拉和埃玛的生日快到了。" },
       { word: "party", pos: "n.", phonetic: "/ˈpɑ(ː)ɾi/", meaning: "派对；聚会", example: "Teng Fei: How about a surprise party for them?", exampleCn: "给她们办一个惊喜派对怎么样？" },

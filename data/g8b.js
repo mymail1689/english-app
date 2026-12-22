@@ -4,6 +4,46 @@
     id: 1,
     title: "Unit 1 Time to Relax",
     status: "ready",
+writing: {
+      patterns: [
+        { en: "After a busy week at school, I like to ___ to relax.", cn: "忙碌的一周之后，我喜欢通过___来放松。" },
+        { en: "Whenever I feel tired, I usually spend some time ___.", cn: "每当感到累的时候，我通常会花一些时间___。" },
+        { en: "I think the best way to relax is to ___.", cn: "我认为放松的最好方式是___。" },
+        { en: "On weekends, my family and I often ___ together.", cn: "周末，我和家人经常一起___。" },
+        { en: "Instead of staying at home, I prefer to ___ outside.", cn: "比起待在家里，我更喜欢到外面___。" },
+        { en: "Not only does ___ make me happy, but it also helps me focus better on my study.", cn: "___不仅让我开心，还能帮助我更专心地学习。" },
+        { en: "It is important to find time to ___ even when we are busy.", cn: "即使我们很忙，找时间去___也很重要。" },
+        { en: "I believe everyone needs a balance between study and ___.", cn: "我相信每个人都需要在学习和___之间找到平衡。" },
+      ],
+      groupA: [
+        {
+          title: "How I Relax after a Busy Week",
+          text: "After five busy days at school, I always look forward to the weekend. On Saturday morning, I usually sleep a little longer and then do some light exercise in the park near my home. Not only does running make me feel energetic, but it also helps me clear my mind after a tiring week. In the afternoon, I enjoy listening to music or reading a storybook on my balcony. Sometimes my parents and I cook a special meal together, and we talk about our week while eating. On Sunday, I often visit my grandparents with my family. We play chess, water the plants and chat about interesting things. Whenever I spend time with them, I feel calm and happy. I know that relaxing is not wasting time; it actually gives me more energy for the new week. In my opinion, a good balance between study and rest is the secret to a happy school life.",
+          cn: "忙碌的五天上学日之后，我总是盼望着周末的到来。周六早上，我通常会多睡一会儿，然后在家附近的公园做一些轻松的运动。跑步不仅让我感到充满活力，还能帮我在疲惫的一周后理清思绪。下午，我喜欢在阳台上听音乐或读一本故事书。有时候，我和爸爸妈妈会一起做一顿特别的饭菜，边吃边聊这一周发生的事情。周日，我常常和家人一起去看望祖父母。我们下棋、浇花，聊一些有趣的事情。每当和他们在一起时，我都感到平静又快乐。我知道放松并不是浪费时间，它其实能让我为新的一周积攒更多能量。在我看来，学习和休息之间保持良好的平衡，是拥有快乐校园生活的秘诀。",
+          html: "<p>After five busy days at school, I always look forward to the weekend. On Saturday morning, I usually sleep a little longer and then do some light exercise in the park near my home. <mark data-n=\"1\">Not only does running make me feel energetic, but it also helps me clear my mind after a tiring week.</mark></p><p>In the afternoon, I enjoy listening to music or reading a storybook on my balcony. Sometimes my parents and I cook a special meal together, and we talk about our week while eating. On Sunday, I often visit my grandparents with my family.</p><p>We play chess, water the plants and chat about interesting things. <mark data-n=\"2\">Whenever I spend time with them, I feel calm and happy.</mark> <mark data-n=\"3\">I know that relaxing is not wasting time; it actually gives me more energy for the new week.</mark></p><p>In my opinion, a good balance between study and rest is the secret to a happy school life.</p>",
+          notes: [
+            { n: 1, text: "用 “not only...but also...” 倒装结构连接两个原因，表达更有层次，是书面语中常见的加分句式。" },
+            { n: 2, text: "用 whenever 引导时间状语从句，表示“每当……”，使描述更生动、更具画面感。" },
+            { n: 3, text: "用分号连接两个意思相关的句子，并借助 it 指代前文内容，逻辑衔接自然，体现较强的写作能力。" },
+          ]
+        },
+        {
+          title: "My Favourite Way to Spend Free Time",
+          text: "Everyone needs a way to relax after studying hard, and my favourite way is painting. Whenever I pick up my brush, I forget about my homework and tests completely. Although I am not a great artist, I enjoy the quiet moment when I focus only on colours and shapes. On weekends, I usually paint for an hour in my room with soft music playing in the background. Sometimes I paint pictures of my pet cat, and sometimes I paint the view from my window. My mother often says that painting makes me more patient and careful. Besides painting, I also like taking a walk along the river with my friend Chen Jie after dinner. We talk about school, share jokes and watch the sunset together. The more time I spend doing these relaxing things, the more energy I have for my lessons. I truly believe that relaxing well helps us study better.",
+          cn: "每个人在努力学习之后都需要一种方式来放松，而我最喜欢的方式是画画。每当我拿起画笔，就会完全忘记作业和考试的烦恼。虽然我不是一个很出色的画家，但我享受那种只专注于颜色和形状的安静时刻。周末，我通常会在房间里一边听着轻柔的音乐一边画一个小时的画。有时我画我的宠物猫，有时画窗外的风景。妈妈常说画画让我变得更有耐心、更细心。除了画画，我晚饭后还喜欢和陈杰一起沿着河边散步。我们聊学校里的事，分享笑话，一起看日落。我花在这些放松活动上的时间越多，我在课业上拥有的精力就越多。我真心相信，好好放松能帮助我们学得更好。",
+          html: "<p>Everyone needs a way to relax after studying hard, and my favourite way is painting. <mark data-n=\"1\">Whenever I pick up my brush, I forget about my homework and tests completely.</mark> <mark data-n=\"2\">Although I am not a great artist, I enjoy the quiet moment when I focus only on colours and shapes.</mark></p><p>On weekends, I usually paint for an hour in my room with soft music playing in the background. Sometimes I paint pictures of my pet cat, and sometimes I paint the view from my window. My mother often says that painting makes me more patient and careful.</p><p>Besides painting, I also like taking a walk along the river with my friend Chen Jie after dinner. We talk about school, share jokes and watch the sunset together. <mark data-n=\"3\">The more time I spend doing these relaxing things, the more energy I have for my lessons.</mark></p><p>I truly believe that relaxing well helps us study better.</p>",
+          notes: [
+            { n: 1, text: "用 whenever 引导时间状语从句，突出动作发生的瞬间感受，让句子更生动。" },
+            { n: 2, text: "用 although 引导让步状语从句，形成对比，表达更有层次和真实感。" },
+            { n: 3, text: "用 “the more..., the more...” 句式表达两件事的正相关关系，是很典型的加分句型。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "My Weekend Plan", en: "I usually feel tired after a busy week at school, so I have my own way to relax on weekends. On Saturday morning, I like to play basketball with my friends. It makes me feel active and happy. In the afternoon, I often read comic books or watch a funny film with my family. On Sunday, I help my mother cook lunch and then we go for a walk in the park. Spending time with my family always makes me feel relaxed. I think everyone should find a good way to rest after study, because it helps us work better the next week.", cn: "忙碌的一周上学之后，我通常会感到很累，所以我有自己的周末放松方式。周六早上，我喜欢和朋友们一起打篮球，这让我感到活力满满、心情愉快。下午，我经常看漫画书或者和家人一起看一部搞笑的电影。周日，我会帮妈妈做午饭，然后我们一起去公园散步。和家人在一起总是让我感到放松。我认为每个人在学习之后都应该找到一种好的休息方式，因为它能帮助我们在新的一周里表现得更好。" },
+        { title: "A Relaxing Afternoon", en: "Last Sunday afternoon, I had a very relaxing time. I didn't do any homework at all. Instead, I went to the park with my friend Li Hua. We rode our bikes around the lake and took some beautiful photos together. After that, we sat under a big tree and talked about our favourite songs and our school life. The weather was sunny and the air was fresh, so we both felt very comfortable and happy. Before going home, we bought some ice cream and shared it happily while watching the ducks swim by. That peaceful afternoon taught me that relaxing with good friends can also make us feel energetic and ready for the new week.", cn: "上周日下午，我度过了一段非常放松的时光。我完全没有做作业，而是和朋友李华一起去了公园。我们绕着湖骑自行车，一起拍了一些漂亮的照片。之后，我们坐在一棵大树下，聊着我们最喜欢的歌曲和校园生活。天气晴朗，空气清新，我们都感到非常舒适又开心。回家前，我们买了一些冰淇淋，一边看着鸭子游来游去，一边开心地分享。那个宁静的下午让我明白，和好朋友一起放松也能让我们重新充满活力，为新的一周做好准备。" },
+      ]
+    },
     vocab: [
       { word: "calligraphy", pos: "n.", phonetic: "/kəˈlɪɡɹəfi/", meaning: "书法", example: "Yaming: I'm doing calligraphy.", exampleCn: "我在练书法。" },
       { word: "poem", pos: "n.", phonetic: "/ˈpoʊ̯ɪm/", meaning: "诗", example: "Yaming: It's a poem by Li Bai.", exampleCn: "是李白的一首诗。" },
@@ -435,6 +475,46 @@
     id: 2,
     title: "Unit 2 Stay Healthy",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "To stay healthy, we should ___ every day.", cn: "为了保持健康，我们应该每天___。" },
+        { en: "It is important for us to eat more ___ and less ___.", cn: "多吃___、少吃___对我们来说很重要。" },
+        { en: "I suggest that you ___ instead of ___.", cn: "我建议你___而不是___。" },
+        { en: "If we want to keep fit, we had better ___.", cn: "如果我们想要保持健康，最好___。" },
+        { en: "Too much ___ can be bad for our health.", cn: "过多的___对我们的健康有害。" },
+        { en: "The more exercise we do, the ___ we will feel.", cn: "我们运动得越多，就会感觉越___。" },
+        { en: "Besides eating well, we should also get enough ___.", cn: "除了吃得好，我们还应该有充足的___。" },
+        { en: "Only by forming good habits can we really ___.", cn: "只有养成好习惯，我们才能真正___。" },
+      ],
+      groupA: [
+        {
+          title: "Advice on Staying Healthy",
+          text: "Dear Wang Fang, I have heard that you often feel tired these days, so I want to share some advice with you. First, it is important for us to eat more vegetables and fruit and less fried food. Too much junk food can make us gain weight and feel sleepy. Second, I suggest that you go to bed earlier instead of staying up late to play on your phone. Only by getting enough sleep can we stay focused at school. Besides, you should also do some exercise every day, even if it is just a short walk after dinner. The more exercise we do, the more energetic we will feel. I used to feel tired all the time, but after I started running every morning, I became much healthier and happier. I hope these tips can help you feel better soon. Remember, a healthy body is the key to a wonderful school life. Take care of yourself! Best wishes, Li Hua",
+          cn: "亲爱的王芳，我听说你最近经常感到疲惫，所以想和你分享一些建议。首先，多吃蔬菜水果、少吃油炸食品对我们很重要。过多的垃圾食品会让我们发胖、犯困。其次，我建议你早点睡觉，而不是熬夜玩手机。只有睡眠充足，我们在学校才能保持专注。此外，你每天也应该做一些运动，哪怕只是晚饭后短短的散步。我们运动得越多，就会感觉越有活力。我以前总是感到疲惫，但自从每天早上开始跑步后，我变得健康多了，也快乐多了。希望这些建议能帮你尽快感觉好一些。记住，健康的身体是拥有美好校园生活的关键。照顾好自己！祝好，李华",
+          html: "<p>Dear Wang Fang, I have heard that you often feel tired these days, so I want to share some advice with you. First, it is important for us to eat more vegetables and fruit and less fried food. Too much junk food can make us gain weight and feel sleepy.</p><p>Second, <mark data-n=\"1\">I suggest that you go to bed earlier instead of staying up late to play on your phone.</mark> <mark data-n=\"2\">Only by getting enough sleep can we stay focused at school.</mark> Besides, you should also do some exercise every day, even if it is just a short walk after dinner.</p><p><mark data-n=\"3\">The more exercise we do, the more energetic we will feel.</mark> I used to feel tired all the time, but after I started running every morning, I became much healthier and happier. I hope these tips can help you feel better soon.</p><p>Remember, a healthy body is the key to a wonderful school life. Take care of yourself! Best wishes, Li Hua</p>",
+          notes: [
+            { n: 1, text: "用 “instead of” 对比两种行为，清楚表达建议，是提建议类作文的常用加分句式。" },
+            { n: 2, text: "用 “only by + doing” 开头引出部分倒装句（can we...），语气更强烈，表达更正式。" },
+            { n: 3, text: "用 “the more..., the more...” 句式表达两者的正相关关系，是非常典型的加分句型。" },
+          ]
+        },
+        {
+          title: "How to Keep a Healthy Lifestyle",
+          text: "Nowadays, more and more students care about how to keep a healthy lifestyle, and I would like to share my own experience. In the past, I often ate too much junk food and spent hours playing computer games, so I always felt tired and had trouble sleeping. After talking with my parents, I decided to make some changes. Now I eat more vegetables and drink more water every day instead of drinking soft drinks. I also go jogging with my father three times a week. Not only has exercise made my body stronger, but it has also improved my mood. Besides, I try to sleep for at least eight hours every night, because enough sleep helps my brain work better during lessons. My classmates have noticed that I look more energetic than before. I truly believe that only by building good habits step by step can we enjoy a healthy and happy life. I hope more students can try these simple changes too.",
+          cn: "如今，越来越多的学生开始关注如何保持健康的生活方式，我想分享一下自己的经历。过去，我常常吃太多垃圾食品，还花很多时间打电脑游戏，所以总是感到疲惫，还睡不好觉。和父母谈过之后，我决定做出一些改变。现在我每天多吃蔬菜、多喝水，而不是喝碳酸饮料。我还会和爸爸一起每周慢跑三次。运动不仅让我的身体更强壮，也让我的心情变得更好。此外，我每晚尽量睡足八个小时，因为充足的睡眠有助于我在课堂上更好地动脑。同学们都注意到我比以前看起来更有活力了。我真心相信，只有一步步养成好习惯，我们才能享受健康快乐的生活。我希望更多同学也能尝试这些简单的改变。",
+          html: "<p>Nowadays, more and more students care about how to keep a healthy lifestyle, and I would like to share my own experience. In the past, I often ate too much junk food and spent hours playing computer games, so I always felt tired and had trouble sleeping. After talking with my parents, I decided to make some changes.</p><p><mark data-n=\"1\">Now I eat more vegetables and drink more water every day instead of drinking soft drinks.</mark> I also go jogging with my father three times a week. <mark data-n=\"2\">Not only has exercise made my body stronger, but it has also improved my mood.</mark></p><p>Besides, I try to sleep for at least eight hours every night, because enough sleep helps my brain work better during lessons. My classmates have noticed that I look more energetic than before. <mark data-n=\"3\">I truly believe that only by building good habits step by step can we enjoy a healthy and happy life.</mark></p><p>I hope more students can try these simple changes too.</p>",
+          notes: [
+            { n: 1, text: "用 “instead of” 对比过去和现在的不同习惯，突出变化，表达更清晰。" },
+            { n: 2, text: "用 “not only...but also...” 倒装结构（has exercise）表达运动带来的双重好处，句式更有力度。" },
+            { n: 3, text: "用 “only by + doing...can...” 部分倒装句作为结尾总结，语气坚定，是很好的加分收尾句。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "My Healthy Habits", en: "I think staying healthy is very important for students. Every morning, I drink a glass of milk and eat an egg for breakfast. At school, I try to eat more vegetables and less meat at lunch. After school, I play badminton with my classmates for about thirty minutes. This helps me relax and keep fit at the same time. At night, I go to bed before ten o'clock so that I can get enough sleep. I also try not to spend too much time watching TV or playing computer games. I believe that these small habits can help me grow up healthily and study better every day.", cn: "我认为保持健康对学生来说非常重要。每天早上，我喝一杯牛奶，吃一个鸡蛋当早餐。在学校，午饭时我会尽量多吃蔬菜、少吃肉。放学后，我会和同学们一起打大约三十分钟的羽毛球，这既能让我放松，又能帮我保持健康。晚上，我会在十点前睡觉，这样我就能保证充足的睡眠。我也尽量不花太多时间看电视或打电脑游戏。我相信这些小习惯能帮助我健康地成长，并且每天学习得更好。" },
+        { title: "A Letter about Keeping Fit", en: "Dear Chen Jie, How are you these days? I know you have been busy with your study, but please remember to take care of your health. I suggest that you eat breakfast every morning, because it gives us energy for the whole morning. Also, try to drink more water instead of sugary drinks. After class, it is a good idea to walk in the school garden for a few minutes. This can help you relax your eyes and mind. Last but not least, please sleep earlier so that you won't feel tired the next day. I hope you can stay healthy and happy. Best wishes, Wang Fang", cn: "亲爱的陈杰，最近怎么样？我知道你最近学习很忙，但请记得照顾好自己的健康。我建议你每天早上都吃早饭，因为它能给我们整个上午提供能量。另外，尽量多喝水，少喝含糖饮料。下课后，到学校花园走几分钟是个不错的主意，这能帮你放松眼睛和大脑。最后但同样重要的是，请早点睡觉，这样第二天就不会感到疲惫了。希望你能保持健康快乐。祝好，王芳" },
+      ]
+    },
     vocab: [
       { word: "seat", pos: "n.", phonetic: "/siːt/", meaning: "座位", example: "Doctor: Take a seat, Helen.", exampleCn: "请坐，海伦。" },
       { word: "runny nose", pos: "n.", phonetic: "/ˈɹʌni/", meaning: "流鼻涕", example: "Helen: Not good ... I have a runny nose and a fever.", exampleCn: "不太好……我流鼻涕，还发烧。" },
@@ -866,6 +946,46 @@
     id: 3,
     title: "Unit 3 Growing Up",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "As I grow up, I have learned how to ___.", cn: "随着长大，我学会了如何___。" },
+        { en: "When I was younger, I used to ___, but now I ___.", cn: "小时候我常常___，但现在我___。" },
+        { en: "At first, I felt ___ about ___, but later I realized ___.", cn: "一开始我对___感到___，但后来我意识到___。" },
+        { en: "It was not until ___ that I understood how important ___ is.", cn: "直到___，我才明白___有多重要。" },
+        { en: "Growing up means learning to be more ___.", cn: "长大意味着学会变得更加___。" },
+        { en: "Although it was difficult to ___, I never gave up.", cn: "尽管___很困难，我从未放弃。" },
+        { en: "This experience taught me that ___.", cn: "这次经历教会了我___。" },
+        { en: "I believe that every trouble in growing up can make us ___.", cn: "我相信成长中的每一个烦恼都能让我们变得___。" },
+      ],
+      groupA: [
+        {
+          title: "Learning to Be Independent",
+          text: "When I was in primary school, I used to depend on my parents for almost everything, from packing my school bag to choosing my clothes. At first, I felt quite comfortable about this, because it seemed easy and relaxing. However, after I became a middle school student, I slowly realized that I needed to learn to take care of myself. Last year, my parents had to travel for a week, and I had to cook simple meals and manage my own time alone. Although it was difficult at the beginning, I never gave up, and I finally learned to plan my homework and chores properly. It was not until that week that I understood how important independence is for growing up. Now I always try to solve small problems by myself before asking for help. This experience taught me that growing up means learning to trust myself and face challenges bravely. I am proud of the more confident person I have become.",
+          cn: "小学时，我几乎什么事情都依赖父母，从整理书包到挑选衣服都是如此。一开始我对此感到相当舒适，因为这看起来既轻松又简单。然而，升入初中之后，我渐渐意识到自己需要学会照顾自己。去年，我的父母要出差一周，我不得不独自做一些简单的饭菜并安排自己的时间。虽然一开始很困难，但我从未放弃，最终学会了合理地规划作业和家务。直到那一周，我才真正明白独立对于成长有多么重要。现在，我总是尝试在寻求帮助之前先自己解决小问题。这次经历教会了我，成长意味着学会相信自己、勇敢面对挑战。我为自己变得更加自信感到自豪。",
+          html: "<p>When I was in primary school, I used to depend on my parents for almost everything, from packing my school bag to choosing my clothes. <mark data-n=\"1\">At first, I felt quite comfortable about this, because it seemed easy and relaxing.</mark> However, after I became a middle school student, I slowly realized that I needed to learn to take care of myself.</p><p>Last year, my parents had to travel for a week, and I had to cook simple meals and manage my own time alone. <mark data-n=\"2\">Although it was difficult at the beginning, I never gave up, and I finally learned to plan my homework and chores properly.</mark> <mark data-n=\"3\">It was not until that week that I understood how important independence is for growing up.</mark></p><p>Now I always try to solve small problems by myself before asking for help. This experience taught me that growing up means learning to trust myself and face challenges bravely. I am proud of the more confident person I have become.</p>",
+          notes: [
+            { n: 1, text: "用 “at first...” 开头表明最初的感受，为后文的转折做铺垫，结构清晰。" },
+            { n: 2, text: "用 although 引导让步状语从句，突出克服困难的过程，使叙述更有说服力。" },
+            { n: 3, text: "用 “It was not until...that...” 强调句型，突出顿悟的那一刻，是非常地道的加分句式。" },
+          ]
+        },
+        {
+          title: "A Trouble I Had in Growing Up",
+          text: "Growing up is not always easy, and I remember a time when I had a difficult problem with my best friend. Last term, Chen Jie and I had a big argument because we misunderstood each other about a group project. At first, I felt angry and refused to talk to her, but later I realized that staying silent only made things worse. One evening, my mother told me that true friendship needs honest communication, no matter how hard it feels. Encouraged by her words, I finally decided to write Chen Jie a letter to explain my true feelings. To my surprise, she had also been thinking about apologizing to me. The more we talked honestly, the closer our friendship became. This small trouble taught me that growing up means learning to solve problems with patience and courage instead of running away from them. Since then, I have become braver about expressing my feelings to the people I care about.",
+          cn: "成长并不总是容易的，我记得有一次我和最好的朋友之间遇到了一个棘手的问题。上学期，陈杰和我因为误会了彼此在小组作业中的意思而发生了一次大争吵。一开始我感到很生气，拒绝和她说话，但后来我意识到保持沉默只会让事情变得更糟。一天晚上，妈妈告诉我，真正的友谊需要坦诚的沟通，无论这有多难。受到她的鼓励，我最终决定给陈杰写一封信，解释我真实的想法。令我惊讶的是，她也一直在考虑要向我道歉。我们越是坦诚地交谈，我们的友谊就越亲密。这个小小的烦恼教会了我，成长意味着学会用耐心和勇气去解决问题，而不是逃避它们。从那以后，我在向我在意的人表达感受时变得更加勇敢了。",
+          html: "<p>Growing up is not always easy, and I remember a time when I had a difficult problem with my best friend. Last term, Chen Jie and I had a big argument because we misunderstood each other about a group project. <mark data-n=\"1\">At first, I felt angry and refused to talk to her, but later I realized that staying silent only made things worse.</mark></p><p>One evening, my mother told me that true friendship needs honest communication, no matter how hard it feels. <mark data-n=\"2\">Encouraged by her words, I finally decided to write Chen Jie a letter to explain my true feelings.</mark> To my surprise, she had also been thinking about apologizing to me.</p><p><mark data-n=\"3\">The more we talked honestly, the closer our friendship became.</mark> This small trouble taught me that growing up means learning to solve problems with patience and courage instead of running away from them. Since then, I have become braver about expressing my feelings to the people I care about.</p>",
+          notes: [
+            { n: 1, text: "用 “at first..., but later...” 对比前后态度的变化，展现心理成长过程。" },
+            { n: 2, text: "用过去分词短语 “Encouraged by her words” 作状语置于句首，使句子更简洁、更有书面语感。" },
+            { n: 3, text: "用 “the more..., the more...” 句式表达谈话与友谊加深之间的正相关关系，是很好的加分句型。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "A Problem I Had with My Parents", en: "Last month, I had a small problem with my parents about using my phone. I wanted to play games after finishing my homework, but my parents thought it would affect my sleep. At first, I felt upset and thought they didn't understand me. Later, we sat down and talked about it calmly. I agreed to use my phone for only thirty minutes a day, and my parents agreed to trust me more. After that, our relationship became better, and I also slept earlier than before. This small trouble taught me that talking things through with family is much better than arguing. I have learned to be more patient and understanding as I grow up.", cn: "上个月，我和父母因为使用手机的问题发生了一点小矛盾。我想在做完作业后玩游戏，但父母觉得这会影响我的睡眠。一开始我感到很沮丧，觉得他们不理解我。后来，我们坐下来平静地谈了谈。我同意每天只用手机三十分钟，父母也同意更加信任我。那之后，我们的关系变好了，我睡觉也比以前早了。这个小烦恼教会了我，和家人好好沟通远比争吵更有用。在成长的过程中，我也学会了更有耐心、更会理解别人。" },
+        { title: "Becoming More Confident", en: "When I was younger, I was always too shy to speak in front of the class. Whenever the teacher asked me a question, my face would turn red and I could not say a word. Last year, I decided to join the school speech club to change this. At first, it was really hard for me to stand on the stage. However, with the help of my teacher and classmates, I practised again and again. Slowly, I became braver and more confident. Last week, I even won second place in a school speech competition. This experience taught me that growing up is about facing our fears step by step.", cn: "小时候，我总是太害羞，不敢在全班面前发言。每当老师问我问题，我的脸就会涨红，一个字也说不出来。去年，我决定加入学校的演讲社团来改变这一点。一开始，站在台上对我来说真的很难。然而，在老师和同学的帮助下，我一次又一次地练习。渐渐地，我变得更勇敢、更自信了。上周，我甚至在学校演讲比赛中获得了第二名。这次经历教会我，成长就是一步一步地去面对我们的恐惧。" },
+      ]
+    },
     vocab: [
       { word: "grade", pos: "n.", phonetic: "/ɡɹeɪd/", meaning: "成绩；分数", example: "Judy: Well, my parents aren't happy with my grades.", exampleCn: "唉，我父母对我的成绩不满意。" },
       { word: "term", pos: "n.", phonetic: "/tɜːm/", meaning: "学期", example: "Lily: Weren't they pretty good this term?", exampleCn: "你这学期成绩不是挺好吗？" },
@@ -1275,6 +1395,46 @@
     id: 4,
     title: "Unit 4 The Wonders of Nature",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Last summer, I had the chance to visit ___, which is famous for ___.", cn: "去年夏天，我有机会参观___，它以___而闻名。" },
+        { en: "As soon as I arrived at ___, I was amazed by ___.", cn: "一到___，我就被___惊艳到了。" },
+        { en: "The most impressive part of the trip was ___.", cn: "这次旅行中最令人印象深刻的部分是___。" },
+        { en: "Standing in front of ___, I felt ___.", cn: "站在___前，我感到___。" },
+        { en: "I will never forget the moment when ___.", cn: "我永远不会忘记___的那一刻。" },
+        { en: "Not only is ___ beautiful, but it is also ___.", cn: "___不仅美丽，而且___。" },
+        { en: "It is said that ___, which makes the place even more special.", cn: "据说___，这让这个地方更加特别。" },
+        { en: "This trip made me realize how wonderful nature is.", cn: "这次旅行让我意识到大自然是多么神奇。" },
+      ],
+      groupA: [
+        {
+          title: "A Trip to the Grand Canyon",
+          text: "Last summer, I had the chance to visit the Grand Canyon with my parents, which is famous for its amazing size and colourful rocks. As soon as I arrived at the edge, I was amazed by the huge valley stretching out in front of me. The most impressive part of the trip was watching the sunset, when the whole canyon turned golden and orange. Standing in front of such a magnificent view, I felt extremely small, as if I were just a tiny dot in the world. Not only is the Grand Canyon beautiful, but it is also full of history, because it took millions of years for the river to carve out the rocks. It is said that the canyon is over one thousand metres deep in some places. I will never forget the moment when I heard the wind blowing softly through the valley. This trip made me realize how wonderful nature truly is.",
+          cn: "去年夏天，我有机会和父母一起参观大峡谷，它以巨大的规模和色彩斑斓的岩石而闻名。一到峡谷边缘，我就被眼前延伸出去的巨大山谷惊艳到了。这次旅行中最令人印象深刻的部分是看日落，那时整个峡谷都变成了金色和橙色。站在这样壮丽的景色前，我感到自己极其渺小，仿佛只是世界上的一个小点。大峡谷不仅美丽，而且充满历史感，因为河流花了数百万年才雕刻出这些岩石。据说峡谷有些地方深度超过一千米。我永远不会忘记听到风轻轻吹过山谷的那一刻。这次旅行让我真正意识到大自然是多么神奇。",
+          html: "<p>Last summer, I had the chance to visit the Grand Canyon with my parents, which is famous for its amazing size and colourful rocks. <mark data-n=\"1\">As soon as I arrived at the edge, I was amazed by the huge valley stretching out in front of me.</mark> The most impressive part of the trip was watching the sunset, when the whole canyon turned golden and orange.</p><p><mark data-n=\"2\">Standing in front of such a magnificent view, I felt extremely small, as if I were just a tiny dot in the world.</mark> <mark data-n=\"3\">Not only is the Grand Canyon beautiful, but it is also full of history, because it took millions of years for the river to carve out the rocks.</mark> It is said that the canyon is over one thousand metres deep in some places.</p><p>I will never forget the moment when I heard the wind blowing softly through the valley. This trip made me realize how wonderful nature truly is.</p>",
+          notes: [
+            { n: 1, text: "用 “as soon as” 引导时间状语从句，表示“一……就……”，突出动作发生的紧接性。" },
+            { n: 2, text: "用现在分词短语 “Standing in front of...” 作状语，加上 as if 虚拟语气，使描写更生动、更有画面感。" },
+            { n: 3, text: "用 “not only...but also...” 倒装句型连接两个方面的特点，描写更全面，是很典型的加分句式。" },
+          ]
+        },
+        {
+          title: "The Beauty of Jiuzhaigou",
+          text: "During the National Day holiday, my family and I travelled to Jiuzhaigou, which is famous for its colourful lakes and green mountains. As soon as we entered the valley, I was amazed by the clear water, which looked like a mirror reflecting the blue sky. The most impressive part of the trip was a lake called the Five-Colour Pool, where the water showed different shades of blue and green at the same time. Standing beside the lake, I felt as if I had stepped into a fairy tale. It is said that the colours of the water change with the seasons, which makes the place even more magical. We also saw several waterfalls flowing gently down the mountains. I will never forget the moment when a rainbow appeared above the waterfall after a short rain. This wonderful journey taught me that nature can create beauty far beyond our imagination.",
+          cn: "国庆假期，我和家人去九寨沟旅游，它以五彩斑斓的湖泊和青翠的群山而闻名。一进入山谷，我就被清澈的水惊艳到了，它看起来就像一面映照着蓝天的镜子。这次旅行中最令人印象深刻的部分是一个叫“五彩池”的湖泊，池水同时呈现出不同深浅的蓝色和绿色。站在湖边，我感觉自己仿佛走进了童话故事里。据说水的颜色会随季节变化，这让这个地方更加神奇。我们还看到几处瀑布缓缓从山上流下。我永远不会忘记那一刻：短暂的雨后，瀑布上方出现了一道彩虹。这次美妙的旅行教会了我，大自然能创造出远超我们想象的美丽。",
+          html: "<p>During the National Day holiday, my family and I travelled to Jiuzhaigou, which is famous for its colourful lakes and green mountains. <mark data-n=\"1\">As soon as we entered the valley, I was amazed by the clear water, which looked like a mirror reflecting the blue sky.</mark> The most impressive part of the trip was a lake called the Five-Colour Pool, where the water showed different shades of blue and green at the same time.</p><p><mark data-n=\"2\">Standing beside the lake, I felt as if I had stepped into a fairy tale.</mark> <mark data-n=\"3\">It is said that the colours of the water change with the seasons, which makes the place even more magical.</mark> We also saw several waterfalls flowing gently down the mountains.</p><p>I will never forget the moment when a rainbow appeared above the waterfall after a short rain. This wonderful journey taught me that nature can create beauty far beyond our imagination.</p>",
+          notes: [
+            { n: 1, text: "用 “as soon as” 引导时间状语从句，并借助非限定性定语从句 which looked like... 补充描写，层次丰富。" },
+            { n: 2, text: "用 as if 引导虚拟语气，表达“仿佛”的感觉，使描写更形象生动。" },
+            { n: 3, text: "用 “it is said that...” 句型引出传说或说法，增加文章的趣味性与可信度。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "A Visit to Guilin", en: "Last autumn, I visited Guilin with my family, which is famous for its beautiful mountains and rivers. As soon as we got on the boat, I was amazed by the green hills rising from the river on both sides. The water was so clear that we could see fish swimming under it. We also visited a cave with colourful lights inside, and it looked like a magical world. The most interesting part was taking photos on the bamboo raft while the sun was setting. I will never forget how peaceful and beautiful the scenery was. This trip made me understand why people say \"Guilin's scenery is the best under heaven.\" I hope I can visit this wonderful place again one day.", cn: "去年秋天，我和家人去了桂林旅游，桂林以美丽的山水而闻名。一上船，我就被两岸从江中耸起的青山惊艳到了。江水非常清澈，我们能看到鱼儿在水下游动。我们还参观了一个灯光绚丽的岩洞，看起来就像一个神奇的世界。最有趣的部分是在日落时分乘坐竹筏拍照。我永远不会忘记那景色是多么宁静又美丽。这次旅行让我明白了为什么人们说“桂林山水甲天下”。我希望有一天能再次造访这个美妙的地方。" },
+        { title: "The Wonder of the Stars", en: "Last month, my father took me to the countryside to watch the stars for the first time. As soon as the sky turned dark, I was amazed by the thousands of stars shining above us. In the city, I could never see so many stars because of the bright lights. My father pointed out some star patterns and told me interesting stories about them. We lay on the grass and talked quietly while watching the sky. It was the first time I truly felt how huge and mysterious the universe is. I will never forget that peaceful night under the stars. This experience made me love nature even more than before.", cn: "上个月，爸爸第一次带我去乡下看星星。天一变暗，我就被头顶上成千上万颗闪烁的星星惊艳到了。在城市里，因为灯光太亮，我从来看不到这么多星星。爸爸指出了几个星座，还给我讲了一些有趣的故事。我们躺在草地上，一边静静地聊天一边看着天空。那是我第一次真正感受到宇宙是多么浩瀚而神秘。我永远不会忘记那个在星空下度过的宁静夜晚。这次经历让我比以前更加热爱大自然了。" },
+      ]
+    },
     vocab: [
       { word: "trip", pos: "n.", phonetic: "/tɹɪp/", meaning: "旅行", example: "Yaming: How was your trip?", exampleCn: "你的旅行怎么样？" },
       { word: "waterfall", pos: "n.", phonetic: "/ˈwɔːtəfɔːl/", meaning: "瀑布", example: "Ella: We saw the Hukou Waterfall on the Yellow River.", exampleCn: "我们在黄河上看到了壶口瀑布。" },
@@ -1707,6 +1867,46 @@
     id: 5,
     title: "Unit 5 Nature's Temper",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Last ___, a terrible ___ hit our city/town.", cn: "去年___，一场可怕的___袭击了我们的城市/城镇。" },
+        { en: "Before the ___ came, we had already ___.", cn: "在___来临之前，我们已经___。" },
+        { en: "Suddenly, the sky turned dark and ___ began to ___.", cn: "突然，天空变暗，___开始___。" },
+        { en: "During the ___, everyone had to stay ___ for safety.", cn: "在___期间，为了安全，每个人都不得不呆在___。" },
+        { en: "Luckily, ___, so no one was hurt.", cn: "幸运的是，___，所以没有人受伤。" },
+        { en: "The ___ reminded us how powerful nature can be.", cn: "这场___提醒了我们大自然的力量有多强大。" },
+        { en: "After the storm, people worked together to ___.", cn: "暴风雨过后，人们齐心协力___。" },
+        { en: "This experience taught me the importance of ___ in an emergency.", cn: "这次经历让我明白了在紧急情况下___的重要性。" },
+      ],
+      groupA: [
+        {
+          title: "A Typhoon I Will Never Forget",
+          text: "Last August, a powerful typhoon hit our city, and I will never forget that frightening night. Before the typhoon came, the local news had already warned everyone to stay indoors and prepare enough food and water. In the afternoon, the sky suddenly turned dark, and the wind began to blow harder and harder. By evening, rain was pouring down heavily, and the trees outside our window were shaking violently. During the typhoon, my family and I had to stay away from the windows for safety, and we could hear the wind howling all night long. Luckily, our building was strong enough, so no one in our family was hurt, although some trees in the street were blown down. The next morning, when the storm finally passed, the sun came out again and the air felt fresh. This experience taught me how powerful nature can be, and it also reminded me of the importance of staying calm in an emergency.",
+          cn: "去年八月，一场强台风袭击了我们的城市，我永远不会忘记那个令人害怕的夜晚。台风来临之前，当地新闻已经提醒大家待在室内，并准备足够的食物和水。下午，天空突然变暗，风开始越刮越猛。到了傍晚，大雨倾盆而下，窗外的树木剧烈地摇晃着。台风期间，为了安全，我和家人不得不远离窗户，整夜都能听到呼啸的风声。幸运的是，我们的楼房足够坚固，虽然街上有些树被吹倒了，但家里没有人受伤。第二天早上，暴风雨终于过去，太阳重新出来，空气也变得清新。这次经历让我明白大自然的力量有多强大，也让我意识到在紧急情况下保持冷静的重要性。",
+          html: "<p>Last August, a powerful typhoon hit our city, and I will never forget that frightening night. <mark data-n=\"1\">Before the typhoon came, the local news had already warned everyone to stay indoors and prepare enough food and water.</mark> In the afternoon, the sky suddenly turned dark, and the wind began to blow harder and harder.</p><p>By evening, rain was pouring down heavily, and the trees outside our window were shaking violently. <mark data-n=\"2\">During the typhoon, my family and I had to stay away from the windows for safety, and we could hear the wind howling all night long.</mark> <mark data-n=\"3\">Luckily, our building was strong enough, so no one in our family was hurt, although some trees in the street were blown down.</mark></p><p>The next morning, when the storm finally passed, the sun came out again and the air felt fresh. This experience taught me how powerful nature can be, and it also reminded me of the importance of staying calm in an emergency.</p>",
+          notes: [
+            { n: 1, text: "用过去完成时 “had already warned” 表示台风来临之前已经发生的动作，时间逻辑清晰。" },
+            { n: 2, text: "用 “during...” 引出背景时间，再用 and 连接结果，句子信息量大但结构清晰。" },
+            { n: 3, text: "用 “luckily..., so..., although...” 多重逻辑连接词组合，既说明结果又补充对比信息，是很强的加分句式。" },
+          ]
+        },
+        {
+          title: "The Earthquake That Shocked Us",
+          text: "I will never forget the afternoon when a small earthquake shook our town for the first time. We were having a maths lesson when the classroom suddenly began to shake slightly, and the windows made a strange noise. At first, nobody understood what was happening, but our teacher quickly told us to hide under our desks for safety. During the earthquake, everyone stayed calm and followed the safety rules we had practised before in drills. Although the shaking only lasted for about ten seconds, it felt much longer to all of us. Luckily, the earthquake was not very strong, so no buildings were damaged and no one was hurt. After the shaking stopped, our teacher led us outside the building in an orderly line. This experience taught me the importance of staying calm and following instructions in an emergency.",
+          cn: "我永远不会忘记那个下午——我们镇上第一次发生轻微地震。当时我们正在上数学课，教室突然开始轻微摇晃，窗户也发出奇怪的响声。一开始没有人明白发生了什么，但老师很快让我们躲到课桌下保证安全。地震期间，大家都保持冷静，按照之前演练过的安全规则行动。虽然晃动只持续了大约十秒钟，但对我们所有人来说感觉长了很多。幸运的是，这次地震并不强烈，所以没有建筑物受损，也没有人受伤。晃动停止后，老师带领我们有序地走出教学楼。这次经历让我明白了紧急情况下保持冷静、听从指挥的重要性。",
+          html: "<p>I will never forget the afternoon when a small earthquake shook our town for the first time. We were having a maths lesson when the classroom suddenly began to shake slightly, and the windows made a strange noise. <mark data-n=\"1\">At first, nobody understood what was happening, but our teacher quickly told us to hide under our desks for safety.</mark></p><p><mark data-n=\"2\">During the earthquake, everyone stayed calm and followed the safety rules we had practised before in drills.</mark> Although the shaking only lasted for about ten seconds, it felt much longer to all of us. <mark data-n=\"3\">Luckily, the earthquake was not very strong, so no buildings were damaged and no one was hurt.</mark></p><p>After the shaking stopped, our teacher led us outside the building in an orderly line. This experience taught me the importance of staying calm and following instructions in an emergency.</p>",
+          notes: [
+            { n: 1, text: "用 “at first..., but...” 表达转折，突出危机下迅速反应的过程。" },
+            { n: 2, text: "用过去完成时 “had practised before” 说明之前演练的动作先于地震发生，时态使用准确。" },
+            { n: 3, text: "用 “luckily..., so...and...” 结构说明幸运的结果，逻辑清楚，是说明灾害结果常用的加分句式。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "A Heavy Rainstorm", en: "Last July, a heavy rainstorm hit our city for two days. Before the rain started, the weather report had already told us to stay at home. Suddenly, the sky turned dark and thunder began to roar loudly. During the rainstorm, water filled many streets, so cars could not move at all. Luckily, my family stayed safe at home, and we watched the rain from our window. After the storm, people worked together to clean the streets and remove the fallen branches. This experience reminded me how powerful nature can be and taught me to always listen to weather warnings carefully.", cn: "去年七月，一场暴雨袭击了我们的城市，持续了两天。暴雨开始之前，天气预报就已经提醒我们待在家中。突然，天空变暗，雷声开始轰隆作响。暴雨期间，许多街道都积满了水，汽车完全无法行驶。幸运的是，我们一家人安全地待在家里，从窗户看着外面的雨。暴雨过后，人们齐心协力清理街道，搬走倒下的树枝。这次经历让我意识到大自然的力量有多么强大，也让我学会了要时刻认真听从天气预警。" },
+        { title: "A Sandstorm in Spring", en: "Last spring, a strong sandstorm hit our city one afternoon. Before the sandstorm came, the sky was still blue, but it turned yellow very quickly. Suddenly, the wind began to blow sand everywhere, and we could hardly see the buildings across the street. During the sandstorm, everyone had to stay indoors with the windows closed tightly. Luckily, the sandstorm did not last long, so our school was not damaged. After it stopped, workers cleaned the dust from the streets and plants. This experience taught me the importance of protecting the environment, because fewer trees can make sandstorms happen more often.", cn: "去年春天的一个下午，一场强沙尘暴袭击了我们的城市。沙尘暴来临之前，天空还是蓝色的，但很快就变成了黄色。突然，狂风开始卷起沙子，到处都是，我们几乎看不清马路对面的建筑物。沙尘暴期间，每个人都不得不紧闭窗户待在室内。幸运的是，沙尘暴没有持续很久，所以我们的学校没有受损。沙尘暴停止后，工人们清理了街道和植物上的灰尘。这次经历让我明白了保护环境的重要性，因为树木减少会让沙尘暴发生得更频繁。" },
+      ]
+    },
     vocab: [
       { word: "typhoon", pos: "n.", phonetic: "/taɪˈfuːn/", meaning: "台风", example: "Haitao: Did your family have any trouble during the typhoon?", exampleCn: "台风期间你家遇到什么麻烦了吗？" },
       { word: "trouble", pos: "n.", phonetic: "/ˈtɹʌb(ə)l/", meaning: "麻烦；困难", example: "Haitao: Did your family have any trouble during the typhoon?", exampleCn: "台风期间你家遇到什么麻烦了吗？" },
@@ -2135,6 +2335,46 @@
     id: 6,
     title: "Unit 6 Crossing Cultures",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "In China, it is polite to ___, but in some other countries, people ___.", cn: "在中国，___是礼貌的，但在一些其他国家，人们___。" },
+        { en: "Before visiting another country, it is important to learn about its ___.", cn: "在访问另一个国家之前，了解它的___很重要。" },
+        { en: "I was surprised to learn that in ___, people usually ___.", cn: "我很惊讶地了解到，在___，人们通常___。" },
+        { en: "Different countries have different manners when it comes to ___.", cn: "在___方面，不同的国家有不同的礼仪。" },
+        { en: "If you don't know the local customs, you may accidentally ___.", cn: "如果你不了解当地的习俗，你可能会不小心___。" },
+        { en: "Through this experience, I learned to respect ___ between cultures.", cn: "通过这次经历，我学会了尊重文化之间的___。" },
+        { en: "Although our cultures are different, we still share the same ___.", cn: "尽管我们的文化不同，我们仍然有共同的___。" },
+        { en: "I believe that understanding other cultures can help us become more ___.", cn: "我相信了解其他文化能帮助我们变得更加___。" },
+      ],
+      groupA: [
+        {
+          title: "An Interesting Cultural Lesson",
+          text: "Last month, our school invited an English teacher named Mr. Smith to share stories about his country. Before his talk, I thought table manners were almost the same everywhere, but I soon learned how wrong I was. He told us that in China, it is polite to leave a little food on the plate, but in his country, people usually try to finish everything to show respect for the cook. I was surprised to learn that, in some Western countries, it is also impolite to make loud noises while eating soup. If you don't know these local customs, you may accidentally make the host feel uncomfortable during a meal. Mr. Smith also said that greeting styles are different: Chinese people often nod or shake hands, while people in his hometown sometimes give a light hug. Although our cultures are different in many ways, we still share the same hope of being kind to each other. Through this lesson, I learned to respect the differences between cultures.",
+          cn: "上个月，我们学校邀请了一位名叫史密斯先生的英语老师，和我们分享他国家的故事。在他演讲之前，我以为餐桌礼仪在哪里都差不多，但很快我就发现自己大错特错。他告诉我们，在中国，盘子里留一点食物是礼貌的表现，但在他的国家，人们通常会尽量吃完所有食物，以表示对厨师的尊重。我很惊讶地了解到，在一些西方国家，喝汤时发出很大的声音也被认为是不礼貌的。如果你不了解这些当地习俗，用餐时可能会不小心让主人感到不自在。史密斯先生还说，问候方式也不同：中国人经常点头或握手，而他家乡的人有时会轻轻拥抱。尽管我们的文化在很多方面不同，我们仍然有着对彼此友善的共同愿望。通过这堂课，我学会了尊重文化之间的差异。",
+          html: "<p>Last month, our school invited an English teacher named Mr. Smith to share stories about his country. <mark data-n=\"1\">Before his talk, I thought table manners were almost the same everywhere, but I soon learned how wrong I was.</mark> He told us that in China, it is polite to leave a little food on the plate, but in his country, people usually try to finish everything to show respect for the cook.</p><p>I was surprised to learn that, in some Western countries, it is also impolite to make loud noises while eating soup. <mark data-n=\"2\">If you don't know these local customs, you may accidentally make the host feel uncomfortable during a meal.</mark> Mr. Smith also said that greeting styles are different: Chinese people often nod or shake hands, while people in his hometown sometimes give a light hug.</p><p><mark data-n=\"3\">Although our cultures are different in many ways, we still share the same hope of being kind to each other.</mark> Through this lesson, I learned to respect the differences between cultures.</p>",
+          notes: [
+            { n: 1, text: "用 “before..., but...” 对比自己原来的想法与后来的认知变化，突出文章的转折与反思。" },
+            { n: 2, text: "用 if 条件状语从句说明不了解习俗可能带来的后果，逻辑清晰，是提醒类句子常用的加分句式。" },
+            { n: 3, text: "用 although 引导让步状语从句，表达“尽管不同但相通”的主题，升华了文章立意。" },
+          ]
+        },
+        {
+          title: "A Surprising Experience in a Foreign Restaurant",
+          text: "During the summer holiday, my family travelled abroad for the first time, and we had an unforgettable experience at a local restaurant. Before entering the restaurant, we had already learned a few basic phrases, but we still knew little about the local dining customs. I was surprised to learn that, in that country, people usually tip the waiter after the meal, which is quite different from the custom in China. If you don't know the local customs, you may accidentally forget to leave a tip and make the waiter feel confused. Luckily, a kind local woman at the next table noticed our confusion and gently explained the custom to us with a smile. Different countries have different manners when it comes to showing politeness, but kindness seems to be understood everywhere. Through this experience, I learned to respect the differences between cultures and to stay open when facing something unfamiliar. Although our languages were different, we managed to communicate through smiles and simple gestures.",
+          cn: "暑假期间，我们一家人第一次出国旅行，在一家当地餐厅经历了一件令人难忘的事。进餐厅之前，我们已经学了一些基本短语，但对当地的用餐习俗还知之甚少。我很惊讶地了解到，在那个国家，人们通常会在用餐后给服务员小费，这与中国的习惯很不一样。如果你不了解当地的习俗，可能会不小心忘记给小费，让服务员感到困惑。幸运的是，邻桌一位善良的当地女士注意到了我们的困惑，微笑着温和地向我们解释了这个习俗。在表达礼貌方面，不同国家有不同的方式，但善意似乎在哪里都能被理解。通过这次经历，我学会了尊重文化之间的差异，在面对陌生的事物时保持开放的心态。尽管我们的语言不同，我们还是通过微笑和简单的手势成功地进行了交流。",
+          html: "<p>During the summer holiday, my family travelled abroad for the first time, and we had an unforgettable experience at a local restaurant. <mark data-n=\"1\">Before entering the restaurant, we had already learned a few basic phrases, but we still knew little about the local dining customs.</mark> I was surprised to learn that, in that country, people usually tip the waiter after the meal, which is quite different from the custom in China.</p><p>If you don't know the local customs, you may accidentally forget to leave a tip and make the waiter feel confused. <mark data-n=\"2\">Luckily, a kind local woman at the next table noticed our confusion and gently explained the custom to us with a smile.</mark> Different countries have different manners when it comes to showing politeness, but kindness seems to be understood everywhere.</p><p>Through this experience, I learned to respect the differences between cultures and to stay open when facing something unfamiliar. <mark data-n=\"3\">Although our languages were different, we managed to communicate through smiles and simple gestures.</mark></p>",
+          notes: [
+            { n: 1, text: "用过去完成时 “had already learned” 与一般过去时对比，说明动作先后，表达更精确。" },
+            { n: 2, text: "用生动的细节描写（a kind local woman...with a smile）增强真实感和画面感，是记叙文的加分亮点。" },
+            { n: 3, text: "用 although 引导让步状语从句，呼应主题“跨越文化”，结尾升华主题。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "Different Greeting Customs", en: "Last week, our class had a talk about greeting customs around the world. I was surprised to learn that, in some countries, people kiss each other's cheeks when they meet, while in China, people usually shake hands or just say hello. In Japan, people often bow to show respect instead of shaking hands. If you don't know these customs, you might feel confused when visiting another country. Our teacher said that different countries have different manners, but all of them show friendliness and respect in their own way. After this talk, I learned to respect these differences instead of thinking one way is better than another. I think learning about other cultures makes our life more interesting.", cn: "上周，我们班上了一堂关于世界各地问候习俗的课。我很惊讶地了解到，在一些国家，人们见面时会亲吻脸颊，而在中国，人们通常握手或只是打个招呼。在日本，人们常常鞠躬以示尊重，而不是握手。如果你不了解这些习俗，去另一个国家旅行时可能会感到困惑。老师说，不同的国家有不同的礼仪，但它们都以自己的方式表达友好和尊重。上完这堂课后，我学会了尊重这些差异，而不是认为某一种方式比另一种更好。我认为了解其他文化能让我们的生活更有趣。" },
+        { title: "My Foreign Friend's Birthday Party", en: "Last month, I was invited to my foreign friend's birthday party for the first time. Before going, my mother reminded me to bring a small gift, because this is polite in most cultures. At the party, I was surprised to learn that everyone sang a special birthday song and then my friend blew out the candles before cutting the cake. I also noticed that people often gave hugs to show happiness, which is different from the way we usually celebrate in China. Although the party was different from the ones I usually attend, I had a wonderful time and made new friends. This experience taught me that crossing cultures can be fun and exciting if we keep an open mind.", cn: "上个月，我第一次被邀请参加外国朋友的生日派对。出发前，妈妈提醒我要带一份小礼物，因为这在大多数文化里都是礼貌的表现。在派对上，我惊讶地了解到大家会唱一首特别的生日歌，然后我的朋友会在切蛋糕前先吹灭蜡烛。我还注意到人们常常用拥抱来表达开心，这和我们在中国通常的庆祝方式不太一样。虽然这个派对和我平时参加的派对不一样，但我度过了愉快的时光，还交到了新朋友。这次经历让我明白，只要我们保持开放的心态，跨越文化可以是有趣又令人兴奋的事情。" },
+      ]
+    },
     vocab: [
       { word: "manner", pos: "n.", phonetic: "/ˈmænə/", meaning: "方式；礼仪（复数 manners）", example: "Hongli: But English table manners are so confusing that I'm a little worried.", exampleCn: "但是英国的餐桌礼仪太让人困惑了，我有点担心。" },
       { word: "confusing", pos: "adj.", phonetic: "/kənˈfjuːzɪŋ/", meaning: "令人困惑的", example: "Hongli: But English table manners are so confusing that I'm a little worried.", exampleCn: "但是英国的餐桌礼仪太让人困惑了，我有点担心。" },
@@ -2567,6 +2807,46 @@
     id: 7,
     title: "Unit 7 A Good Read",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "I would like to recommend a book called ___, which is written by ___.", cn: "我想推荐一本叫做___的书，它是由___写的。" },
+        { en: "The book mainly tells a story about ___.", cn: "这本书主要讲述了一个关于___的故事。" },
+        { en: "What impressed me most was ___.", cn: "最让我印象深刻的是___。" },
+        { en: "The main character, ___, is brave/kind/clever enough to ___.", cn: "主人公___足够勇敢/善良/聪明，能够___。" },
+        { en: "Through reading this book, I learned that ___.", cn: "通过读这本书，我明白了___。" },
+        { en: "Although the story sounds simple, it teaches us a deep lesson about ___.", cn: "尽管这个故事听起来很简单，但它教会了我们关于___的深刻道理。" },
+        { en: "I couldn't put the book down until ___.", cn: "我一直读到___才放下这本书。" },
+        { en: "I strongly recommend this book to anyone who ___.", cn: "我强烈推荐这本书给任何___的人。" },
+      ],
+      groupA: [
+        {
+          title: "My Favourite Book: Charlotte's Web",
+          text: "I would like to recommend a wonderful book called Charlotte's Web, written by E. B. White. The book tells a story about a little pig named Wilbur and a clever spider named Charlotte who becomes his best friend. When Wilbur's life is in danger, Charlotte decides to save him by writing special words in her web, such as \"some pig\" and \"terrific\". What impressed me most was how Charlotte used her own wisdom and courage to help her friend, even though she knew it would cost her a lot of energy. The main character, Charlotte, is kind and clever enough to change the way people see Wilbur, simply through her web designs. Although the story sounds simple, it teaches us a deep lesson about friendship, sacrifice and loyalty. I couldn't put the book down until I finished the last page, because I wanted to know Wilbur's fate. Through reading this book, I learned that true friends are always willing to help each other.",
+          cn: "我想推荐一本很棒的书，叫做《夏洛的网》，作者是E.B.怀特。这本书讲述了一只名叫威尔伯的小猪和一只聪明的蜘蛛夏洛成为好朋友的故事。当威尔伯的生命受到威胁时，夏洛决定通过在网上织出诸如“了不起的猪”和“了不起”这样的字来拯救它。最让我印象深刻的是，夏洛是如何用她自己的智慧和勇气来帮助朋友的，尽管她知道这会耗费她很多精力。主人公夏洛足够善良、聪明，仅仅通过她的蜘蛛网设计，就改变了人们看待威尔伯的方式。尽管这个故事听起来很简单，但它教会了我们关于友谊、牺牲和忠诚的深刻道理。我一直读到最后一页才放下这本书，因为我想知道威尔伯的命运。通过读这本书，我明白了真正的朋友总是愿意互相帮助。",
+          html: "<p>I would like to recommend a wonderful book called Charlotte's Web, written by E. B. White. The book tells a story about a little pig named Wilbur and a clever spider named Charlotte who becomes his best friend. When Wilbur's life is in danger, Charlotte decides to save him by writing special words in her web, such as \"some pig\" and \"terrific\".</p><p><mark data-n=\"1\">What impressed me most was how Charlotte used her own wisdom and courage to help her friend, even though she knew it would cost her a lot of energy.</mark> The main character, Charlotte, is kind and clever enough to change the way people see Wilbur, simply through her web designs. <mark data-n=\"2\">Although the story sounds simple, it teaches us a deep lesson about friendship, sacrifice and loyalty.</mark></p><p><mark data-n=\"3\">I couldn't put the book down until I finished the last page, because I wanted to know Wilbur's fate.</mark> Through reading this book, I learned that true friends are always willing to help each other.</p>",
+          notes: [
+            { n: 1, text: "用 “what impressed me most was...” 主语从句句型引出重点内容，是读后感类作文常用的加分开头方式。" },
+            { n: 2, text: "用 although 引导让步状语从句，突出简单故事背后的深刻道理，升华主题。" },
+            { n: 3, text: "用 “couldn't put the book down until...” 这一地道表达形容读书入迷的状态，比简单说 “I liked the book very much” 更生动。" },
+          ]
+        },
+        {
+          title: "My Favourite Book: The Little Prince",
+          text: "I would like to recommend a touching book called The Little Prince, written by Antoine de Saint-Exupéry. The book tells a story about a little prince who travels from his small planet to Earth and meets a fox and a pilot. What impressed me most was the conversation between the little prince and the fox, who says that the most important things in life cannot be seen with our eyes, but only felt with our hearts. The main character is pure and honest enough to see the real meaning of friendship and love that many adults have forgotten. Although the story sounds like a simple fairy tale, it teaches us a deep lesson about what truly matters in life. I couldn't put the book down until I reached the final page, because I was eager to know whether the little prince would return home. Through reading this book, I learned that we should look at the world with a simple and kind heart, just like a child does.",
+          cn: "我想推荐一本感人的书，叫做《小王子》，作者是安托万·德·圣-埃克苏佩里。这本书讲述了一个小王子从他的小星球来到地球旅行，并遇到一只狐狸和一名飞行员的故事。最让我印象深刻的是小王子和狐狸之间的对话，狐狸说生命中最重要的东西是眼睛看不见的，只能用心去感受。主人公足够纯真、诚实，能够看清许多大人早已遗忘的友谊和爱的真正意义。尽管这个故事听起来像一个简单的童话，但它教会了我们关于生命中真正重要之事的深刻道理。我一直读到最后一页才放下这本书，因为我迫切想知道小王子是否会回到自己的星球。通过读这本书，我明白了我们应该像孩子一样，用一颗简单善良的心去看待这个世界。",
+          html: "<p>I would like to recommend a touching book called The Little Prince, written by Antoine de Saint-Exupéry. The book tells a story about a little prince who travels from his small planet to Earth and meets a fox and a pilot. <mark data-n=\"1\">What impressed me most was the conversation between the little prince and the fox, who says that the most important things in life cannot be seen with our eyes, but only felt with our hearts.</mark></p><p><mark data-n=\"2\">The main character is pure and honest enough to see the real meaning of friendship and love that many adults have forgotten.</mark> <mark data-n=\"3\">Although the story sounds like a simple fairy tale, it teaches us a deep lesson about what truly matters in life.</mark> I couldn't put the book down until I reached the final page, because I was eager to know whether the little prince would return home.</p><p>Through reading this book, I learned that we should look at the world with a simple and kind heart, just like a child does.</p>",
+          notes: [
+            { n: 1, text: "用主语从句 “what impressed me most was...” 加上非限定性定语从句（who says...），信息密度高且逻辑清晰。" },
+            { n: 2, text: "用 “... enough to ...” 结构说明主人公的特点和能力，表达简洁有力。" },
+            { n: 3, text: "用 although 引导让步状语从句，对比故事表面的简单与内涵的深刻，是读后感结尾升华的常用句式。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "A Book Report on Journey to the West", en: "I would like to recommend a classic book called Journey to the West, which is written by Wu Cheng'en. The book mainly tells a story about a monk and his three disciples travelling to the west to get holy books. What impressed me most was the main character, Sun Wukong, who is brave and clever enough to defeat many monsters on the journey. Although the story happened long ago, it still teaches us about courage, teamwork and never giving up. I couldn't put the book down until I finished reading about their final adventure. Through reading this book, I learned that we can overcome any difficulty if we keep trying with our friends. I strongly recommend this book to anyone who loves exciting adventure stories.", cn: "我想推荐一本经典的书，叫做《西游记》，作者是吴承恩。这本书主要讲述了一个和尚和他的三个徒弟去西天取经的故事。最让我印象深刻的是主人公孙悟空，他足够勇敢聪明，能够在路上打败许多妖怪。尽管这个故事发生在很久以前，但它仍然教会我们关于勇气、团队合作和永不放弃的道理。我一直读到他们最后一次冒险的故事才放下这本书。通过读这本书，我明白了只要我们和朋友一起坚持努力，就能克服任何困难。我强烈推荐这本书给任何喜欢刺激冒险故事的人。" },
+        { title: "A Book Report on Harry Potter", en: "I would like to recommend an exciting book called Harry Potter, which is written by J. K. Rowling. The book mainly tells a story about a young wizard named Harry Potter who studies magic at a special school. What impressed me most was the strong friendship between Harry and his two best friends, Ron and Hermione. The main character, Harry, is brave enough to face great danger to protect the people he loves. Through reading this book, I learned that friendship and courage can help us through the hardest times. I couldn't put the book down until I finished the whole story. I strongly recommend this book to anyone who enjoys magical and exciting adventures.", cn: "我想推荐一本精彩的书，叫做《哈利·波特》，作者是J.K.罗琳。这本书主要讲述了一个名叫哈利·波特的年轻巫师在一所特殊学校学习魔法的故事。最让我印象深刻的是哈利和他的两个好朋友罗恩、赫敏之间深厚的友谊。主人公哈利足够勇敢，能够面对巨大的危险去保护他所爱的人。通过读这本书，我明白了友谊和勇气能帮助我们度过最艰难的时刻。我一直读到整个故事结束才放下这本书。我强烈推荐这本书给任何喜欢神奇又刺激的冒险故事的人。" },
+      ]
+    },
     vocab: [
       { word: "recently", pos: "adv.", phonetic: "/ˈɹiːsəntli/", meaning: "最近", example: "Peter: What have you read recently, Fu Xing?", exampleCn: "你最近读了什么书，Fu Xing？" },
       { word: "fantasy", pos: "n.", phonetic: "/ˈfæntəsi/", meaning: "奇幻；幻想", example: "Fu Xing: It's a fantasy classic about a girl who gets lost in a magical world.", exampleCn: "这是一部关于一个女孩迷失在魔法世界的奇幻经典。" },
@@ -2992,6 +3272,46 @@
     id: 8,
     title: "Unit 8 Making a Difference",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Last ___, I decided to do something meaningful by ___.", cn: "去年___，我决定做一件有意义的事，即___。" },
+        { en: "At first, I was not sure whether I could ___, but I decided to try.", cn: "一开始，我不确定自己是否能___，但我决定试一试。" },
+        { en: "I will never forget the smile on ___'s face when ___.", cn: "我永远不会忘记___脸上的笑容，当___的时候。" },
+        { en: "Although it was not easy to ___, I felt proud that I kept trying.", cn: "尽管___并不容易，我为自己坚持尝试而感到自豪。" },
+        { en: "This small act of kindness made a big difference to ___.", cn: "这个小小的善举给___带来了很大的改变。" },
+        { en: "I realized that even one person can ___ if they really try.", cn: "我意识到，如果真心努力，即使一个人也能___。" },
+        { en: "Since then, I have continued to ___ whenever I have the chance.", cn: "从那以后，只要有机会，我都会继续___。" },
+        { en: "I believe that making a difference does not have to be ___; small actions matter too.", cn: "我相信让世界变得不同不一定要___；小小的行动也同样重要。" },
+      ],
+      groupA: [
+        {
+          title: "Helping an Old Man Find His Way",
+          text: "Last Saturday afternoon, I decided to do something meaningful by volunteering at the community centre near my home. At first, I was not sure whether I could really help anyone, but I decided to try anyway. While I was tidying up the reading room, an old man walked in and looked confused, because he could not remember how to get back to his flat. I will never forget the smile on his face when I offered to walk him home carefully. Although it was not easy to communicate with him at first, I felt proud that I kept trying and listened patiently until I understood where he lived. On the way, we talked about his garden and his grandchildren, and he told me stories about his younger days. This small act of kindness made a big difference to him, because he felt safe and cared for instead of lost and worried. I realized that even one person can make someone's day brighter if they really try.",
+          cn: "上周六下午，我决定做一件有意义的事——在家附近的社区中心做志愿者。一开始，我不确定自己是否真的能帮上忙，但我还是决定试一试。当我正在整理阅览室时，一位老爷爷走了进来，看起来十分困惑，因为他不记得该怎么回自己的公寓了。我永远不会忘记当我提出小心地送他回家时，他脸上露出的笑容。尽管一开始和他交流并不容易，但我为自己坚持耐心倾听、直到弄清楚他住在哪里而感到自豪。在路上，我们聊起了他的花园和孙辈，他给我讲了很多他年轻时的故事。这个小小的善举给他带来了很大的改变，因为他感到的是安全和关爱，而不是迷失和焦虑。我意识到，如果真心努力，即使一个人也能让别人的一天变得更明亮。",
+          html: "<p>Last Saturday afternoon, I decided to do something meaningful by volunteering at the community centre near my home. At first, I was not sure whether I could really help anyone, but I decided to try anyway. While I was tidying up the reading room, an old man walked in and looked confused, because he could not remember how to get back to his flat.</p><p><mark data-n=\"1\">I will never forget the smile on his face when I offered to walk him home carefully.</mark> <mark data-n=\"2\">Although it was not easy to communicate with him at first, I felt proud that I kept trying and listened patiently until I understood where he lived.</mark> On the way, we talked about his garden and his grandchildren, and he told me stories about his younger days.</p><p>This small act of kindness made a big difference to him, because he felt safe and cared for instead of lost and worried. <mark data-n=\"3\">I realized that even one person can make someone's day brighter if they really try.</mark></p>",
+          notes: [
+            { n: 1, text: "用 “I will never forget...when...” 句式强调难忘的瞬间，使叙述更有感染力。" },
+            { n: 2, text: "用 although 引导让步状语从句，并嵌套 since 原因状语从句，句子结构复杂但逻辑清晰，是复合句的加分写法。" },
+            { n: 3, text: "用 “even...can...if they really try” 句式总结道理，升华文章主题，是读后感/叙事结尾常用的加分句式。" },
+          ]
+        },
+        {
+          title: "A Small Act That Changed a Classmate's Day",
+          text: "Last term, I decided to do something meaningful by helping my classmate Chen Jie with her maths homework every week. At first, I was not sure whether I could explain the problems clearly, but I decided to try because I knew she was struggling alone. Although it was not easy to explain difficult questions at the beginning, I felt proud that I kept trying different ways until she finally understood. I will never forget the smile on Chen Jie's face when she got full marks on a maths test for the first time in months. She told me that she had almost given up on maths before, but my patient help gave her the confidence to keep going. This small act of kindness made a big difference to her school life, because she became more active in class. I realized that even one person can change someone's attitude towards learning if they really try with patience and care.",
+          cn: "上学期，我决定做一件有意义的事——每周帮助同学陈杰辅导数学作业。一开始，我不确定自己能否把问题讲清楚，但因为知道她一直孤军奋战，我决定试一试。尽管一开始讲解难题并不容易，但我为自己不断尝试不同方法、直到她终于理解而感到自豪。我永远不会忘记陈杰脸上的笑容，当她几个月来第一次在数学测验中取得满分的时候。她告诉我，她以前差点要放弃数学了，但我耐心的帮助给了她坚持下去的信心。这个小小的善举给她的校园生活带来了很大的改变，因为她在课堂上变得更加积极。我意识到，如果真心耐心用心去努力，即使一个人也能改变别人对学习的态度。",
+          html: "<p>Last term, I decided to do something meaningful by helping my classmate Chen Jie with her maths homework every week. <mark data-n=\"1\">At first, I was not sure whether I could explain the problems clearly, but I decided to try because I knew she was struggling alone.</mark> Although it was not easy to explain difficult questions at the beginning, I felt proud that I kept trying different ways until she finally understood.</p><p><mark data-n=\"2\">I will never forget the smile on Chen Jie's face when she got full marks on a maths test for the first time in months.</mark> She told me that she had almost given up on maths before, but my patient help gave her the confidence to keep going. This small act of kindness made a big difference to her school life, because she became more active in class.</p><p><mark data-n=\"3\">I realized that even one person can change someone's attitude towards learning if they really try with patience and care.</mark></p>",
+          notes: [
+            { n: 1, text: "用 “not sure whether...” 宾语从句表达最初的犹豫，再用 because 补充原因，使动机交代清楚。" },
+            { n: 2, text: "用 “I will never forget...when...” 句式突出感人瞬间，增强文章的情感色彩。" },
+            { n: 3, text: "用 “even...can...if...” 结构总结主旨，呼应标题 Making a Difference，是很好的点题式结尾。" },
+          ]
+        },
+      ],
+      groupB: [
+        { title: "Volunteering at an Animal Shelter", en: "Last month, I decided to do something meaningful by volunteering at an animal shelter near my home. At first, I was not sure whether I could take care of the dogs and cats properly, but I decided to try. Every weekend, I helped clean the cages, feed the animals and play with them. I will never forget the smile on a little girl's face when she adopted a small dog that I had taken care of for weeks. This small act of kindness made a big difference to both the dog and the girl's family. I realized that even one person can help many animals find loving homes if they really try. Since then, I have continued to volunteer there whenever I have free time.", cn: "上个月，我决定做一件有意义的事——在家附近的动物收容所做志愿者。一开始，我不确定自己能否照顾好这些猫狗，但我决定试一试。每个周末，我都帮忙清理笼子、喂养动物、陪它们玩耍。我永远不会忘记一个小女孩的笑容，当她领养了一只我照顾了好几周的小狗的时候。这个小小的善举给这只狗和这个女孩的家庭都带来了很大的改变。我意识到，如果真心努力，即使一个人也能帮助很多动物找到有爱的家。从那以后，只要有空闲时间，我都会继续去那里做志愿者。" },
+        { title: "Planting Trees with My Classmates", en: "Last spring, our class decided to do something meaningful by planting trees in a park near our school. At first, I was not sure whether a few small trees could really make a difference, but I decided to join in anyway. We worked together, digging holes, planting young trees and watering them carefully. I will never forget the moment when we finished planting and looked at the row of little trees standing in the sunshine. This small act of kindness made a big difference to our environment, because the trees will grow bigger and provide clean air for many years. I realized that even young students like us can protect nature if we work together.", cn: "去年春天，我们班决定做一件有意义的事——在学校附近的公园里种树。一开始，我不确定几棵小树苗真的能带来什么改变，但我还是决定加入进去。我们一起合作，挖坑、种下小树苗，并仔细地给它们浇水。我永远不会忘记种完树后，我们看着一排小树苗站在阳光下的那一刻。这个小小的善举给我们的环境带来了很大的改变，因为这些树将会长得更大，并在未来很多年里提供清新的空气。我意识到，只要我们齐心协力，像我们这样的年轻学生也能保护大自然。" },
+      ]
+    },
     vocab: [
       { word: "volunteer", pos: "n./v.", phonetic: "/vɒl.ənˈtɪə/", meaning: "志愿者；做志愿者", example: "Teng Fei: I think I'll do some volunteer work at a nursing home with my youth group.", exampleCn: "我想和我的青年团体一起在养老院做一些志愿工作。" },
       { word: "nursing home", pos: "n.", phonetic: "/ˈnɜːsɪŋ/", meaning: "养老院", example: "Teng Fei: I think I'll do some volunteer work at a nursing home with my youth group.", exampleCn: "我想和我的青年团体一起在养老院做一些志愿工作。" },
