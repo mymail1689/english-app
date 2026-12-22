@@ -426,6 +426,9 @@ async function render() {
   }
 
   // 单元视图:先展示加载中的骨架,再异步加载该册完整数据
+  // 提前把 currentUnitId 设成目标单元,避免加载期间底部导航栏(bottomNavHtml)
+  // 读到还未更新的旧值/null 而误把"写作"等标签指向 firstReadyUnitId(通常是 Starter Unit 1)
+  currentUnitId = route.unitId;
   renderUnitLoadingSkeleton(route.bookId, route.unitId, route.section);
   let unit;
   try {
