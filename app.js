@@ -246,16 +246,43 @@ function pickEnglishVoice() {
   if (anyUS) return anyUS;
   return cachedVoices.find(v => /^en/i.test(v.lang)) || null;
 }
+let ttsKeepAliveTimer = null;
+function ttsStopKeepAlive() {
+  if (ttsKeepAliveTimer) { clearInterval(ttsKeepAliveTimer); ttsKeepAliveTimer = null; }
+}
+// Chrome 系浏览器的语音合成有两个已知老毛病:①刚打开页面后第一次调用有概率不出声;
+// ②长文本朗读到约 15 秒时会自己停住。用 pause/resume "踢" 一下引擎可以绕过这两个问题。
+function ttsKick() { try { window.speechSynthesis.pause(); window.speechSynthesis.resume(); } catch (e) {} }
+function ttsWarmUp() {
+  if (!window.speechSynthesis || ttsWarmUp._done) return;
+  ttsWarmUp._done = true;
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0; u.rate = 10;
+    window.speechSynthesis.speak(u);
+    setTimeout(ttsKick, 60);
+  } catch (e) {}
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ttsWarmUp);
+else ttsWarmUp();
+document.addEventListener('click', ttsWarmUp, { once: true, capture: true });
+
 function ttsSpeak(text, rate) {
   stopAudio();
   if (!window.speechSynthesis) { alert('当前浏览器不支持语音合成朗读'); return; }
+  ttsStopKeepAlive();
   window.speechSynthesis.cancel();
   const utter = new SpeechSynthesisUtterance(text);
   utter.lang = 'en-US';
   utter.rate = rate || 1;
   const v = pickEnglishVoice();
   if (v) utter.voice = v;
+  const stopKA = () => ttsStopKeepAlive();
+  utter.onend = stopKA;
+  utter.onerror = stopKA;
   window.speechSynthesis.speak(utter);
+  setTimeout(ttsKick, 50); // 唤醒引擎,解决"第一次不出声"
+  ttsKeepAliveTimer = setInterval(ttsKick, 10000); // 长文本朗读期间定期唤醒,解决"读到一半自动停"
   return utter;
 }
 
@@ -293,6 +320,7 @@ function findAudio(text) {
 let currentAudio = null;
 function stopAudio() {
   if (currentAudio) { try { currentAudio.pause(); } catch (e) {} currentAudio = null; }
+  if (typeof ttsStopKeepAlive === 'function') ttsStopKeepAlive();
 }
 // 播放预生成音频;没有对应文件返回 null。返回的 handle.onend 在播完时调用(兼容原来 utter.onend 的用法)
 function playPrecomputed(text, rate, onFail) {
