@@ -125,7 +125,7 @@ window.__registerBook = function (bookId, units) {
 };
 const __bookLoadPromises = {};
 
-const DATA_VERSION = '20261222c'; // 数据文件缓存版本:内容更新后记得改这里,避免浏览器用旧缓存
+const DATA_VERSION = '20261222f'; // 数据文件缓存版本:内容更新后记得改这里,避免浏览器用旧缓存
 function loadBookData(bookId) {
   if (window.__bookDataCache[bookId]) {
     return Promise.resolve(window.__bookDataCache[bookId]);
@@ -290,7 +290,7 @@ function ttsSpeak(text, rate) {
 // ---------- 预生成音频(微软 Azure 语音,由 tools/gen_audio.py 生成到 audio/<bookId>/) ----------
 // 已生成音频的册登记在这里;没登记的册、或某句没有音频时,自动退回原来的发音方式
 const AUDIO_BOOKS = { g7a: true, g7b: true, g8a: true, g8b: true, g9: true };
-const AUDIO_VERSION = '20261222e';
+const AUDIO_VERSION = '20261222f';
 window.__audioCache = window.__audioCache || {};
 window.__registerAudio = function (bookId, map) { window.__audioCache[bookId] = map; };
 const __audioLoadPromises = {};
