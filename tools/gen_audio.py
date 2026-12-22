@@ -26,6 +26,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.dirname(HERE)                       # english-app
 ROOT = os.path.dirname(APP)                       # english-app 的上一层
 CFG_PATH = os.path.join(ROOT, 'tts.ini')
+ROLES_PATH = os.path.join(ROOT, 'tts_roles.ini')     # 对话角色 → 男/女 音色
 TOKEN_PATH = os.path.join(ROOT, 'baidu_token.json')   # access_token 缓存(30 天有效,过期自动重新获取)
 
 WORD_RATE = '-10%'        # 单词稍慢一点,听得更清楚
@@ -58,6 +59,9 @@ def load_cfg():
             die('请先在 tts.ini 里填写 api_key 和 secret_key(百度智能云控制台 → 语音技术 → 应用列表 里复制)')
         cfg.setdefault('per', '0')
         cfg['voice'] = 'baidu-per' + cfg['per']
+        cfg['dialogue'] = cfg.get('dialogue', '1').strip() not in ('0', 'no', 'false', 'off')
+        cfg.setdefault('female_per', cfg['per'])
+        cfg.setdefault('male_per', '4106')
     else:
         if bad('key') or bad('region'):
             die('请先在 tts.ini 里填写 key 和 region')
@@ -187,10 +191,10 @@ def azure_synth(cfg, text, voice, rate):
     die('多次重试仍失败,请检查网络后重新运行(已生成的不会重复生成)。')
 
 
-def synth(cfg, text, kind):
+def synth(cfg, text, kind, per=None):
     if cfg['provider'] == 'baidu':
         try:
-            return baidu_synth(cfg, text, cfg['per'], BAIDU_WORD_SPD if kind == 'w' else BAIDU_SENT_SPD)
+            return baidu_synth(cfg, text, per or cfg['per'], BAIDU_WORD_SPD if kind == 'w' else BAIDU_SENT_SPD)
         except VoiceError as e:
             die(str(e))
     voice = cfg.get('word_voice' if kind == 'w' else 'sentence_voice', cfg['voice'])
@@ -232,15 +236,21 @@ def extract(book):
             t = norm(js_unescape(m))
             if t and t not in sents and t not in words:
                 sents.append(t)
+    # 写作范文(unit.writing.groupA[].text):满分范文正文,整篇当一条朗读。
+    # 只匹配紧跟在 title 后面的 text 字段,避开 notes[].text(那是中文解析,不读)。
+    for m in re.findall(r'title:\s*' + STR + r',\s*\n\s*text:\s*' + STR, s):
+        t = norm(js_unescape(m[1]))
+        if t and t not in sents and t not in words:
+            sents.append(t)
     return words, sents
 
 def fname(kind, text):
     return kind + '/' + hashlib.sha1(text.encode('utf-8')).hexdigest()[:12] + '.mp3'
 
-SPEAKER = re.compile(r"^[A-Z][A-Za-z'\-]*(?:\s+[A-Za-z'\-]+){0,2}\s*:\s+")
+SPEAKER = re.compile(r"^[A-Z][A-Za-z'\-]*(?:\s+[A-Za-z'\-]+){0,2}(?:\s*(?:&amp;|&)\s*[A-Z][A-Za-z'\-]*(?:\s+[A-Za-z'\-]+){0,2})?\s*:\s+")
 
 # 冒号前不是说话人的情况(这些要照原样读出)
-NOT_SPEAKER = {'Remember', 'Ingredients', 'She started thinking', 'He wondered'}
+NOT_SPEAKER = {'Remember', 'Ingredients', 'She started thinking', 'He wondered', 'By', 'To', 'From', 'Subject'}
 
 def spoken_sentence(t):
     """对话句去掉开头的说话人,例如 "Adam: Hi, Peter." 只读 "Hi, Peter." """
@@ -251,35 +261,104 @@ def spoken_sentence(t):
     return s if len(s) >= 2 else t
 
 
+# ---------- 对话角色分配 ----------
+def load_roles():
+    roles = {}
+    if os.path.exists(ROLES_PATH):
+        for line in open(ROLES_PATH, encoding='utf-8-sig'):
+            line = line.split('#', 1)[0].strip()
+            if '=' in line:
+                k, v = line.split('=', 1)
+                roles[k.strip()] = v.strip()
+    return roles
+
+def speaker_of(t):
+    m = SPEAKER.match(t)
+    if not m:
+        return None
+    lab = m.group(0).split(':')[0].strip()
+    return None if lab in NOT_SPEAKER else lab
+
+def assign_voices(cfg, sents):
+    """返回 {句子: per}。旁白/无角色用默认音色;女=female_per,男=male_per;
+    "自动"或没登记的角色:取与相邻说话人相反的音色,并在本册内保持一致。"""
+    base = cfg['per']
+    if cfg['provider'] != 'baidu' or not cfg.get('dialogue'):
+        return {t: base for t in sents}, {}
+    F, M = cfg['female_per'], cfg['male_per']
+    roles = load_roles()
+    fixed = {}
+    def known(lab):
+        parts = [x.strip() for x in re.split(r'&amp;|&|\band\b|,', lab) if x.strip()]
+        if len(parts) > 1:                      # 齐声:成员同性别就用该音色,否则默认
+            vs = {known(x) for x in parts}
+            return vs.pop() if len(vs) == 1 and None not in vs else base
+        r = roles.get(lab, '自动')
+        if r == '女': return F
+        if r == '男': return M
+        if r in ('旁白', '默认'): return base
+        return fixed.get(lab)
+    labs = [speaker_of(t) for t in sents]
+    out, used = {}, {}
+    for i, t in enumerate(sents):
+        lab = labs[i]
+        if not lab:
+            out[t] = base; continue
+        per = known(lab)
+        if per is None:
+            near = None
+            for j in list(range(i - 1, max(-1, i - 4), -1)) + list(range(i + 1, min(len(sents), i + 4))):
+                if labs[j] and labs[j] != lab:
+                    near = out.get(sents[j]) if j < i else known(labs[j])
+                    if near: break
+            per = F if near == M else M
+            fixed[lab] = per
+        out[t] = per
+        used[lab] = per
+    return out, used
+
+
 def generate(book):
     cfg = load_cfg()
     words, sents = extract(book)
     out = os.path.join(APP, 'audio', book)
     os.makedirs(os.path.join(out, 'w'), exist_ok=True)
     os.makedirs(os.path.join(out, 's'), exist_ok=True)
-    items = [('w', t, spoken_word(t)) for t in words] + [('s', t, spoken_sentence(t)) for t in sents]
-    todo = [it for it in items if not os.path.exists(os.path.join(out, fname(it[0], it[1])))]
+    voice_of, used = assign_voices(cfg, sents)
+    items = [('w', t, spoken_word(t), cfg['per']) for t in words] + [('s', t, spoken_sentence(t), voice_of[t]) for t in sents]
+    vpath = os.path.join(out, 'voices.json')          # 每个文件用的音色(本地记录,换音色时只重做变化的部分)
+    rec = json.load(open(vpath, encoding='utf-8')) if os.path.exists(vpath) else {}
+    def have(it):
+        f = fname(it[0], it[1])
+        return os.path.exists(os.path.join(out, f)) and str(rec.get(f, cfg['per'])) == str(it[3])
+    todo = [it for it in items if not have(it)]
     chars = sum(len(it[2]) for it in todo)
     calls = sum((len(it[2].encode('gbk', 'replace')) - 1) // 120 + 1 for it in todo)   # 百度按每 120 GBK 字节计 1 次
     print('册别:%s   服务:%s   音色:%s' % (book, cfg['provider'], cfg['voice']))
     print('单词 %d 个,句子 %d 个;本次需要生成 %d 条,约 %d 字符' % (len(words), len(sents), len(todo), chars))
     if cfg['provider'] == 'baidu':
         print('按百度计费规则约消耗 %d 次调用' % calls)
+        if used:
+            name = {cfg['female_per']: '女声', cfg['male_per']: '男声', cfg['per']: '默认'}
+            print('对话角色音色:' + ', '.join('%s=%s' % (k, name.get(v, v)) for k, v in sorted(used.items())))
     if not todo:
         print('全部已生成过,只更新对照表。')
     t0 = time.time()
-    for i, (kind, key, text) in enumerate(todo, 1):
-        data = synth(cfg, text, kind)
+    for i, (kind, key, text, per) in enumerate(todo, 1):
+        data = synth(cfg, text, kind, per)
         fp = os.path.join(out, fname(kind, key))
         with open(fp + '.part', 'wb') as f:
             f.write(data)
         os.replace(fp + '.part', fp)
+        rec[fname(kind, key)] = per
+        if i % 20 == 0 or i == len(todo):
+            json.dump(rec, open(vpath, 'w', encoding='utf-8'))
         label = '单词' if kind == 'w' else '句子'
         print('[%d/%d] %s  %s' % (i, len(todo), label, key[:60]))
         time.sleep(float(cfg.get('delay', '0.35')))   # 免费额度有 QPS 限制,稍微放慢
     # 对照表:只收录确实存在的文件
     manifest = {}
-    for kind, key, *_ in items:
+    for kind, key, *_ in items:  # noqa
         f = fname(kind, key)
         if os.path.exists(os.path.join(out, f)):
             manifest[key] = f
