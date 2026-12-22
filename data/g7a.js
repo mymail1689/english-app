@@ -701,6 +701,52 @@
     id: 1,
     title: "Unit 1 You and Me",
     status: "ready",
+    writing: {
+      patterns: [
+        { en: "Hello! My name is ___, and I'm ___ years old.", cn: "你好！我叫___，今年___岁。" },
+        { en: "I'm from ___, but now I live in ___ with my family.", cn: "我来自___，但现在和家人住在___。" },
+        { en: "There are ___ people in my family: ___.", cn: "我家有___口人：___。" },
+        { en: "My favourite subject is ___, because it's ___.", cn: "我最喜欢的科目是___，因为它___。" },
+        { en: "I like ___ very much, and I'm good at it.", cn: "我非常喜欢___，并且很擅长。" },
+        { en: "After school, I often ___ with my friends.", cn: "放学后，我经常和朋友们一起___。" },
+        { en: "I hope we can be good friends and share our stories.", cn: "我希望我们能成为好朋友，分享彼此的故事。" },
+        { en: "Please write back soon and tell me about yourself!", cn: "请尽快回信，告诉我关于你自己的事情！" }
+      ],
+      groupA: [
+        {
+          title: "A Letter to My New Pen Friend",
+          text: "Dear friend, Hello! My name is Li Hua, and I'm twelve years old. I'm from Beijing, and I live there with my parents and my little sister. Not only do I love Chinese food, but I also enjoy learning about different cultures. My favourite subject is English, because it helps me make friends all over the world. In my free time, I like playing the guitar and reading storybooks. Whenever I have free time, I try to practise a new song on my guitar. I'm a little shy at first, but I become talkative once I know someone well. I would love to know more about your country and your school life. If you write back to me, I will tell you more interesting stories about my city. I hope we can be great friends and learn from each other. Looking forward to your reply! Yours, Li Hua",
+          html: "<p>Dear friend,</p><p>Hello! My name is Li Hua, and I'm twelve years old. I'm from Beijing, and I live there with my parents and my little sister. <mark data-n=\"1\">Not only do I love Chinese food, but I also enjoy learning about different cultures.</mark> My favourite subject is English, because it helps me make friends all over the world.</p><p>In my free time, I like playing the guitar and reading storybooks. <mark data-n=\"2\">Whenever I have free time, I try to practise a new song on my guitar.</mark> I'm a little shy at first, but I become talkative once I know someone well.</p><p>I would love to know more about your country and your school life. <mark data-n=\"3\">If you write back to me, I will tell you more interesting stories about my city.</mark> I hope we can be great friends and learn from each other.</p><p>Looking forward to your reply!</p><p>Yours,<br>Li Hua</p>",
+          notes: [
+            { n: 1, text: "用 \u201cnot only...but also...\u201d 并列结构，比简单的 \u201cI love...\u201d 更丰富、更有加分效果。" },
+            { n: 2, text: "用 whenever 引导时间状语从句，表示\u201c每当……的时候\u201d，句式更灵活多变。" },
+            { n: 3, text: "用 if 条件状语从句衔接，让书信更有互动感，贴合\u201c写信\u201d的交流语境。" }
+          ]
+        },
+        {
+          title: "Hi from a Music Lover",
+          text: "Dear pen friend, Hi there! I'm Wang Fang, and I'm thirteen years old. I live in Shanghai with my family of four. Although my city is big and busy, my home is always warm and quiet. I'm good at singing, and my favourite sport is swimming. What I enjoy most is listening to music after a long school day. I also play in my school band, and I'm learning the guitar now. My classmates say I'm friendly and helpful, so don't be shy to ask me anything! The more we share about our lives, the closer we will become. I really hope to hear from you soon and learn about your hobbies too. Best wishes, Wang Fang",
+          html: "<p>Dear pen friend,</p><p>Hi there! I'm Wang Fang, and I'm thirteen years old. I live in Shanghai with my family of four. <mark data-n=\"1\">Although my city is big and busy, my home is always warm and quiet.</mark> I'm good at singing, and my favourite sport is swimming.</p><p><mark data-n=\"2\">What I enjoy most is listening to music after a long school day.</mark> I also play in my school band, and I'm learning the guitar now. My classmates say I'm friendly and helpful, so don't be shy to ask me anything!</p><p><mark data-n=\"3\">The more we share about our lives, the closer we will become.</mark> I really hope to hear from you soon and learn about your hobbies too.</p><p>Best wishes,<br>Wang Fang</p>",
+          notes: [
+            { n: 1, text: "用 although 引导让步状语从句，形成对比，描写更有层次感。" },
+            { n: 2, text: "用 \u201cWhat I enjoy most is...\u201d 主语从句开头，比直接说 \u201cI enjoy...\u201d 更正式、更有书面语感。" },
+            { n: 3, text: "用 \u201cthe more..., the more...\u201d 句式表达递进关系，是很典型的加分句型。" }
+          ]
+        }
+      ],
+      groupB: [
+        {
+          title: "My Self-introduction",
+          en: "Hello! My name is Zhang Wei. I'm twelve years old, and I'm from Guangzhou. There are four people in my family: my father, my mother, my brother and me. My favourite subject is maths, because it's interesting. I like playing basketball with my friends after school. I also have a pet dog. His name is Lucky. I hope we can be good friends. Please write back soon!",
+          cn: "你好！我叫张伟，今年12岁，来自广州。我家有四口人：爸爸、妈妈、哥哥和我。我最喜欢的科目是数学，因为它很有趣。放学后我喜欢和朋友们一起打篮球。我还有一只宠物狗，它叫Lucky。我希望我们能成为好朋友。请尽快回信！"
+        },
+        {
+          title: "A Letter about My School Life",
+          en: "Hi! I'm Chen Jie. I'm thirteen years old, and I live in Beijing with my parents. My favourite subject is English, and my favourite sport is tennis. After school, I often read storybooks or listen to music. My best friend is Wang Fang. We are in the same class, and we always help each other. I hope you can tell me about your school and your friends too. I'm looking forward to your reply!",
+          cn: "你好！我是陈杰。我今年13岁，和父母住在北京。我最喜欢的科目是英语，最喜欢的运动是网球。放学后，我经常读故事书或听音乐。我最好的朋友是王芳，我们在同一个班，总是互相帮助。我希望你也能告诉我你的学校和朋友们。我期待你的回信！"
+        }
+      ]
+    },
     vocab: [
       { word: "class", pos: "n.", phonetic: "/klas/", meaning: "班级", example: "Mr Smith: What class are you in, Peter?", exampleCn: "彼得，你在几班？" },
       { word: "class teacher", pos: "n.", phonetic: "/klas/", meaning: "班主任", example: "Chen Jie: Peter, this is our English teacher, Mr Smith.", exampleCn: "彼得，这是我们的英语老师史密斯先生。" },
