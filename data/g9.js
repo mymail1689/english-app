@@ -515,7 +515,7 @@
         {
           title: "An Ordinary Hero in My Community",
           en: "In my neighborhood, there lives an ordinary but remarkable man named Mr. Wang, who has delivered newspapers and letters for over thirty years. Rain or shine, he rides his old bicycle through every street early in the morning to make sure everyone receives their mail on time. Although his job seems simple, it is not always easy, especially during cold winters and hot summers. Once, he even walked through a flood to deliver an important letter to an elderly woman who was waiting anxiously for news from her son. Many people in our community call him \"Uncle Postman\" and greet him warmly whenever they see him. What makes him special is that he always remembers everyone's name and asks about their families with a smile. Mr. Wang has taught me that being responsible and caring about others, even in a small job, can make someone a true hero in people's hearts.",
-          cn: "在我家附近住着一位普通却了不起的王叔叔，他送报纸和信件已经三十多年了。不管刮风下雨，他每天清晨都骑着那辆旧自行车穿梭于每条街道，确保大家都能准时收到邮件。虽然他的工作看似简单，但并不总是轻松的，尤其是在寒冷的冬天和炎热的夏天。有一次，他甚至蹚过洪水，只为给一位焦急等待儿子消息的老太太送去一封重要的信。社区里很多人都亲切地称他为"邮差叔叔"，每次见到他都热情地打招呼。他的特别之处在于，他总能记住每个人的名字，并微笑着询问他们的家人。王叔叔让我明白，即使是一份平凡的工作，只要尽职尽责、关心他人，也能让一个人成为人们心中真正的英雄。"
+          cn: "在我家附近住着一位普通却了不起的王叔叔，他送报纸和信件已经三十多年了。不管刮风下雨，他每天清晨都骑着那辆旧自行车穿梭于每条街道，确保大家都能准时收到邮件。虽然他的工作看似简单，但并不总是轻松的，尤其是在寒冷的冬天和炎热的夏天。有一次，他甚至蹚过洪水，只为给一位焦急等待儿子消息的老太太送去一封重要的信。社区里很多人都亲切地称他为“邮差叔叔”，每次见到他都热情地打招呼。他的特别之处在于，他总能记住每个人的名字，并微笑着询问他们的家人。王叔叔让我明白，即使是一份平凡的工作，只要尽职尽责、关心他人，也能让一个人成为人们心中真正的英雄。"
         }
       ]
     },
