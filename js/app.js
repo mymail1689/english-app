@@ -418,6 +418,7 @@ function bottomNavHtml(activeSection) {
     { key: 'vocab', icon: '📇', label: '词汇' },
     { key: 'reading', icon: '📖', label: '课文' },
     { key: 'grammar', icon: '📘', label: '语法' },
+    { key: 'writing', icon: '✍️', label: '写作' },
     { key: 'listening', icon: '🎧', label: '听力' },
     { key: 'quiz', icon: '📝', label: '测评' }
   ];
@@ -596,6 +597,7 @@ function renderUnitView(book, unit, section) {
   if (section === 'vocab') body = vocabHtml(book, unit);
   else if (section === 'reading') body = readingHtml(book, unit);
   else if (section === 'grammar') body = grammarHtml(unit);
+  else if (section === 'writing') body = writingHtml(unit);
   else if (section === 'listening') body = listeningHtml(unit);
   else if (section === 'quiz') body = quizTabsHtml(book, unit, 'quiz') + quizHtml(book, unit);
   else if (section === 'wordquiz') body = quizTabsHtml(book, unit, 'wordquiz') + `<div id="word-quiz-mount"></div>`;
@@ -615,7 +617,7 @@ function renderUnitView(book, unit, section) {
 }
 
 function sectionLabel(section) {
-  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评', grammarquiz: '语法测评', speakquiz: '口语测评' }[section] || '';
+  return { vocab: '词汇卡片', reading: '课文朗读', grammar: '语法讲解', writing: '写作范文', listening: '听力跟读', quiz: '单元测评', wordquiz: '单词测评', grammarquiz: '语法测评', speakquiz: '口语测评' }[section] || '';
 }
 
 // ---------- 词汇 ----------
@@ -732,6 +734,90 @@ function onReadSentence(pi, si) {
 function grammarHtml(unit) {
   if (!unit.grammar) return `<div class="empty-tip">本单元语法内容建设中。</div>`;
   return unit.grammar.html;
+}
+
+// ---------- 写作范文 ----------
+let writingShowCn = true;
+
+function writingHtml(unit) {
+  const w = unit.writing;
+  if (!w) return `<div class="empty-tip">本单元写作范文建设中。</div>`;
+
+  const patterns = (w.patterns || []).map((p, i) => `
+    <div class="wr-pattern">
+      <span class="wr-pattern-num">${i + 1}</span>
+      <div class="wr-pattern-body">
+        <div class="wr-pattern-en">${escapeHtml(p.en)}</div>
+        <div class="wr-pattern-cn">${escapeHtml(p.cn)}</div>
+      </div>
+      <button class="wr-play" onclick="onReadWritingPattern(${i})">🔊</button>
+    </div>`).join('');
+
+  const groupA = (w.groupA || []).map((e, i) => {
+    const notes = (e.notes || []).map(n => `<div class="wr-note"><b>${n.n}</b>${escapeHtml(n.text)}</div>`).join('');
+    return `
+    <div class="wr-essay-card">
+      <div class="wr-essay-head">
+        <span class="title">${escapeHtml(e.title)}</span>
+        <button class="wr-play" onclick="onReadWritingEssay('A', ${i})">🔊</button>
+      </div>
+      <div class="wr-essay-body">${e.html}</div>
+      ${notes ? `<div class="wr-notes"><div class="wr-notes-label">亮点解析</div>${notes}</div>` : ''}
+    </div>`;
+  }).join('');
+
+  const groupB = (w.groupB || []).map((e, i) => `
+    <div class="wr-essay-card">
+      <div class="wr-essay-head">
+        <span class="title">${escapeHtml(e.title)}</span>
+        <button class="wr-play" onclick="onReadWritingEssay('B', ${i})">🔊</button>
+      </div>
+      <div class="wr-essay-body"><p>${escapeHtml(e.en)}</p></div>
+      ${writingShowCn ? `<div class="wr-cn">${escapeHtml(e.cn)}</div>` : ''}
+    </div>`).join('');
+
+  return `
+    <div class="tip-box wr-howto">
+      <b>使用方法:</b> ① 先背熟 8 条写作句型与 B 组「好背好文」,做到写得对、写得全;
+      ② 再精读 A 组「满分范文」,把亮点解析里的加分句式迁移到自己的作文里;
+      ③ 每篇至少仿写一次,写完对照亮点句自查。
+    </div>
+    <div class="wr-block">
+      <div class="wr-block-head"><span class="section-title">✍️ 写作句型</span></div>
+      <div class="wr-patterns">${patterns || '<div class="empty-tip">本单元写作句型建设中。</div>'}</div>
+    </div>
+    <div class="wr-block">
+      <div class="wr-block-head"><span class="section-title">🌟 A组 · 满分范文</span></div>
+      ${groupA || '<div class="empty-tip">本单元满分范文建设中。</div>'}
+    </div>
+    <div class="wr-block">
+      <div class="wr-block-head">
+        <span class="section-title">📖 B组 · 好背好文</span>
+        <button class="reading-toggle-btn" onclick="onToggleWritingCn()">${writingShowCn ? '隐藏译文' : '显示译文'}</button>
+      </div>
+      ${groupB || '<div class="empty-tip">本单元好背好文建设中。</div>'}
+    </div>
+  `;
+}
+
+function onToggleWritingCn() {
+  writingShowCn = !writingShowCn;
+  render();
+}
+function onReadWritingPattern(idx) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const p = unit.writing && unit.writing.patterns[idx];
+    if (p) speak(p.en, 1);
+  });
+}
+function onReadWritingEssay(group, idx) {
+  getUnit(currentBookId, currentUnitId).then(unit => {
+    const w = unit.writing;
+    if (!w) return;
+    const e = group === 'A' ? w.groupA[idx] : w.groupB[idx];
+    const text = group === 'A' ? e.text : e.en;
+    if (text) speak(text, 1);
+  });
 }
 
 // ---------- 听力 ----------
