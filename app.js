@@ -125,7 +125,7 @@ window.__registerBook = function (bookId, units) {
 };
 const __bookLoadPromises = {};
 
-const DATA_VERSION = '20261222b'; // 数据文件缓存版本:内容更新后记得改这里,避免浏览器用旧缓存
+const DATA_VERSION = '20261222c'; // 数据文件缓存版本:内容更新后记得改这里,避免浏览器用旧缓存
 function loadBookData(bookId) {
   if (window.__bookDataCache[bookId]) {
     return Promise.resolve(window.__bookDataCache[bookId]);
@@ -792,6 +792,7 @@ function writingHtml(unit) {
       </div>
       <div class="wr-essay-body">${e.html}</div>
       ${notes ? `<div class="wr-notes"><div class="wr-notes-label">亮点解析</div>${notes}</div>` : ''}
+      ${writingShowCn && e.cn ? `<div class="wr-cn">${escapeHtml(e.cn)}</div>` : ''}
     </div>`;
   }).join('');
 
@@ -816,7 +817,10 @@ function writingHtml(unit) {
       <div class="wr-patterns">${patterns || '<div class="empty-tip">本单元写作句型建设中。</div>'}</div>
     </div>
     <div class="wr-block">
-      <div class="wr-block-head"><span class="section-title">🌟 A组 · 满分范文</span></div>
+      <div class="wr-block-head">
+        <span class="section-title">🌟 A组 · 满分范文</span>
+        <button class="reading-toggle-btn" onclick="onToggleWritingCn()">${writingShowCn ? '隐藏译文' : '显示译文'}</button>
+      </div>
       ${groupA || '<div class="empty-tip">本单元满分范文建设中。</div>'}
     </div>
     <div class="wr-block">
